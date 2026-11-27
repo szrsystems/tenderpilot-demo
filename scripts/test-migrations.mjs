@@ -350,3 +350,40 @@ test('audit limits: lookup log is service-role only; bookmarks capped at 500 per
   await db.exec(`delete from public.bookmarks where user_id = '${B}'; insert into public.bookmarks (user_id, grant_id) select '${B}', 'g' || i from generate_series(1, 500) i`);
   await rejects(db.exec(`insert into public.bookmarks (user_id, grant_id) values ('${B}', 'g-501')`), /bookmark limit/);
 });
+
+test('grant hardening: browser roles keep only what the site uses; no truncate; internal functions not callable', async () => {
+  await db.exec(sql('20261127000002_grant_hardening.sql')); // re-apply after older migrations were re-run above
+  await db.exec(`delete from public.bookmarks where user_id = '${B}'`);
+  const me = { id: B, email: 'b@example.com' };
+  // everything the portal / onboarding / adatlap pages do still works
+  await as('authenticated', me, async () => {
+    await db.query(`select * from public.user_with_tier where id = '${B}'`);
+    await db.exec(`update public.profiles set company = 'Teszt Kft.', elig = '{}' where id = '${B}'`);
+    await db.exec(`insert into public.bookmarks (user_id, grant_id) values ('${B}', 'g1') on conflict do nothing`);
+    await db.query(`select * from public.bookmarks`);
+    await db.exec(`delete from public.bookmarks where grant_id = 'g1'`);
+    await db.query(`select * from public.notif_prefs`);
+    await db.exec(`update public.notif_prefs set weekly_enabled = true where user_id = '${B}'`);
+    await db.query(`select lead_ref, grant_id, grant_title, name, email, phone, company, message, status, created_at, gdpr_consent_at from public.leads`);
+    await db.query(`select public.is_email_deleted()`);
+  });
+  // what is now refused
+  await as('authenticated', me, async () => {
+    await rejects(db.exec(`truncate public.bookmarks`), /permission denied/);
+    await rejects(db.exec(`truncate public.profiles`), /permission denied/);
+    await rejects(db.exec(`delete from public.profiles where id = '${B}'`), /permission denied/);
+    await rejects(db.exec(`update public.user_with_tier set company = 'x' where id = '${B}'`), /permission denied/);
+    await rejects(db.exec(`insert into public.ai_usage (user_id, day, count) values ('${B}', current_date, 0)`), /permission denied/);
+    await rejects(db.query(`select * from public.alert_log`), /permission denied/);
+    await rejects(db.query(`select public.gen_lead_ref()`), /permission denied/);
+    await rejects(db.query(`select public.claim_lead_notify('${B}'::uuid)`), /permission denied/);
+  });
+  await as('anon', null, async () => {
+    await rejects(db.query(`select * from public.profiles`), /permission denied/);
+    await rejects(db.query(`select * from public.bookmarks`), /permission denied/);
+    await rejects(db.exec(`truncate public.notif_prefs`), /permission denied/);
+  });
+  // triggers that call the now-private functions still fire for the service role path
+  await db.exec(`insert into public.leads (user_id, grant_id, grant_title, name, email) values ('${B}', 'g-h', 'Teszt pályázat', 'Teszt Elek', 'teszt@example.com')`);
+  assert.match((await db.query(`select lead_ref from public.leads where grant_id = 'g-h'`)).rows[0].lead_ref, /^L-[A-Z2-7]{6}$/);
+});

@@ -101,6 +101,15 @@ if (_signedOutFlag) {
         return data;
     }
 
+    // Only same-site relative paths may be used as a redirect target
+    // ("portal.html", "../index.html?x=1"). Anything with a scheme, a
+    // protocol-relative "//host" or a backslash falls back to the default.
+    function localPath(p, fallback) {
+        if (typeof p !== 'string' || !p || p.length > 300) return fallback;
+        if (/^[a-z][a-z0-9+.-]*:/i.test(p) || p.indexOf('//') === 0 || /[\\\s]/.test(p)) return fallback;
+        return p;
+    }
+
     // Helper: sign out and redirect to landing.
     async function signOut(redirectTo) {
         await client.auth.signOut();
@@ -110,7 +119,7 @@ if (_signedOutFlag) {
             sessionStorage.removeItem('gp_user_email');
             sessionStorage.removeItem('gp_auth_time');
         } catch (e) {}
-        window.location.replace(redirectTo || 'index.html');
+        window.location.replace(localPath(redirectTo, 'index.html'));
     }
 
     // Helper: check if the authenticated user's profile is flagged as deleted
@@ -145,7 +154,7 @@ if (_signedOutFlag) {
     async function requireAuth(loginUrl) {
         const { data: { user } } = await client.auth.getUser();
         if (!user) {
-            window.location.replace((loginUrl || 'login.html') + '?next=' + encodeURIComponent(location.pathname));
+            window.location.replace(localPath(loginUrl, 'login.html') + '?next=' + encodeURIComponent(location.pathname));
             return null;
         }
         return user;
