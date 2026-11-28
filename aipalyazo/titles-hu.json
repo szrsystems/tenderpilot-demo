@@ -23,14 +23,6 @@
   "en": "Continuous Professional Development (CPD) Courses on Creative Entrepreneurship",
   "hu": "Képzések a kreatív vállalkozásról"
  },
- "eu-HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP": {
-  "en": "Women Leadership Category",
-  "hu": "Női vezetői kategória"
- },
- "eu-HORIZON-CL5-2026-11-D3-04": {
-  "en": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains",
-  "hu": "Megújuló üzemanyag-technológiák kockázatcsökkentése közbeszerzéssel"
- },
  "eu-DIGITAL-JU-CHIPS-2026-AI-GFP": {
   "en": "AI compute evaluation and deployment platform for EU infrastructure",
   "hu": "AI számítási értékelési és kiépítési platform az EU infrastruktúrához"
@@ -407,21 +399,9 @@
   "en": "MSCA Staff Exchanges 2027",
   "hu": "MSCA Kutatócsere 2027"
  },
- "eu-HORIZON-CL5-2027-04-Two-Stage-D2-07": {
-  "en": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
-  "hu": "Újszerű akkumulátor-koncepciók és fejlett anyagok alkalmazása"
- },
  "eu-HORIZON-CL5-2027-03-D5-20": {
   "en": "Assessing the effect of airport operations on air quality and noise in nearby communities",
   "hu": "Repülőtéri műveletek hatása a levegőminőségre és a zajszintre"
- },
- "eu-HORIZON-CL5-2027-03-D5-18": {
-  "en": "Enhanced electric operation and battery durability (ZEWT Partnership)",
-  "hu": "Fokozott elektromos működés és akkumulátor-tartósság"
- },
- "eu-HORIZON-CL5-2027-03-D5-17": {
-  "en": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
-  "hu": "Innovatív megoldások a vízi közlekedés környezeti terhelésének csökkentésére"
  },
  "eu-HORIZON-CL5-2027-03-D5-03": {
   "en": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)",
@@ -934,5 +914,13 @@
  "eu-HORIZON-CL6-2027-02-FARM2FORK-08": {
   "en": "AI-powered foodome characterization",
   "hu": "AI-alapú foodome jellemzés"
+ },
+ "eu-HORIZON-CL5-2027-07-D3-25": {
+  "en": "Advanced TSO control rooms to enhance grid observability, stability and resilience",
+  "hu": "Fejlett TSO vezérlőtermek a hálózat stabilitásáért"
+ },
+ "eu-HORIZON-CL5-2027-07-D3-11": {
+  "en": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
+  "hu": "Vízerőművi technológiák demonstrációja és korszerűsítése"
  }
 }

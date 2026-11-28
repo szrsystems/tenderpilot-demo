@@ -1851,6 +1851,11 @@
    "date": "2026-10-14",
    "type": "new",
    "title": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "removed",
+   "title": "Megújuló üzemanyag-technológiák kockázatcsökkentése közbeszerzéssel"
   }
  ],
  "eu-HORIZON-CL5-2026-11-D3-05": [
@@ -2053,6 +2058,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "removed",
+   "title": "Innovatív megoldások a vízi közlekedés környezeti terhelésének csökkentésére"
   }
  ],
  "eu-HORIZON-CL5-2027-03-D5-18": [
@@ -2060,6 +2070,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Enhanced electric operation and battery durability (ZEWT Partnership)"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "removed",
+   "title": "Fokozott elektromos működés és akkumulátor-tartósság"
   }
  ],
  "eu-HORIZON-CL5-2027-03-D5-20": [
@@ -2074,6 +2089,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "removed",
+   "title": "Újszerű akkumulátor-koncepciók és fejlett anyagok alkalmazása"
   }
  ],
  "eu-HORIZON-CL5-2027-04-Two-Stage-D5-09": [
@@ -2149,6 +2169,11 @@
    "date": "2026-11-27",
    "type": "removed",
    "title": "Vízenergia-technológiák demonstrációja meglévő erőművek hatékony felújításához"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "new",
+   "title": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants"
   }
  ],
  "eu-HORIZON-CL5-2027-07-D3-16": [
@@ -2175,6 +2200,11 @@
    "date": "2026-11-27",
    "type": "removed",
    "title": "Fejlett TSO vezérlőtermek a hálózat átláthatóságáért, stabilitásáért és rezilienciájáért"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "new",
+   "title": "Advanced TSO control rooms to enhance grid observability, stability and resilience"
   }
  ],
  "eu-HORIZON-CL5-2027-07-D3-26": [
@@ -3068,6 +3098,11 @@
    "date": "2026-10-10",
    "type": "new",
    "title": "Women Leadership Category"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "removed",
+   "title": "Női vezetői kategória"
   }
  ],
  "eu-HORIZON-EUSPA-2023-SPACE-01-46": [
@@ -4448,6 +4483,14 @@
    "to": "2027-02-03"
   }
  ],
+ "pg-2025-1.1.1-BAY_VOUCHER": [
+  {
+   "date": "2026-11-28",
+   "type": "szabad-keret",
+   "from": 215469119,
+   "to": 165469119
+  }
+ ],
  "pg-EFOP_PLUSZ-4.1.2-25": [
   {
    "date": "2026-10-30",
@@ -4465,6 +4508,12 @@
    "type": "szabad-keret",
    "from": 148807648,
    "to": 149254161
+  },
+  {
+   "date": "2026-11-28",
+   "type": "szabad-keret",
+   "from": 149254161,
+   "to": 0
   }
  ],
  "pg-GINOP_PLUSZ-1.1.6-25": [
@@ -4949,6 +4998,10 @@
   {
    "date": "2026-11-27",
    "type": "page"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "page"
   }
  ],
  "v-eitrm-kava14-ris": [
@@ -5195,6 +5248,10 @@
    "date": "2026-11-18",
    "type": "removed",
    "title": "FIERCE 2nd Open Call – space-enabled green solutions (Űradat-alapú zöld megoldások KKV-knak)"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "page"
   }
  ],
  "v-fortis-oc2": [
@@ -6062,6 +6119,10 @@
    "date": "2026-11-24",
    "type": "removed",
    "title": "Interreg Magyarország–Horvátország B Light 2 – 1. felhívás KKV-k határon átnyúló együttműködésére"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "page"
   }
  ],
  "v-ivf-visegrad-grants-2026-10": [
@@ -6276,6 +6337,10 @@
   },
   {
    "date": "2026-11-27",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-28",
    "type": "page"
   }
  ],

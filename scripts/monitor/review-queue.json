@@ -1,18 +1,34 @@
 {
- "updatedAt": "2026-11-27",
+ "updatedAt": "2026-11-28",
  "items": [
+  {
+   "kind": "recheck",
+   "id": "v-fierce-oc2",
+   "title": "FIERCE 2nd Open Call – space-enabled green solutions (Űradat-alapú zöld megoldások KKV-knak)",
+   "url": "https://2nd-financing.project-fierce.eu/",
+   "outcome": "changed-unverified",
+   "detail": "not a funding call; status not on page; no deadline and not rolling; eligibility unclear; status unclear"
+  },
+  {
+   "kind": "recheck",
+   "id": "v-interreg-huhr-b-light-2-call1",
+   "title": "Interreg Magyarország–Horvátország B Light 2 – 1. felhívás KKV-k határon átnyúló együttműködésére",
+   "url": "https://investinbaranya.hu/en/b-light/",
+   "outcome": "changed-unverified",
+   "detail": "not a funding call; title not on page; status not on page; no deadline and not rolling; eligibility unclear; status unclear"
+  },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "unesco al fozan nemzetkozi dij 2027",
-   "url": "https://pafi.hu/p/unesco-al-fozan-nemzetkozi-dij-2027",
+   "title": "az ev verse",
+   "url": "https://pafi.hu/p/az-ev-verse",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "palyazati felhivas digitalis szinhazi egyuttmukodesek tamogatasara",
-   "url": "https://pafi.hu/p/palyazati-felhivas-digitalis-szinhazi-egyuttmukodesek-tamogatasara",
+   "title": "ohana allatvedelmi irodalmi dij",
+   "url": "https://pafi.hu/p/ohana-allatvedelmi-irodalmi-dij",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   }
  ]

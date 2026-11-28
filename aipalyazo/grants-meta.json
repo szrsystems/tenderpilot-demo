@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T16:04:43.943Z",
+ "updatedAt": "2026-11-28T15:00:02.189Z",
  "sourcesOk": true,
  "apiFailed": false,
  "euApiFailed": false,
@@ -7,21 +7,21 @@
   "palyazatApi": {
    "ok": true,
    "items": 17,
-   "lastOk": "2026-11-27T16:04:43.943Z"
+   "lastOk": "2026-11-28T15:00:02.189Z"
   },
   "euApi": {
    "ok": true,
-   "items": 272,
-   "lastOk": "2026-11-27T16:04:43.943Z"
+   "items": 269,
+   "lastOk": "2026-11-28T15:00:02.189Z"
   }
  },
  "counts": {
-  "total": 417,
+  "total": 414,
   "api": 17,
   "verified": 128,
-  "euAuto": 272,
+  "euAuto": 269,
   "hazai": 58,
-  "eu": 359,
+  "eu": 356,
   "excluded": 20
  },
  "needsReview": [
@@ -38,12 +38,12 @@
   "v-mfb-zold-lendulet-hitelprogram",
   "v-mfb-agrar-forgoeszkoz-hitelprogram-2025",
   "v-mfb-elelmiszeripari-forgoeszkoz-hitelprogram-2025",
-  "v-2025-1-1-1-iparjog",
   "v-ginop-plusz-4-1-1-23",
   "v-ginop-plusz-3-1-1-23",
   "v-vallalkozova-valast-elosegito-tamogatas",
   "v-eurostars-3-call-12",
   "v-euipo-sme-fund-2026",
+  "v-tef-health-oc2",
   "v-eureka-xecs-call6",
   "v-eif-investeu-unicredit-hu",
   "v-eif-sustainability-kh-hu",
@@ -51,11 +51,12 @@
   "v-garantiqa-kezesseg",
   "v-avhga-kezesseg",
   "v-eib-raiffeisen-lizing",
-  "v-2025-1-2-2-eureka",
-  "v-2024-1-2-1-he-partnerseg",
   "v-mfb-pvrk-forgoeszkoz-hitelprogram",
   "v-top-plusz-3-1-1-21",
-  "v-innowwide-call5-2026"
+  "v-innowwide-call5-2026",
+  "a-kap-rd40-2-26",
+  "a-kap-rd41-4-26",
+  "a-kap-rd09a-2-26"
  ],
  "droppedVerified": [
   {
@@ -160,6 +161,10 @@
   },
   {
    "id": "v-eureka-itea-2026",
+   "why": "lejárt"
+  },
+  {
+   "id": "v-ivf-visegrad-grants-2026-10",
    "why": "lejárt"
   },
   {
@@ -271,10 +276,6 @@
    "why": "monitor: closed: EU portál: nincs jövőbeli határidő"
   },
   {
-   "id": "v-ivf-visegrad-grants-2026-10",
-   "why": "monitor: closed: az oldal szerint: „Currently closed”"
-  },
-  {
    "id": "v-marc-impact-hu-2026",
    "why": "monitor: closed: az oldal szerint: „2026. szeptember 28.\nJelentkezési határidő (23:59)”"
   }
@@ -289,42 +290,6 @@
    "why": "Pénzügyi eszköz keret alapkezelőnek."
   },
   {
-   "code": "IKOP_PLUSZ-2.2.0-23",
-   "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
-  },
-  {
-   "code": "IKOP_PLUSZ-1.1.0-23",
-   "why": "Közösségi közlekedés, kijelölt kedvezményezett (BKK)."
-  },
-  {
-   "code": "DIMOP_PLUSZ-1.2.3/B2-24",
-   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret), vállalkozás nem pályázhat."
-  },
-  {
-   "code": "DIMOP_PLUSZ-1.2.3/A1-24",
-   "why": "Alapkezelői technikai felhívás."
-  },
-  {
-   "code": "IKOP_PLUSZ-2.1.0-23",
-   "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
-  },
-  {
-   "code": "IKOP_PLUSZ-1.2.0-23",
-   "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
-  },
-  {
-   "code": "DIMOP_PLUSZ-1.2.3/A2-24",
-   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
-  },
-  {
-   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
-   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
-  },
-  {
-   "code": "GINOP_PLUSZ-2.5.4-25",
-   "why": "Alapkezelői költségtérítés."
-  },
-  {
    "code": "DIMOP_PLUSZ-1.2.3/AB-1-24",
    "why": "Alapkezelői/bank költségtérítés."
   },
@@ -333,16 +298,52 @@
    "why": "Alapkezelői kezelési költségtérítés."
   },
   {
-   "code": "KEHOP_PLUSZ-3.1.12-25",
-   "why": "Közszféra kármentesítési felhívás."
+   "code": "GINOP_PLUSZ-2.5.4-25",
+   "why": "Alapkezelői költségtérítés."
+  },
+  {
+   "code": "IKOP_PLUSZ-2.2.0-23",
+   "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
+  },
+  {
+   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
+   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
+  },
+  {
+   "code": "DIMOP_PLUSZ-1.2.3/A2-24",
+   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
+  },
+  {
+   "code": "DIMOP_PLUSZ-1.2.3/A1-24",
+   "why": "Alapkezelői technikai felhívás."
+  },
+  {
+   "code": "DIMOP_PLUSZ-1.2.3/B2-24",
+   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret), vállalkozás nem pályázhat."
+  },
+  {
+   "code": "IKOP_PLUSZ-1.2.0-23",
+   "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
+  },
+  {
+   "code": "IKOP_PLUSZ-2.1.0-23",
+   "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
+  },
+  {
+   "code": "IKOP_PLUSZ-1.1.0-23",
+   "why": "Közösségi közlekedés, kijelölt kedvezményezett (BKK)."
+  },
+  {
+   "code": "GINOP_PLUSZ-1.4.6-24",
+   "why": "Hitelkeret alapkezelőnek (Budapest)."
   },
   {
    "code": "KEHOP_PLUSZ-3.1.11-25",
    "why": "Kármentesítés, nagy közszféra-projektek; keret lekötve."
   },
   {
-   "code": "GINOP_PLUSZ-1.4.6-24",
-   "why": "Hitelkeret alapkezelőnek (Budapest)."
+   "code": "KEHOP_PLUSZ-3.1.12-25",
+   "why": "Közszféra kármentesítési felhívás."
   },
   {
    "code": "GINOP_PLUSZ-1.4.7-24",
@@ -363,14 +364,53 @@
  ],
  "changes": [
   {
+   "id": "pg-2025-1.1.1-BAY_VOUCHER",
+   "type": "szabad-keret",
+   "from": 215469119,
+   "to": 165469119,
+   "title": "KKV-k számára nyújtandó K+F+I szolgáltatások"
+  },
+  {
+   "id": "pg-EFOP_PLUSZ-4.1.2-25",
+   "type": "szabad-keret",
+   "from": 149254161,
+   "to": 0,
+   "title": "Fogyatékos és sajátos nevelési igényű fiatalok munkatapasztalat szerzésének támogatása, munkakompetenciák fejlesztése"
+  },
+  {
    "id": "eu-HORIZON-CL5-2027-07-D3-25",
-   "type": "removed",
-   "title": "Fejlett TSO vezérlőtermek a hálózat átláthatóságáért, stabilitásáért és rezilienciájáért"
+   "type": "new",
+   "title": "Advanced TSO control rooms to enhance grid observability, stability and resilience"
   },
   {
    "id": "eu-HORIZON-CL5-2027-07-D3-11",
+   "type": "new",
+   "title": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants"
+  },
+  {
+   "id": "eu-HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
    "type": "removed",
-   "title": "Vízenergia-technológiák demonstrációja meglévő erőművek hatékony felújításához"
+   "title": "Női vezetői kategória"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2026-11-D3-04",
+   "type": "removed",
+   "title": "Megújuló üzemanyag-technológiák kockázatcsökkentése közbeszerzéssel"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2027-04-Two-Stage-D2-07",
+   "type": "removed",
+   "title": "Újszerű akkumulátor-koncepciók és fejlett anyagok alkalmazása"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2027-03-D5-18",
+   "type": "removed",
+   "title": "Fokozott elektromos működés és akkumulátor-tartósság"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2027-03-D5-17",
+   "type": "removed",
+   "title": "Innovatív megoldások a vízi közlekedés környezeti terhelésének csökkentésére"
   }
  ]
 }
