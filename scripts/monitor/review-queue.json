@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-11-29",
  "items": [
   {
    "kind": "recheck",
    "id": "v-fierce-oc2",
    "title": "FIERCE 2nd Open Call – space-enabled green solutions (Űradat-alapú zöld megoldások KKV-knak)",
    "url": "https://2nd-financing.project-fierce.eu/",
-   "outcome": "changed-unverified",
-   "detail": "not a funding call; status not on page; no deadline and not rolling; eligibility unclear; status unclear"
+   "outcome": "closed",
+   "detail": "az oldal szerint: „This Open Call closed on 09/11/2026”"
   },
   {
    "kind": "recheck",
@@ -15,21 +15,7 @@
    "title": "Interreg Magyarország–Horvátország B Light 2 – 1. felhívás KKV-k határon átnyúló együttműködésére",
    "url": "https://investinbaranya.hu/en/b-light/",
    "outcome": "changed-unverified",
-   "detail": "not a funding call; title not on page; status not on page; no deadline and not rolling; eligibility unclear; status unclear"
-  },
-  {
-   "kind": "benchmark-new",
-   "source": "pafi",
-   "title": "az ev verse",
-   "url": "https://pafi.hu/p/az-ev-verse",
-   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
-  },
-  {
-   "kind": "benchmark-new",
-   "source": "pafi",
-   "title": "ohana allatvedelmi irodalmi dij",
-   "url": "https://pafi.hu/p/ohana-allatvedelmi-irodalmi-dij",
-   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+   "detail": "deadline 2028-12-31 not in its quote"
   }
  ]
 }
