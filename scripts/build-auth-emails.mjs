@@ -18,8 +18,8 @@ const FONT = "-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 
 // No images: many clients block them by default, so the logo is drawn with a table cell.
 const logo = `<table cellpadding="0" cellspacing="0" border="0" role="presentation"><tr>
-<td width="30" height="30" align="center" valign="middle" style="width:30px;height:30px;background-color:${BRAND};border-radius:7px;font-family:${FONT};font-size:13px;font-weight:800;color:#ffffff;line-height:30px;">AI</td>
-<td style="padding-left:10px;font-family:${FONT};font-size:19px;font-weight:700;color:#111827;letter-spacing:-0.3px;">AI<span style="color:${BRAND};">pályázó</span></td>
+<td width="30" height="30" align="center" valign="middle" style="width:30px;height:30px;background-color:${BRAND};border-radius:7px;font-family:${FONT};font-size:13px;font-weight:800;color:#ffffff;line-height:30px;letter-spacing:-0.5px;">PÉ</td>
+<td style="padding-left:10px;font-family:${FONT};font-size:19px;font-weight:700;color:#111827;letter-spacing:-0.3px;">Pályázati <span style="color:${BRAND};">Értesítő</span></td>
 </tr></table>`;
 
 const button = (href, label) => `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="margin:0 0 24px;"><tr>

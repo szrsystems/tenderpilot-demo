@@ -11,7 +11,7 @@ function sourceLabel(lead: { utm_source?: string | null; utm_campaign?: string |
   return [lead.utm_source, lead.utm_campaign, lead.utm_medium].filter(Boolean).join(' / ');
 }
 
-export const FROM = 'Pályázati Értesítő <noreply@aipalyazo.hu>';
+export const FROM = 'Pályázati Értesítő <noreply@palyazati-ertesito.hu>';
 export const PARTNER_NAME_DEFAULT = 'DFT-Hungária';
 export const PRIVACY_URL = 'https://palyazati-ertesito.hu/aipalyazo/adatvedelem.html';
 export const MAX_NOTIFY_ATTEMPTS = 5;

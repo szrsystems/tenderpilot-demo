@@ -3,7 +3,7 @@
 // =========================================================================
 // For every user who has the weekly e-mail report enabled AND a filled-in
 // cégprofil, this matches the live grant list to their profile and sends a
-// personalised Hungarian summary via Resend (from noreply@aipalyazo.hu).
+// personalised Hungarian summary via Resend (from noreply@palyazati-ertesito.hu).
 //
 // Triggered by a GitHub Actions cron (weekly). Protected by a shared secret:
 // the caller must send  x-cron-secret: <CRON_SECRET>.
@@ -33,7 +33,7 @@ const GRANTS_URL = 'https://palyazati-ertesito.hu/aipalyazo/grants_live.json';
 const UNSUB_PAGE = 'https://palyazati-ertesito.hu/aipalyazo/leiratkozas.html';
 const UNSUB_API = `${SUPABASE_URL}/functions/v1/unsubscribe`;
 const PORTAL_URL = 'https://palyazati-ertesito.hu/aipalyazo/portal.html';
-const FROM = 'Pályázati Értesítő <noreply@aipalyazo.hu>';
+const FROM = 'Pályázati Értesítő <noreply@palyazati-ertesito.hu>';
 
 function esc(s: unknown) {
   return String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] as string));
