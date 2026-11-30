@@ -403,10 +403,6 @@
   "en": "Assessing the effect of airport operations on air quality and noise in nearby communities",
   "hu": "Repülőtéri műveletek hatása a levegőminőségre és a zajszintre"
  },
- "eu-HORIZON-CL5-2027-03-D5-03": {
-  "en": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)",
-  "hu": "Adatvezérelt körforgásos gazdaság az e-mobilitáshoz"
- },
  "eu-HORIZON-CL5-2027-04-Two-Stage-D5-09": {
   "en": "Noise reduction breakthroughs for new ultraefficient aircraft",
   "hu": "Zajcsökkentési áttörések új, ultrahatékony repülőgépekhez"
@@ -891,14 +887,6 @@
   "en": "Women Leadership Category",
   "hu": "Női vezetői kategória"
  },
- "eu-HORIZON-CL5-2027-04-Two-Stage-D2-07": {
-  "en": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
-  "hu": "Új generációs akkumulátor-koncepciók és fejlett anyagok"
- },
- "eu-HORIZON-CL5-2027-03-D5-18": {
-  "en": "Enhanced electric operation and battery durability (ZEWT Partnership)",
-  "hu": "Fokozott elektromos működés és akkumulátor-tartósság (ZEWT)"
- },
  "eu-HORIZON-CL5-2027-03-D5-17": {
   "en": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
   "hu": "Vízi közlekedés környezeti hatásának csökkentése (ZEWT)"
@@ -910,5 +898,37 @@
  "eu-HORIZON-CL6-2027-01-ZEROPOLLUTION-03": {
   "en": "Improve the capacity to monitor and reduce air pollution from agriculture",
   "hu": "Mezőgazdasági légszennyezés monitoringja és csökkentése"
+ },
+ "eu-HORIZON-CL5-2026-11-D3-04": {
+  "en": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains",
+  "hu": "Megújuló üzemanyag technológiák kockázatcsökkentése közös közbeszerzéssel"
+ },
+ "eu-HORIZON-CL5-2027-03-D5-16": {
+  "en": "Autonomous vessels in short sea shipping and inland waterways",
+  "hu": "Autonóm hajók a parti hajózásban és a belföldi vízi utakon"
+ },
+ "eu-HORIZON-CL5-2027-03-D5-08": {
+  "en": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation",
+  "hu": "Fenntartható repülőgép-tervezés és additív gyártás a klímasemleges aviatikáért"
+ },
+ "eu-HORIZON-CL5-2027-03-D5-06": {
+  "en": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)",
+  "hu": "Elektromos járművek tüzének megelőzése és mérséklése zárt terekben"
+ },
+ "eu-HORIZON-CL6-2027-01-BIODIV-09": {
+  "en": "Enhancing the competitiveness of organic crop breeding: focus on intercropping adapted varieties",
+  "hu": "Ökológiai növényfajták versenyképességének növelése: kultúrnövény-társítások"
+ },
+ "eu-HORIZON-CL6-2027-01-BIODIV-08": {
+  "en": "Fostering common farmland birds and mammals for resilient food production systems",
+  "hu": "Mezei madarak és emlősök szerepe az ellenálló élelmiszerrendszerekben"
+ },
+ "eu-HORIZON-CL6-2027-01-CIRCBIO-06": {
+  "en": "Towards a Europe of Bioeconomy Places",
+  "hu": "A bioalapú gazdaság régiói Európában"
+ },
+ "eu-HORIZON-CL6-2027-01-BIODIV-07": {
+  "en": "Health of ecosystems and wild species, predictions and impacts on human health, in the face of existing and emerging stressors, from a One Health approach",
+  "hu": "Ökoszisztémák és vadon élő fajok egészsége az Egészségünk egy van szemléletben"
  }
 }

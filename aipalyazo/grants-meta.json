@@ -1,37 +1,33 @@
 {
- "updatedAt": "2026-11-29T15:00:12.742Z",
+ "updatedAt": "2026-11-30T18:07:16.285Z",
  "sourcesOk": true,
  "apiFailed": false,
  "euApiFailed": false,
  "sources": {
   "palyazatApi": {
    "ok": true,
-   "items": 17,
-   "lastOk": "2026-11-29T15:00:12.742Z"
+   "items": 16,
+   "lastOk": "2026-11-30T18:07:16.285Z"
   },
   "euApi": {
    "ok": true,
-   "items": 264,
-   "lastOk": "2026-11-29T15:00:12.742Z"
+   "items": 269,
+   "lastOk": "2026-11-30T18:07:16.285Z"
   }
  },
  "counts": {
-  "total": 409,
-  "api": 17,
+  "total": 413,
+  "api": 16,
   "verified": 128,
-  "euAuto": 264,
-  "hazai": 58,
-  "eu": 351,
+  "euAuto": 269,
+  "hazai": 57,
+  "eu": 356,
   "excluded": 20
  },
  "needsReview": [
   {
    "code": "GINOP_PLUSZ-2.1.3-24",
    "title": "KKV-k innovációs képességének támogatása"
-  },
-  {
-   "code": "EFOP_PLUSZ-4.1.2-25",
-   "title": "Fogyatékos és sajátos nevelési igényű fiatalok munkatapasztalat szerzésének támogatása, munkakompetenciák fejlesztése"
   }
  ],
  "staleVerified": [
@@ -42,8 +38,10 @@
   "v-ginop-plusz-4-1-1-23",
   "v-ginop-plusz-3-1-1-23",
   "v-vallalkozova-valast-elosegito-tamogatas",
+  "v-horizon-eic-2026-accelerator-01",
   "v-eurostars-3-call-12",
   "v-euipo-sme-fund-2026",
+  "v-eitfood-poc-cofin-2026",
   "v-eureka-xecs-call6",
   "v-eif-investeu-unicredit-hu",
   "v-eif-sustainability-kh-hu",
@@ -111,10 +109,6 @@
   },
   {
    "id": "v-eitrm-kava14-ris",
-   "why": "lejárt"
-  },
-  {
-   "id": "v-eitrm-kava14-upscaling",
    "why": "lejárt"
   },
   {
@@ -278,8 +272,12 @@
    "why": "monitor: closed: EU portál: nincs jövőbeli határidő"
   },
   {
+   "id": "v-eitrm-kava14-upscaling",
+   "why": "monitor: closed: az oldal szerint: „This call is CLOSED”"
+  },
+  {
    "id": "v-marc-impact-hu-2026",
-   "why": "monitor: closed: az oldal szerint: „Jelentkezési határidő (23:59)”"
+   "why": "monitor: closed: az oldal szerint: „2026. szeptember 28.\nJelentkezési határidő (23:59)”"
   }
  ],
  "excluded": [
@@ -292,12 +290,20 @@
    "why": "Pénzügyi eszköz keret alapkezelőnek."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
-   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
+   "code": "IKOP_PLUSZ-2.2.0-23",
+   "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
+  },
+  {
+   "code": "IKOP_PLUSZ-2.1.0-23",
+   "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
   },
   {
    "code": "IKOP_PLUSZ-1.1.0-23",
    "why": "Közösségi közlekedés, kijelölt kedvezményezett (BKK)."
+  },
+  {
+   "code": "IKOP_PLUSZ-1.2.0-23",
+   "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
   },
   {
    "code": "DIMOP_PLUSZ-1.2.3/A1-24",
@@ -308,18 +314,6 @@
    "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret), vállalkozás nem pályázhat."
   },
   {
-   "code": "IKOP_PLUSZ-2.1.0-23",
-   "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
-  },
-  {
-   "code": "IKOP_PLUSZ-1.2.0-23",
-   "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
-  },
-  {
-   "code": "IKOP_PLUSZ-2.2.0-23",
-   "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
-  },
-  {
    "code": "DIMOP_PLUSZ-1.2.3/A2-24",
    "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
   },
@@ -328,28 +322,32 @@
    "why": "Alapkezelői/bank költségtérítés."
   },
   {
-   "code": "DIMOP_PLUSZ-5.1.4-2-26",
-   "why": "Alapkezelői kezelési költségtérítés."
+   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
+   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
   },
   {
    "code": "GINOP_PLUSZ-2.5.4-25",
    "why": "Alapkezelői költségtérítés."
   },
   {
-   "code": "GINOP_PLUSZ-1.4.7-24",
-   "why": "Alapkezelői/közvetítői költségtérítés."
+   "code": "DIMOP_PLUSZ-5.1.4-2-26",
+   "why": "Alapkezelői kezelési költségtérítés."
+  },
+  {
+   "code": "GINOP_PLUSZ-1.4.6-24",
+   "why": "Hitelkeret alapkezelőnek (Budapest)."
   },
   {
    "code": "KEHOP_PLUSZ-3.1.11-25",
    "why": "Kármentesítés, nagy közszféra-projektek; keret lekötve."
   },
   {
-   "code": "KEHOP_PLUSZ-3.1.12-25",
-   "why": "Közszféra kármentesítési felhívás."
+   "code": "GINOP_PLUSZ-1.4.7-24",
+   "why": "Alapkezelői/közvetítői költségtérítés."
   },
   {
-   "code": "GINOP_PLUSZ-1.4.6-24",
-   "why": "Hitelkeret alapkezelőnek (Budapest)."
+   "code": "KEHOP_PLUSZ-3.1.12-25",
+   "why": "Közszféra kármentesítési felhívás."
   },
   {
    "code": "GINOP_PLUSZ-1.1.5-24",
@@ -366,89 +364,64 @@
  ],
  "changes": [
   {
-   "id": "eu-HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
+   "id": "eu-HORIZON-CL5-2026-11-D3-04",
    "type": "new",
-   "title": "Women Leadership Category"
-  },
-  {
-   "id": "eu-HORIZON-CL5-2027-04-Two-Stage-D2-07",
-   "type": "new",
-   "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)"
-  },
-  {
-   "id": "eu-HORIZON-CL5-2027-03-D5-18",
-   "type": "new",
-   "title": "Enhanced electric operation and battery durability (ZEWT Partnership)"
-  },
-  {
-   "id": "eu-HORIZON-CL5-2027-03-D5-17",
-   "type": "new",
-   "title": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-01-BIODIV-01",
-   "type": "new",
-   "title": "Integrating Remote Sensing and in-situ observations of Biodiversity, towards a fully interoperable observation and data framework"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-01-ZEROPOLLUTION-03",
-   "type": "new",
-   "title": "Improve the capacity to monitor and reduce air pollution from agriculture"
-  },
-  {
-   "id": "eu-cs-47038289",
-   "type": "removed",
-   "title": "Support to the implementation of Multi-Country Projects (MCPs) — kaszkád (FSTP) nyílt felhívás"
-  },
-  {
-   "id": "eu-cs-46945037",
-   "type": "removed",
-   "title": "Experimental local action for EU missions: knowledge institutions as focal points of transdisciplinary research and innovation activities with European outreach — kaszkád (FSTP) nyílt felhívás"
+   "title": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains"
   },
   {
    "id": "eu-HORIZON-CL5-2027-03-D5-16",
-   "type": "removed",
-   "title": "Autonóm hajók a parti és a belföldi vízi közlekedésben"
+   "type": "new",
+   "title": "Autonomous vessels in short sea shipping and inland waterways"
   },
   {
    "id": "eu-HORIZON-CL5-2027-03-D5-08",
-   "type": "removed",
-   "title": "Fenntartható repülőgép-tervezés és additív gyártás a klímasemlegességért"
+   "type": "new",
+   "title": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation"
   },
   {
    "id": "eu-HORIZON-CL5-2027-03-D5-06",
-   "type": "removed",
-   "title": "Elektromos járművek tűzvédelme és megelőzése zárt térben"
+   "type": "new",
+   "title": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)"
   },
   {
    "id": "eu-HORIZON-CL6-2027-01-BIODIV-09",
-   "type": "removed",
-   "title": "Ökologikus növénynemesítés versenyképességének növelése"
+   "type": "new",
+   "title": "Enhancing the competitiveness of organic crop breeding: focus on intercropping adapted varieties"
   },
   {
    "id": "eu-HORIZON-CL6-2027-01-BIODIV-08",
-   "type": "removed",
-   "title": "Mezei madarak és emlősök szerepe az élelmiszer-termelésben"
+   "type": "new",
+   "title": "Fostering common farmland birds and mammals for resilient food production systems"
   },
   {
    "id": "eu-HORIZON-CL6-2027-01-CIRCBIO-06",
-   "type": "removed",
-   "title": "Bioalapú gazdasági régiók fejlesztése Európában"
+   "type": "new",
+   "title": "Towards a Europe of Bioeconomy Places"
   },
   {
    "id": "eu-HORIZON-CL6-2027-01-BIODIV-07",
-   "type": "removed",
-   "title": "Ökoszisztémák egészsége és hatása az emberi egészségre"
+   "type": "new",
+   "title": "Health of ecosystems and wild species, predictions and impacts on human health, in the face of existing and emerging stressors, from a One Health approach"
   },
   {
-   "id": "eu-HORIZON-NEB-2027-01-REGEN-04",
+   "id": "pg-EFOP_PLUSZ-4.1.2-25",
    "type": "removed",
-   "title": "Támogató környezetek egy fenntartható és körforgásos építőiparért"
+   "title": "Fogyatékos és sajátos nevelési igényű fiatalok munkatapasztalat szerzésének támogatása, munkakompetenciák fejlesztése"
   },
   {
-   "id": "eu-HORIZON-CL5-2027-07-D3-16",
+   "id": "eu-HORIZON-CL5-2027-04-Two-Stage-D2-07",
    "type": "removed",
-   "title": "Ipari folyamatok és berendezések innovatív és skálázható tandem technológiákhoz"
+   "title": "Új generációs akkumulátor-koncepciók és fejlett anyagok"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2027-03-D5-18",
+   "type": "removed",
+   "title": "Fokozott elektromos működés és akkumulátor-tartósság (ZEWT)"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2027-03-D5-03",
+   "type": "removed",
+   "title": "Adatvezérelt körforgásos gazdaság az e-mobilitáshoz"
   }
  ]
 }
