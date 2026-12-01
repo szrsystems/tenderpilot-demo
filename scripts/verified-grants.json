@@ -765,10 +765,12 @@
    "confidence": "high",
    "scope": "hazai",
    "requires": {
-    "farmer": true
+    "farmer": true,
+    "applicant_only": "Csak elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat — ha a cége ilyen elismeréssel rendelkezik, jogosult lehet."
    },
    "requiresEvidence": {
-    "farmer": "Elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat; 3. szakasz 2026.11.05–12.16."
+    "farmer": "Elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat; 3. szakasz 2026.11.05–12.16.",
+    "applicant_only": "Elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat."
    }
   },
   {
@@ -5445,10 +5447,12 @@
    "confidence": "medium",
    "scope": "hazai",
    "requires": {
-    "tourism_ntak": true
+    "tourism_ntak": true,
+    "applicant_only": "Csak kiegészítő támogatás: annak jár, akinek a KTH már megítélt egy 1–2 M Ft-os Start Kölcsönt, és NTAK-regisztrált legkisebb turisztikai vállalkozás."
    },
    "requiresEvidence": {
-    "tourism_ntak": "Turisztikai vállalkozások, egyéni vállalkozók, adószámos magánszemélyek, akik a Nemzeti Turisztikai Adatszolgáltató Központban (NTAK) regisztrációval rendelkez…"
+    "tourism_ntak": "Turisztikai vállalkozások, egyéni vállalkozók, adószámos magánszemélyek, akik a Nemzeti Turisztikai Adatszolgáltató Központban (NTAK) regisztrációval rendelkez…",
+    "applicant_only": "feltétel, hogy a KTH 1–2 M Ft közötti Start Kölcsönt ítéljen meg"
    }
   },
   {
@@ -5588,6 +5592,49 @@
    },
    "requiresEvidence": {
     "consortium": "Legalább egy magyar és egy horvát KKV partner (2–4 partner)."
+   }
+  },
+  {
+   "code": "KAP-RD09a-2-26",
+   "title": "Mezőgazdasági kisüzemek beruházási támogatása",
+   "issuer": "KAP Stratégiai Terv (kap.gov.hu)",
+   "cat": "Mezőgazdaság",
+   "type": "grant",
+   "rate": null,
+   "deadline": "2027-04-28",
+   "rolling": false,
+   "windowOpen": "2026-06-18",
+   "sizeClasses": [
+    "mikrovállalkozás",
+    "kisvállalkozás"
+   ],
+   "regions": [],
+   "url": "https://kap.gov.hu/node/3569",
+   "source": "kap.gov.hu",
+   "scope": "hazai",
+   "id": "v-kap-rd09a-2-26",
+   "amount": "max. 10 M Ft / kedvezményezett (teljes keret 15 Mrd Ft)",
+   "keret": 15000000000,
+   "note": "Csak mezőgazdasági őstermelők, mezőgazdasági egyéni vállalkozók és szociális szövetkezetek, 5 000–10 000 euró STÉ közötti üzemmérettel; Kft. nem pályázhat. Beadás 2026.06.18–2027.04.28.",
+   "sources": [
+    "https://kap.gov.hu/node/3569",
+    "https://kap.gov.hu/sites/default/files/2026-08/KAP-RD09a-2-26-%20Mez%C5%91gazdas%C3%A1gi%20kis%C3%BCzemek%20beruh%C3%A1z%C3%A1si%20t%C3%A1mogat%C3%A1sa.pdf"
+   ],
+   "verifiedAt": "2026-12-01",
+   "confidence": "medium",
+   "requires": {
+    "farmer": true,
+    "legal_forms": [
+     "EV",
+     "Szövetkezet"
+    ],
+    "legal_forms_label": "mezőgazdasági őstermelő, mezőgazdasági egyéni vállalkozó vagy szociális szövetkezet (5–10 ezer euró STÉ közötti üzemméret)",
+    "applicant_only": "Csak 5 000–10 000 euró standard termelési értékű (STÉ) mezőgazdasági kisüzem pályázhat — ellenőrizze az üzemméretet."
+   },
+   "requiresEvidence": {
+    "farmer": "Mezőgazdasági kisüzemek beruházási támogatása",
+    "legal_forms": "Kedvezményezett: mezőgazdasági őstermelő, mezőgazdasági egyéni vállalkozó, szociális szövetkezet (felhívás, 2026-08).",
+    "applicant_only": "Üzemméret: 5 000–10 000 euró STÉ (felhívás, 2026-08)."
    }
   }
  ]

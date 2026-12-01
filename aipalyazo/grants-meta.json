@@ -1,51 +1,46 @@
 {
- "updatedAt": "2026-11-26T16:17:22.548Z",
+ "updatedAt": "2026-11-30T18:07:16.285Z",
  "sourcesOk": true,
  "apiFailed": false,
  "euApiFailed": false,
  "sources": {
   "palyazatApi": {
    "ok": true,
-   "items": 17,
-   "lastOk": "2026-11-26T16:17:22.548Z"
+   "items": 16,
+   "lastOk": "2026-11-30T18:07:16.285Z"
   },
   "euApi": {
    "ok": true,
-   "items": 274,
-   "lastOk": "2026-11-26T16:17:22.548Z"
+   "items": 269,
+   "lastOk": "2026-11-30T18:07:16.285Z"
   }
  },
  "counts": {
-  "total": 419,
-  "api": 17,
-  "verified": 128,
-  "euAuto": 274,
-  "hazai": 58,
-  "eu": 361,
-  "excluded": 20
+  "total": 411,
+  "api": 16,
+  "verified": 127,
+  "euAuto": 268,
+  "hazai": 57,
+  "eu": 354,
+  "excluded": 0
  },
  "needsReview": [
   {
-   "code": "KEHOP_PLUSZ-5.1.0-26",
-   "title": "Igazságos Átmenet Alap (JTF) KKV Hitelprogram"
-  },
-  {
    "code": "GINOP_PLUSZ-2.1.3-24",
    "title": "KKV-k innovációs képességének támogatása"
-  },
-  {
-   "code": "EFOP_PLUSZ-4.1.2-25",
-   "title": "Fogyatékos és sajátos nevelési igényű fiatalok munkatapasztalat szerzésének támogatása, munkakompetenciák fejlesztése"
   }
  ],
  "staleVerified": [
   "v-mfb-zold-lendulet-hitelprogram",
   "v-mfb-agrar-forgoeszkoz-hitelprogram-2025",
   "v-mfb-elelmiszeripari-forgoeszkoz-hitelprogram-2025",
+  "v-2025-1-1-1-iparjog",
   "v-ginop-plusz-4-1-1-23",
   "v-ginop-plusz-3-1-1-23",
   "v-vallalkozova-valast-elosegito-tamogatas",
+  "v-horizon-eic-2026-accelerator-01",
   "v-eurostars-3-call-12",
+  "v-euipo-sme-fund-2026",
   "v-eureka-xecs-call6",
   "v-eif-investeu-unicredit-hu",
   "v-eif-sustainability-kh-hu",
@@ -53,9 +48,13 @@
   "v-garantiqa-kezesseg",
   "v-avhga-kezesseg",
   "v-eib-raiffeisen-lizing",
+  "v-2025-1-2-2-eureka",
+  "v-2024-1-2-1-he-partnerseg",
   "v-mfb-pvrk-forgoeszkoz-hitelprogram",
   "v-top-plusz-3-1-1-21",
-  "v-innowwide-call5-2026"
+  "v-innowwide-call5-2026",
+  "a-kap-rd40-2-26",
+  "a-kap-rd41-4-26"
  ],
  "droppedVerified": [
   {
@@ -111,7 +110,7 @@
    "why": "lejárt"
   },
   {
-   "id": "v-eitrm-kava14-upscaling",
+   "id": "v-eitfood-poc-cofin-2026",
    "why": "lejárt"
   },
   {
@@ -275,8 +274,12 @@
    "why": "monitor: closed: EU portál: nincs jövőbeli határidő"
   },
   {
+   "id": "v-eitrm-kava14-upscaling",
+   "why": "monitor: closed: az oldal szerint: „This call is CLOSED”"
+  },
+  {
    "id": "v-marc-impact-hu-2026",
-   "why": "monitor: closed: az oldal szerint: „Jelentkezési határidő (23:59)”"
+   "why": "monitor: closed: az oldal szerint: „2026. szeptember 28.\nJelentkezési határidő (23:59)”"
   }
  ],
  "excluded": [
@@ -289,8 +292,8 @@
    "why": "Pénzügyi eszköz keret alapkezelőnek."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
-   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
+   "code": "IKOP_PLUSZ-2.2.0-23",
+   "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
   },
   {
    "code": "IKOP_PLUSZ-2.1.0-23",
@@ -301,8 +304,8 @@
    "why": "Közösségi közlekedés, kijelölt kedvezményezett (BKK)."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/A2-24",
-   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
+   "code": "IKOP_PLUSZ-1.2.0-23",
+   "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
   },
   {
    "code": "DIMOP_PLUSZ-1.2.3/A1-24",
@@ -313,16 +316,16 @@
    "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret), vállalkozás nem pályázhat."
   },
   {
-   "code": "IKOP_PLUSZ-1.2.0-23",
-   "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
-  },
-  {
-   "code": "IKOP_PLUSZ-2.2.0-23",
-   "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
+   "code": "DIMOP_PLUSZ-1.2.3/A2-24",
+   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
   },
   {
    "code": "DIMOP_PLUSZ-1.2.3/AB-1-24",
    "why": "Alapkezelői/bank költségtérítés."
+  },
+  {
+   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
+   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
   },
   {
    "code": "GINOP_PLUSZ-2.5.4-25",
@@ -333,16 +336,16 @@
    "why": "Alapkezelői kezelési költségtérítés."
   },
   {
-   "code": "GINOP_PLUSZ-1.4.7-24",
-   "why": "Alapkezelői/közvetítői költségtérítés."
-  },
-  {
    "code": "GINOP_PLUSZ-1.4.6-24",
    "why": "Hitelkeret alapkezelőnek (Budapest)."
   },
   {
    "code": "KEHOP_PLUSZ-3.1.11-25",
    "why": "Kármentesítés, nagy közszféra-projektek; keret lekötve."
+  },
+  {
+   "code": "GINOP_PLUSZ-1.4.7-24",
+   "why": "Alapkezelői/közvetítői költségtérítés."
   },
   {
    "code": "KEHOP_PLUSZ-3.1.12-25",
@@ -361,61 +364,9 @@
    "why": "Csak közintézmények, egyházak, nonprofitok; 2026-09-25-én zár."
   }
  ],
- "changes": [
-  {
-   "id": "eu-CREA-MEDIA-2027-DEVSLATE",
-   "type": "new",
-   "title": "European slate development"
-  },
-  {
-   "id": "eu-HORIZON-CL5-2026-11-D3-06",
-   "type": "new",
-   "title": "Resource assessment for deep sedimentary and basement reservoirs"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-02-CLIMATE-04",
-   "type": "new",
-   "title": "Unlocking a safe operating space for Antarctica and the Southern Ocean"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-02-FARM2FORK-01",
-   "type": "new",
-   "title": "Increasing the resilience of agriculture in water and nutrient-scarce environments through digital innovations"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-02-CLIMATE-03",
-   "type": "new",
-   "title": "Carbon farming innovation and scale-up"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-02-CLIMATE-02",
-   "type": "new",
-   "title": "Strengthening evidence-based policies for the resilience of European agriculture and forestry and related supply chains against crises and systemic risks"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-02-CLIMATE-01",
-   "type": "new",
-   "title": "Governance, sustainable development and international politics of a future ice-free Arctic"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-02-FARM2FORK-03",
-   "type": "new",
-   "title": "Microbiome for terrestrial livestock sustainability and health within a One Health approach"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-02-FARM2FORK-08",
-   "type": "new",
-   "title": "AI-powered foodome characterization"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-01-BIODIV-01",
-   "type": "removed",
-   "title": "Távérzékelés és helyszíni biodiverzitási megfigyelések integrálása"
-  },
-  {
-   "id": "eu-HORIZON-CL6-2027-01-ZEROPOLLUTION-03",
-   "type": "removed",
-   "title": "Mezőgazdasági légszennyezés monitoringjának és csökkentésének fejlesztése"
-  }
- ]
+ "changes": [],
+ "offlineRebuild": {
+  "at": "2026-12-01",
+  "apiDataFrom": "2026-11-30T18:07:16.285Z"
+ }
 }

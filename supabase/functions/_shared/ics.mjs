@@ -52,7 +52,7 @@ export function icsUid(id) {
  */
 export function buildICS(list, opts = {}) {
   const stamp = icsStamp(opts.now ?? new Date());
-  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//AIpalyazo//Hataridok//HU', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//PalyazatiErtesito//Hataridok//HU', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
     'X-WR-CALNAME:' + icsEscape(opts.calName ?? 'Pályázati Értesítő határidők'), 'X-WR-TIMEZONE:Europe/Budapest'];
   if (opts.refresh) lines.push('REFRESH-INTERVAL;VALUE=DURATION:' + opts.refresh, 'X-PUBLISHED-TTL:' + opts.refresh);
   let n = 0;

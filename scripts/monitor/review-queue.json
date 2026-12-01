@@ -1,251 +1,231 @@
 {
- "updatedAt": "2026-11-26",
+ "updatedAt": "2026-11-30",
  "items": [
   {
-   "kind": "deadline-changed",
-   "id": "v-ngi-restack",
-   "title": "NLnet Restack – Open Internet Stack fund (Nyílt internetes technológiai verem – NGI)",
-   "url": "https://nlnet.nl/restack/",
-   "outcome": "auto-fixed",
-   "detail": "oldal szerint: „Next deadline January 3, 2027”"
+   "kind": "recheck",
+   "id": "v-horizon-eic-2026-accelerator-01",
+   "title": "EIC Accelerator 2026 – Open & Challenges (EIC Accelerator: mélytech startupok/KKV-k skálázása)",
+   "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+   "outcome": "changed-unverified",
+   "detail": "amount quote not on page"
   },
   {
-   "kind": "deadline-changed",
-   "id": "v-ngi-codesupply",
-   "title": "NLnet CodeSupply – software supply chain security (Szoftver-ellátási lánc biztonsága)",
-   "url": "https://nlnet.nl/codesupply/",
-   "outcome": "auto-fixed",
-   "detail": "oldal szerint: „Next deadline January 3, 2027”"
+   "kind": "recheck",
+   "id": "v-eitrm-kava14-ris",
+   "title": "KAVA Call 14 – RIS Innovation Projects (Nyersanyag-innovációs projektek RIS-országokban)",
+   "url": "https://eitrawmaterials.eu/call-ris-projects",
+   "outcome": "closed",
+   "detail": "az oldal szerint: „Final Submission Date: Friday 16 October 2026, 13.00 CET”"
   },
   {
-   "kind": "new",
-   "source": "eit",
-   "url": "https://www.eit.europa.eu/our-activities/opportunities/eit-regional-innovation-booster-poland-open-call-202627",
-   "title": "EIT Regional Innovation Booster Poland Open Call 2026/27",
-   "detail": "no deadline and not rolling"
-  },
-  {
-   "kind": "new",
-   "source": "eit",
-   "url": "https://www.eit.europa.eu/our-activities/opportunities/resilience-roadmaps",
-   "title": "Resilience Roadmaps",
-   "detail": "status not on page; no deadline and not rolling"
+   "kind": "recheck",
+   "id": "v-eitfood-poc-cofin-2026",
+   "title": "Proof-of-Concept Co-Financing Instrument (Agrárélelmiszer-startupok pilot projektjeinek társfinanszírozása)",
+   "url": "https://www.eitfood.eu/open-calls/proof-of-concept-co-financing-instrument-2",
+   "outcome": "closed",
+   "detail": "az oldal szerint: „Closed”"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "deak ferenc igazsagugyi karrier osztondij",
-   "url": "https://pafi.hu/p/deak-ferenc-igazsagugyi-karrier-osztondij",
+   "title": "mecs 11",
+   "url": "https://pafi.hu/p/mecs-11",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "persons with disabilities opportunities for labour inclusion and social protection through the life course horizon cl2 2027 01 transfo 07",
-   "url": "https://pafi.hu/p/persons-with-disabilities-opportunities-for-labour-inclusion-and-social-protection-through-the-life-course-horizon-cl2-2027-01-transfo-07",
+   "title": "nagy karacsonyi szinezo verseny ovodasoknak es kisiskolasoknak",
+   "url": "https://pafi.hu/p/nagy-karacsonyi-szinezo-verseny-ovodasoknak-es-kisiskolasoknak",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "ai4creatives support platform embracing a fair ai revolution horizon cl2 2027 01 heritage 02",
-   "url": "https://pafi.hu/p/ai4creatives-support-platform-embracing-a-fair-ai-revolution-horizon-cl2-2027-01-heritage-02",
+   "title": "open topic on increasing security of citizens against terrorism including in public spaces horizon cl3 2027 01 fct 04",
+   "url": "https://pafi.hu/p/open-topic-on-increasing-security-of-citizens-against-terrorism-including-in-public-spaces-horizon-cl3-2027-01-fct-04",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "future proofing sustainable cultural tourism horizon cl2 2027 01 heritage 06",
-   "url": "https://pafi.hu/p/future-proofing-sustainable-cultural-tourism-horizon-cl2-2027-01-heritage-06",
+   "title": "trusted secure quality future digital travel credentials horizon cl3 2027 01 bm 02",
+   "url": "https://pafi.hu/p/trusted-secure-quality-future-digital-travel-credentials-horizon-cl3-2027-01-bm-02",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "re imagining the creative economy the interplay between the cultural and creative sectors and industries and the social economy horizon cl2 2027 01 heritage 05",
-   "url": "https://pafi.hu/p/re-imagining-the-creative-economy-the-interplay-between-the-cultural-and-creative-sectors-and-industries-and-the-social-economy-horizon-cl2-2027-01-heritage-05",
+   "title": "community policing in diverse societies in europe horizon cl3 2027 01 fct 02",
+   "url": "https://pafi.hu/p/community-policing-in-diverse-societies-in-europe-horizon-cl3-2027-01-fct-02",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "impact of in kind benefits on income distribution and on vulnerable populations horizon cl2 2027 01 transfo 02",
-   "url": "https://pafi.hu/p/impact-of-in-kind-benefits-on-income-distribution-and-on-vulnerable-populations-horizon-cl2-2027-01-transfo-02",
+   "title": "enhancing preparedness for large scale cross border disasters horizon cl3 2027 01 drs 04",
+   "url": "https://pafi.hu/p/enhancing-preparedness-for-large-scale-cross-border-disasters-horizon-cl3-2027-01-drs-04",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "societal impact of cultural heritage horizon cl2 2027 01 heritage 07",
-   "url": "https://pafi.hu/p/societal-impact-of-cultural-heritage-horizon-cl2-2027-01-heritage-07",
+   "title": "accelerating uptake through open proposals for advanced sme innovation horizon cl3 2027 01 ssri 01",
+   "url": "https://pafi.hu/p/accelerating-uptake-through-open-proposals-for-advanced-sme-innovation-horizon-cl3-2027-01-ssri-01",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "culture heritage and creative industries for health and well being horizon cl2 2027 01 heritage 04",
-   "url": "https://pafi.hu/p/culture-heritage-and-creative-industries-for-health-and-well-being-horizon-cl2-2027-01-heritage-04",
+   "title": "enhancing decision support system for disaster crises leveraging emerging technologies for improved civil preparedness and crisis management horizon cl3 2027 01 drs 03",
+   "url": "https://pafi.hu/p/enhancing-decision-support-system-for-disaster-crises-leveraging-emerging-technologies-for-improved-civil-preparedness-and-crisis-management-horizon-cl3-2027-01-drs-03",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "the effective use of artificial intelligence in learning environments in pre primary and primary education horizon cl2 2027 01 transfo 05",
-   "url": "https://pafi.hu/p/the-effective-use-of-artificial-intelligence-in-learning-environments-in-pre-primary-and-primary-education-horizon-cl2-2027-01-transfo-05",
+   "title": "the transformative potential of co governance in the green transition of neighbourhoods horizon neb 2027 01 participation 01",
+   "url": "https://pafi.hu/p/the-transformative-potential-of-co-governance-in-the-green-transition-of-neighbourhoods-horizon-neb-2027-01-participation-01",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "closing the learning gap uncovering causes and effective policy interventions for declining youth skills in mathematics reading and science horizon cl2 2027 01 transfo 06",
-   "url": "https://pafi.hu/p/closing-the-learning-gap-uncovering-causes-and-effective-policy-interventions-for-declining-youth-skills-in-mathematics-reading-and-science-horizon-cl2-2027-01-transfo-06",
+   "title": "demand led innovation in security horizon cl3 2027 01 ssri 03",
+   "url": "https://pafi.hu/p/demand-led-innovation-in-security-horizon-cl3-2027-01-ssri-03",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "msca doctoral networks 2027 horizon msca 2027 dn 01 01",
-   "url": "https://pafi.hu/p/msca-doctoral-networks-2027-horizon-msca-2027-dn-01-01",
+   "title": "sustainable beautiful and healthy construction and renovation sites horizon neb 2027 01 regen 02",
+   "url": "https://pafi.hu/p/sustainable-beautiful-and-healthy-construction-and-renovation-sites-horizon-neb-2027-01-regen-02",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "enhancing the involvement of philanthropic organisations in innovation ecosystems horizon eie 2027 01 connect 03",
-   "url": "https://pafi.hu/p/enhancing-the-involvement-of-philanthropic-organisations-in-innovation-ecosystems-horizon-eie-2027-01-connect-03",
+   "title": "combining conventional and innovative construction materials products and techniques for sustainable and beautiful buildings horizon neb 2027 01 regen 01",
+   "url": "https://pafi.hu/p/combining-conventional-and-innovative-construction-materials-products-and-techniques-for-sustainable-and-beautiful-buildings-horizon-neb-2027-01-regen-01",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "reinforcing synergies between experimentation spaces and innovation procurement horizon eie 2027 01 connect 02",
-   "url": "https://pafi.hu/p/reinforcing-synergies-between-experimentation-spaces-and-innovation-procurement-horizon-eie-2027-01-connect-02",
+   "title": "intergenerational neighbourhoods and communities aligned with the new european bauhaus horizon neb 2027 01 participation 02",
+   "url": "https://pafi.hu/p/intergenerational-neighbourhoods-and-communities-aligned-with-the-new-european-bauhaus-horizon-neb-2027-01-participation-02",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "advancing interdisciplinary data driven research at the biodiversity health interface under a one health approach horizon nature 2027 03 01",
-   "url": "https://pafi.hu/p/advancing-interdisciplinary-data-driven-research-at-the-biodiversity-health-interface-under-a-one-health-approach-horizon-nature-2027-03-01",
+   "title": "innovative models for collective community investment and ownership horizon neb 2027 01 business 02",
+   "url": "https://pafi.hu/p/innovative-models-for-collective-community-investment-and-ownership-horizon-neb-2027-01-business-02",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "virtual human twins vhts for integrated clinical decision support in prevention and diagnosis horizon hlth 2027 03 tool 04",
-   "url": "https://pafi.hu/p/virtual-human-twins-vhts-for-integrated-clinical-decision-support-in-prevention-and-diagnosis-horizon-hlth-2027-03-tool-04",
+   "title": "on site robotic and automated techniques for building renovation and new construction horizon cl5 2027 05 d4 05",
+   "url": "https://pafi.hu/p/on-site-robotic-and-automated-techniques-for-building-renovation-and-new-construction-horizon-cl5-2027-05-d4-05",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "towards the next generation of frontier artificial intelligence models for healthcare horizon hlth 2027 03 tool 08",
-   "url": "https://pafi.hu/p/towards-the-next-generation-of-frontier-artificial-intelligence-models-for-healthcare-horizon-hlth-2027-03-tool-08",
+   "title": "demonstration for long duration battery energy storage systems batt4eu partnership horizon cl5 2027 05 d2 08",
+   "url": "https://pafi.hu/p/demonstration-for-long-duration-battery-energy-storage-systems-batt4eu-partnership-horizon-cl5-2027-05-d2-08",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "advancing bio printing of living cells for regenerative medicine horizon hlth 2027 03 tool 02",
-   "url": "https://pafi.hu/p/advancing-bio-printing-of-living-cells-for-regenerative-medicine-horizon-hlth-2027-03-tool-02",
+   "title": "integrating circularity in lca based modelling frameworks for renovation of buildings built4people partnership horizon cl5 2027 05 d4 07",
+   "url": "https://pafi.hu/p/integrating-circularity-in-lca-based-modelling-frameworks-for-renovation-of-buildings-built4people-partnership-horizon-cl5-2027-05-d4-07",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "support for dissemination events in the field of transport research horizon cl5 2027 06 d6 12",
-   "url": "https://pafi.hu/p/support-for-dissemination-events-in-the-field-of-transport-research-horizon-cl5-2027-06-d6-12",
+   "title": "demonstration of industrial excesswaste heat conversion to mechanical or electrical power horizon cl5 2027 05 d4 09",
+   "url": "https://pafi.hu/p/demonstration-of-industrial-excesswaste-heat-conversion-to-mechanical-or-electrical-power-horizon-cl5-2027-05-d4-09",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "european ccam knowledge hub and tools for safe and scalable deployment horizon cl5 2027 06 d6 05",
-   "url": "https://pafi.hu/p/european-ccam-knowledge-hub-and-tools-for-safe-and-scalable-deployment-horizon-cl5-2027-06-d6-05",
+   "title": "support to the implementation of an eu policy framework for co2 transport and storage infrastructure horizon cl5 2027 05 d3 31",
+   "url": "https://pafi.hu/p/support-to-the-implementation-of-an-eu-policy-framework-for-co2-transport-and-storage-infrastructure-horizon-cl5-2027-05-d3-31",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "holistic solutions for ccam integration in critical scenarios horizon cl5 2027 06 d6 04",
-   "url": "https://pafi.hu/p/holistic-solutions-for-ccam-integration-in-critical-scenarios-horizon-cl5-2027-06-d6-04",
+   "title": "enabling environments for a sustainable and circular construction sector horizon neb 2027 01 regen 04",
+   "url": "https://pafi.hu/p/enabling-environments-for-a-sustainable-and-circular-construction-sector-horizon-neb-2027-01-regen-04",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "enhancing resilience and accuracy in positioning navigation and timing pnt systems and e conspicuity solutions horizon cl5 2027 06 d6 11",
-   "url": "https://pafi.hu/p/enhancing-resilience-and-accuracy-in-positioning-navigation-and-timing-pnt-systems-and-e-conspicuity-solutions-horizon-cl5-2027-06-d6-11",
+   "title": "thermal energy optimisation and waste heat recovery of high energy demand it rooms in buildings or small edge data centres horizon cl5 2027 05 d4 06",
+   "url": "https://pafi.hu/p/thermal-energy-optimisation-and-waste-heat-recovery-of-high-energy-demand-it-rooms-in-buildings-or-small-edge-data-centres-horizon-cl5-2027-05-d4-06",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "erasmus virtual exchanges in sub saharan africa erasmus edu 2027 virt exch ssa",
-   "url": "https://pafi.hu/p/erasmus-virtual-exchanges-in-sub-saharan-africa-erasmus-edu-2027-virt-exch-ssa",
+   "title": "the impact of eu labour mobility on the member states of the eu horizon cl2 2027 01 transfo 04",
+   "url": "https://pafi.hu/p/the-impact-of-eu-labour-mobility-on-the-member-states-of-the-eu-horizon-cl2-2027-01-transfo-04",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "demonstration of hydropower technologies for efficient and forward looking refurbishment of existing hydropower plants horizon cl5 2027 07 d3 11",
-   "url": "https://pafi.hu/p/demonstration-of-hydropower-technologies-for-efficient-and-forward-looking-refurbishment-of-existing-hydropower-plants-horizon-cl5-2027-07-d3-11",
+   "title": "impact of access to nature positive environments in promoting social cohesion and reducing inequalities in urban and peri urban settings horizon cl2 2027 01 transfo 01",
+   "url": "https://pafi.hu/p/impact-of-access-to-nature-positive-environments-in-promoting-social-cohesion-and-reducing-inequalities-in-urban-and-peri-urban-settings-horizon-cl2-2027-01-transfo-01",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "pv based electrification of the economy designing optimising pv systems supporting industrial electrification and promoting participation in electricity markets horizon cl5 2027 07 d3 17",
-   "url": "https://pafi.hu/p/pv-based-electrification-of-the-economy-designing-optimising-pv-systems-supporting-industrial-electrification-and-promoting-participation-in-electricity-markets-horizon-cl5-2027-07-d3-17",
+   "title": "student and family engagement for developing a culture of democraticcivic participation horizon cl2 2027 01 democracy 03",
+   "url": "https://pafi.hu/p/student-and-family-engagement-for-developing-a-culture-of-democraticcivic-participation-horizon-cl2-2027-01-democracy-03",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "community of practice data driven decision making in energy horizon cl5 2027 07 d3 28",
-   "url": "https://pafi.hu/p/community-of-practice-data-driven-decision-making-in-energy-horizon-cl5-2027-07-d3-28",
+   "title": "safeguarding transmission of intangible cultural heritage horizon cl2 2027 01 heritage 08",
+   "url": "https://pafi.hu/p/safeguarding-transmission-of-intangible-cultural-heritage-horizon-cl2-2027-01-heritage-08",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "integrated approaches for retrofitting infrastructures with innovative energy storage technologies horizon cl5 2027 07 d3 27",
-   "url": "https://pafi.hu/p/integrated-approaches-for-retrofitting-infrastructures-with-innovative-energy-storage-technologies-horizon-cl5-2027-07-d3-27",
+   "title": "global human rights and eu values horizon cl2 2027 01 democracy 08",
+   "url": "https://pafi.hu/p/global-human-rights-and-eu-values-horizon-cl2-2027-01-democracy-08",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "industrial processes and equipment for innovative reliable and scalable tandem technologies horizon cl5 2027 07 d3 16",
-   "url": "https://pafi.hu/p/industrial-processes-and-equipment-for-innovative-reliable-and-scalable-tandem-technologies-horizon-cl5-2027-07-d3-16",
+   "title": "scaling and deploying innovations in migration management horizon cl2 2027 01 transfo 08",
+   "url": "https://pafi.hu/p/scaling-and-deploying-innovations-in-migration-management-horizon-cl2-2027-01-transfo-08",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "delivery of industrial ccus clusters societal readiness pilot horizon cl5 2027 07 d3 32",
-   "url": "https://pafi.hu/p/delivery-of-industrial-ccus-clusters-societal-readiness-pilot-horizon-cl5-2027-07-d3-32",
+   "title": "development aid and democratic governance horizon cl2 2027 01 democracy 05",
+   "url": "https://pafi.hu/p/development-aid-and-democratic-governance-horizon-cl2-2027-01-democracy-05",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "space critical eee components for eu non dependence horizon cl4 2027 space 07 83",
-   "url": "https://pafi.hu/p/space-critical-eee-components-for-eu-non-dependence-horizon-cl4-2027-space-07-83",
-   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
-  },
-  {
-   "kind": "benchmark-new",
-   "source": "pafi",
-   "title": "space critical equipment for eu non dependence horizon cl4 2027 space 07 84",
-   "url": "https://pafi.hu/p/space-critical-equipment-for-eu-non-dependence-horizon-cl4-2027-space-07-84",
-   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
-  },
-  {
-   "kind": "benchmark-new",
-   "source": "pafi",
-   "title": "advanced integrated photonic devices for extended features and ultra low power consumption horizon cl4 2027 05 digital emerging 03",
-   "url": "https://pafi.hu/p/advanced-integrated-photonic-devices-for-extended-features-and-ultra-low-power-consumption-horizon-cl4-2027-05-digital-emerging-03",
+   "title": "rethinking sustainable competitiveness beyond traditional perspectives role and contribution of the social economy horizon cl2 2027 01 transfo 03",
+   "url": "https://pafi.hu/p/rethinking-sustainable-competitiveness-beyond-traditional-perspectives-role-and-contribution-of-the-social-economy-horizon-cl2-2027-01-transfo-03",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   }
  ]

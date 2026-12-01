@@ -98,6 +98,10 @@
    "date": "2026-11-25",
    "type": "new",
    "title": "Resilience Roadmaps"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "page"
   }
  ],
  "a-seasonal-schools-in-creative-entrepreneurship": [
@@ -1851,6 +1855,16 @@
    "date": "2026-10-14",
    "type": "new",
    "title": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "removed",
+   "title": "Megújuló üzemanyag-technológiák kockázatcsökkentése közbeszerzéssel"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "title": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains"
   }
  ],
  "eu-HORIZON-CL5-2026-11-D3-05": [
@@ -2004,6 +2018,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "removed",
+   "title": "Adatvezérelt körforgásos gazdaság az e-mobilitáshoz"
   }
  ],
  "eu-HORIZON-CL5-2027-03-D5-04": [
@@ -2025,11 +2044,31 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Elektromos járművek tűzvédelme és megelőzése zárt térben"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "title": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)"
   }
  ],
  "eu-HORIZON-CL5-2027-03-D5-08": [
   {
    "date": "2026-10-08",
+   "type": "new",
+   "title": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Fenntartható repülőgép-tervezés és additív gyártás a klímasemlegességért"
+  },
+  {
+   "date": "2026-11-30",
    "type": "new",
    "title": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation"
   }
@@ -2046,11 +2085,31 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Autonomous vessels in short sea shipping and inland waterways"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Autonóm hajók a parti és a belföldi vízi közlekedésben"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "title": "Autonomous vessels in short sea shipping and inland waterways"
   }
  ],
  "eu-HORIZON-CL5-2027-03-D5-17": [
   {
    "date": "2026-10-08",
+   "type": "new",
+   "title": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "removed",
+   "title": "Innovatív megoldások a vízi közlekedés környezeti terhelésének csökkentésére"
+  },
+  {
+   "date": "2026-11-29",
    "type": "new",
    "title": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)"
   }
@@ -2060,6 +2119,21 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Enhanced electric operation and battery durability (ZEWT Partnership)"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "removed",
+   "title": "Fokozott elektromos működés és akkumulátor-tartósság"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "new",
+   "title": "Enhanced electric operation and battery durability (ZEWT Partnership)"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "removed",
+   "title": "Fokozott elektromos működés és akkumulátor-tartósság (ZEWT)"
   }
  ],
  "eu-HORIZON-CL5-2027-03-D5-20": [
@@ -2074,6 +2148,21 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "removed",
+   "title": "Újszerű akkumulátor-koncepciók és fejlett anyagok alkalmazása"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "new",
+   "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "removed",
+   "title": "Új generációs akkumulátor-koncepciók és fejlett anyagok"
   }
  ],
  "eu-HORIZON-CL5-2027-04-Two-Stage-D5-09": [
@@ -2144,6 +2233,16 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "removed",
+   "title": "Vízenergia-technológiák demonstrációja meglévő erőművek hatékony felújításához"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "new",
+   "title": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants"
   }
  ],
  "eu-HORIZON-CL5-2027-07-D3-16": [
@@ -2151,6 +2250,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Industrial processes and equipment for innovative, reliable and scalable tandem technologies (EUPI-PV Partnership)"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Ipari folyamatok és berendezések innovatív és skálázható tandem technológiákhoz"
   }
  ],
  "eu-HORIZON-CL5-2027-07-D3-17": [
@@ -2163,6 +2267,16 @@
  "eu-HORIZON-CL5-2027-07-D3-25": [
   {
    "date": "2026-10-08",
+   "type": "new",
+   "title": "Advanced TSO control rooms to enhance grid observability, stability and resilience"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "removed",
+   "title": "Fejlett TSO vezérlőtermek a hálózat átláthatóságáért, stabilitásáért és rezilienciájáért"
+  },
+  {
+   "date": "2026-11-28",
    "type": "new",
    "title": "Advanced TSO control rooms to enhance grid observability, stability and resilience"
   }
@@ -2250,6 +2364,11 @@
    "date": "2026-11-26",
    "type": "removed",
    "title": "Távérzékelés és helyszíni biodiverzitási megfigyelések integrálása"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "new",
+   "title": "Integrating Remote Sensing and in-situ observations of Biodiversity, towards a fully interoperable observation and data framework"
   }
  ],
  "eu-HORIZON-CL6-2027-01-BIODIV-03": [
@@ -2285,6 +2404,16 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Health of ecosystems and wild species, predictions and impacts on human health, in the face of existing and emerging stressors, from a One Health approach"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Ökoszisztémák egészsége és hatása az emberi egészségre"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "title": "Health of ecosystems and wild species, predictions and impacts on human health, in the face of existing and emerging stressors, from a One Health approach"
   }
  ],
  "eu-HORIZON-CL6-2027-01-BIODIV-08": [
@@ -2292,11 +2421,31 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Fostering common farmland birds and mammals for resilient food production systems"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Mezei madarak és emlősök szerepe az élelmiszer-termelésben"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "title": "Fostering common farmland birds and mammals for resilient food production systems"
   }
  ],
  "eu-HORIZON-CL6-2027-01-BIODIV-09": [
   {
    "date": "2026-10-08",
+   "type": "new",
+   "title": "Enhancing the competitiveness of organic crop breeding: focus on intercropping adapted varieties"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Ökologikus növénynemesítés versenyképességének növelése"
+  },
+  {
+   "date": "2026-11-30",
    "type": "new",
    "title": "Enhancing the competitiveness of organic crop breeding: focus on intercropping adapted varieties"
   }
@@ -2355,6 +2504,16 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Towards a Europe of Bioeconomy Places"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Bioalapú gazdasági régiók fejlesztése Európában"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "new",
+   "title": "Towards a Europe of Bioeconomy Places"
   }
  ],
  "eu-HORIZON-CL6-2027-01-CIRCBIO-07": [
@@ -2409,6 +2568,11 @@
    "date": "2026-11-26",
    "type": "removed",
    "title": "Mezőgazdasági légszennyezés monitoringjának és csökkentésének fejlesztése"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "new",
+   "title": "Improve the capacity to monitor and reduce air pollution from agriculture"
   }
  ],
  "eu-HORIZON-CL6-2027-02-CLIMATE-01": [
@@ -3056,6 +3220,16 @@
  "eu-HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP": [
   {
    "date": "2026-10-10",
+   "type": "new",
+   "title": "Women Leadership Category"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "removed",
+   "title": "Női vezetői kategória"
+  },
+  {
+   "date": "2026-11-29",
    "type": "new",
    "title": "Women Leadership Category"
   }
@@ -4002,6 +4176,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Enabling environments for a sustainable and circular construction sector"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Támogató környezetek egy fenntartható és körforgásos építőiparért"
   }
  ],
  "eu-HORIZON-NEB-2027-02-NEB-SOIL-01": [
@@ -4296,6 +4475,11 @@
    "type": "deadline",
    "from": "2026-11-18",
    "to": "2026-11-30"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "removed",
+   "title": "Specialised Education Programmes in Key Capacity Areas — kaszkád (FSTP) nyílt felhívás"
   }
  ],
  "eu-cs-46827222": [
@@ -4333,6 +4517,13 @@
    "title": "New forms of cooperation in agriculture and the forest-based sector — kaszkád (FSTP) nyílt felhívás"
   }
  ],
+ "eu-cs-46945037": [
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Experimental local action for EU missions: knowledge institutions as focal points of transdisciplinary research and innovation activities with European outreach — kaszkád (FSTP) nyílt felhívás"
+  }
+ ],
  "eu-cs-46950864": [
   {
    "date": "2026-11-18",
@@ -4345,6 +4536,13 @@
    "date": "2026-11-23",
    "type": "new",
    "title": "Towards networked Local Digital Twins in the EU — kaszkád (FSTP) nyílt felhívás"
+  }
+ ],
+ "eu-cs-47038289": [
+  {
+   "date": "2026-11-29",
+   "type": "removed",
+   "title": "Support to the implementation of Multi-Country Projects (MCPs) — kaszkád (FSTP) nyílt felhívás"
   }
  ],
  "eu-cs-47039365": [
@@ -4438,6 +4636,14 @@
    "to": "2027-02-03"
   }
  ],
+ "pg-2025-1.1.1-BAY_VOUCHER": [
+  {
+   "date": "2026-11-28",
+   "type": "szabad-keret",
+   "from": 215469119,
+   "to": 165469119
+  }
+ ],
  "pg-EFOP_PLUSZ-4.1.2-25": [
   {
    "date": "2026-10-30",
@@ -4455,6 +4661,17 @@
    "type": "szabad-keret",
    "from": 148807648,
    "to": 149254161
+  },
+  {
+   "date": "2026-11-28",
+   "type": "szabad-keret",
+   "from": 149254161,
+   "to": 0
+  },
+  {
+   "date": "2026-11-30",
+   "type": "removed",
+   "title": "Fogyatékos és sajátos nevelési igényű fiatalok munkatapasztalat szerzésének támogatása, munkakompetenciák fejlesztése"
   }
  ],
  "pg-GINOP_PLUSZ-1.1.6-25": [
@@ -4652,6 +4869,10 @@
   },
   {
    "date": "2026-11-20",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-27",
    "type": "page"
   }
  ],
@@ -4931,6 +5152,27 @@
   {
    "date": "2026-11-26",
    "type": "page"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "removed",
+   "title": "Agrárélelmiszer-startupok pilot projektjeinek társfinanszírozása"
   }
  ],
  "v-eitrm-kava14-ris": [
@@ -4938,6 +5180,10 @@
    "date": "2026-10-17",
    "type": "removed",
    "title": "KAVA Call 14 – RIS Innovation Projects (Nyersanyag-innovációs projektek RIS-országokban)"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "page"
   }
  ],
  "v-eitrm-kava14-upscaling": [
@@ -4948,6 +5194,10 @@
   },
   {
    "date": "2026-10-29",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-30",
    "type": "page"
   }
  ],
@@ -5177,6 +5427,14 @@
    "date": "2026-11-18",
    "type": "removed",
    "title": "FIERCE 2nd Open Call – space-enabled green solutions (Űradat-alapú zöld megoldások KKV-knak)"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "page"
   }
  ],
  "v-fortis-oc2": [
@@ -5761,6 +6019,10 @@
   {
    "date": "2026-11-20",
    "type": "page"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "page"
   }
  ],
  "v-horizon-eic-2026-pathfinderchallenges-01-01": [
@@ -6044,6 +6306,14 @@
    "date": "2026-11-24",
    "type": "removed",
    "title": "Interreg Magyarország–Horvátország B Light 2 – 1. felhívás KKV-k határon átnyúló együttműködésére"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "page"
   }
  ],
  "v-ivf-visegrad-grants-2026-10": [
@@ -6058,6 +6328,10 @@
   },
   {
    "date": "2026-11-18",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-27",
    "type": "page"
   }
  ],
@@ -6078,6 +6352,13 @@
    "date": "2026-10-29",
    "type": "removed",
    "title": "Generációs megújulás gazdaságátvevő támogatásával"
+  }
+ ],
+ "v-kap-rd09a-2-26": [
+  {
+   "date": "2026-12-01",
+   "type": "keret",
+   "to": 15000000000
   }
  ],
  "v-kap-rd35-1-25": [
@@ -6250,6 +6531,22 @@
   },
   {
    "date": "2026-11-26",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-30",
    "type": "page"
   }
  ],
@@ -6491,6 +6788,14 @@
   },
   {
    "date": "2026-11-23",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-29",
+   "type": "page"
+  },
+  {
+   "date": "2026-11-30",
    "type": "page"
   }
  ],

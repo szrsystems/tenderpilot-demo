@@ -174,7 +174,7 @@
       signedInUser = u;
       if (window.__obGuest) window.__obGuest(false);
       $('f_email_wrap').hidden = true; $('f_email').value = u.email || '';
-      $('f_phone_req').hidden = false;
+      // phone stays optional (no asterisk)
       try { if (window.gp.getUserProfile) fill(await window.gp.getUserProfile()); } catch (e) {}
       try {
         var np = await window.gp.client.from('notif_prefs').select('weekly_enabled, instant_enabled').eq('user_id', u.id).maybeSingle();
@@ -214,7 +214,7 @@
     // Guests: nothing is sent anywhere, so name / e-mail are optional (kept only in this browser).
     if (signedInUser && !val('f_name')) need.push('f_name');
     if (!signedInUser && val('f_email') && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('f_email'))) need.push('f_email');
-    if (signedInUser && !val('f_phone')) need.push('f_phone');
+    // phone is optional (audit M7): matching does not use it; the consultation form asks for it when needed
     if (val('f_phone')) { var np = window.AIPPhone && AIPPhone.normalizePhone(val('f_phone')); if (!np) { $('f_phone').classList.add('invalid'); err.textContent = 'Adjon meg érvényes telefonszámot, például +36 30 123 4567 vagy 06 1 234 5678.'; err.hidden = false; $('f_phone').focus(); return; } $('f_phone').value = np; }
     need.forEach(function (id) { $(id).classList.add('invalid'); });
     if (need.length) { err.textContent = 'Töltse ki a csillaggal jelölt mezőket.'; err.hidden = false; $(need[0]).focus(); return; }

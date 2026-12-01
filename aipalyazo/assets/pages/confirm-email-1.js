@@ -1,6 +1,6 @@
 /* confirm-email.html — moved out of the page so the CSP needs no 'unsafe-inline' for scripts. */
 const email = (new URLSearchParams(location.search)).get('email') || '';
-document.getElementById('email-display').textContent = email || '(az e-mail amellyel regisztráltál)';
+document.getElementById('email-display').textContent = email || '(a regisztrációkor megadott e-mail-cím)';
 
 const msgEl = document.getElementById('msg');
 const statusEl = document.getElementById('auto-status');
@@ -62,10 +62,10 @@ async function resendCode() {
         const raw = (e && e.message) || '';
         const sec = raw.match(/after\s+(\d+)\s+seconds/i);
         let hu;
-        if (/security purposes/i.test(raw) && sec) hu = `Biztonsági okból csak ${sec[1]} másodperc múlva kérhetsz újabb e-mailt.`;
-        else if (/rate limit/i.test(raw)) hu = 'Túl sok kérés rövid időn belül — kérlek, próbáld újra pár perc múlva.';
-        else if (/already.*(registered|confirmed)/i.test(raw)) hu = 'Ez az e-mail-cím már meg van erősítve — jelentkezz be.';
-        else hu = raw || 'ismeretlen hiba';
+        if (/security purposes/i.test(raw) && sec) hu = `Biztonsági okból csak ${sec[1]} másodperc múlva kérhet újabb e-mailt.`;
+        else if (/rate limit/i.test(raw)) hu = 'Túl sok kérés rövid időn belül — kérjük, próbálja újra néhány perc múlva.';
+        else if (/already.*(registered|confirmed)/i.test(raw)) hu = 'Ez az e-mail-cím már meg van erősítve — kérjük, jelentkezzen be.';
+        else hu = 'átmeneti hiba. Kérjük, próbálja újra később.';
         showMsg('Új e-mail küldése sikertelen: ' + hu, 'error');
     } finally {
         setTimeout(() => {

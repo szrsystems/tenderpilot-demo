@@ -268,7 +268,7 @@
     if (S.feedError) return '<div class="notice err" role="alert">A pályázati adatokat most nem sikerült betölteni. Kérjük, frissítse az oldalt később.</div>';
     if (S.feedFromCache) return '<div class="notice warn" role="status">Az adatok most nem frissíthetők; a ' + esc(S.feedFromCache.slice(0, 10)) + '-i mentett változatot látja.</div>';
     var m = S.meta || {}, age = m.updatedAt ? (Date.now() - Date.parse(m.updatedAt)) / 864e5 : 0;
-    if (age > 3) return '<div class="notice warn" role="status">Az adatok utolsó frissítése ' + esc(String(m.updatedAt).slice(0, 10)) + '-i. A határidőket a felhívás hivatalos oldalán is ellenőrizze.</div>';
+    if (age > 3) return '<div class="notice warn" role="status">Az adatok a ' + esc(new Date(m.updatedAt).toLocaleDateString('hu-HU', { timeZone: 'Europe/Budapest', year: 'numeric', month: 'long', day: 'numeric' }).replace(/\.$/, '')) + '-i állapotot mutatják. A határidőket a felhívás hivatalos oldalán is ellenőrizze.</div>';
     if (m.apiFailed || m.euApiFailed || m.sourcesOk === false) return '<div class="notice warn" role="status">A mai frissítéskor egyes hivatalos források nem voltak elérhetők; ezeknél az előző napi adatot mutatjuk.</div>';
     return '';
   }
@@ -680,7 +680,7 @@
     }
     var msg = status === 429 ? 'Rövid időn belül túl sok kérés érkezett erről a címről. Kérjük, próbálja később, vagy írjon nekünk.'
       : status === 403 ? 'A robotszűrő nem engedte át a kérést. Kérjük, próbálja újra.'
-      : status === 400 ? 'Kérjük, ellenőrizze a megadott adatokat' + (res && res.field ? ' (' + esc(res.field) + ')' : '') + '.'
+      : status === 400 ? 'Kérjük, ellenőrizze a megadott adatokat' + (res && res.field ? ' (' + esc(({ name: 'név', email: 'e-mail-cím', phone: 'telefonszám', company: 'cégnév', message: 'üzenet', consent: 'hozzájárulás', grantId: 'felhívás' })[res.field] || 'űrlap') + ')' : '') + '.'
       : 'A kérést most nem sikerült elküldeni.';
     var mail = 'mailto:info@aipalyazo.hu?subject=' + encodeURIComponent('Konzultációs kérés: ' + g.title) + '&body=' + encodeURIComponent('Név: ' + name + '\nE-mail: ' + email + '\nTelefon: ' + phone + '\nFelhívás: ' + g.title + ' (' + (g.code || g.id) + ')');
     err.innerHTML = esc(msg) + ' Írhat nekünk közvetlenül is: <a href="' + esc(mail) + '">info@aipalyazo.hu</a>';
@@ -693,7 +693,7 @@
   function icsFold(line) { var out = []; while (line.length > 73) { out.push(line.slice(0, 73)); line = ' ' + line.slice(73); } out.push(line); return out.join('\r\n'); }
   function downloadICS(list, filename) {
     var stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
-    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//AIpalyazo//Hataridok//HU', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:Pályázati Értesítő határidők'], n = 0;
+    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//PalyazatiErtesito//Hataridok//HU', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:Pályázati Értesítő határidők'], n = 0;
     list.forEach(function (g) {
       if (!isDate(g.deadline)) return;
       var next = new Date(g.deadline + 'T12:00:00Z'); next.setUTCDate(next.getUTCDate() + 1);
@@ -714,14 +714,14 @@
     if (!t) return;
     if (t.hasAttribute('data-open')) { e.preventDefault(); openDetail(t.getAttribute('data-open')); return; }
     if (t.hasAttribute('data-bm')) { e.preventDefault(); toggleBookmark(t.getAttribute('data-bm')); if (t.closest('.actions')) t.textContent = S.bookmarks.has(t.getAttribute('data-bm')) ? 'Mentve' : 'Mentés'; return; }
-    if (t.hasAttribute('data-ics')) { var g = byId(t.getAttribute('data-ics')); if (g) downloadICS([g], 'aipalyazo-hatarido.ics'); return; }
+    if (t.hasAttribute('data-ics')) { var g = byId(t.getAttribute('data-ics')); if (g) downloadICS([g], 'palyazati-ertesito-hatarido.ics'); return; }
     if (t.hasAttribute('data-scope')) { e.preventDefault(); S.list.scope = t.getAttribute('data-scope'); S.list.page = 1; if (S.view !== 'palyazatok') { location.hash = '#/palyazatok'; } else render(); return; }
     if (t.hasAttribute('data-cat')) { S.list.cat = t.getAttribute('data-cat'); S.list.page = 1; $$('.catpills button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === t)); }); renderList(); return; }
     if (t.hasAttribute('data-need')) { S.list.q = ''; var q = t.getAttribute('data-need'); var inp = $('#needs-q'); if (inp) inp.value = q; needsSearch(q); return; }
     if (t.hasAttribute('data-more')) { S.list.page++; renderList(); return; }
     var act = t.getAttribute('data-act');
     if (act === 'signout') return signOut();
-    if (act === 'ics-saved') return downloadICS(S.feed.filter(function (g) { return S.bookmarks.has(g.id); }), 'aipalyazo-mentett-hataridok.ics');
+    if (act === 'ics-saved') return downloadICS(S.feed.filter(function (g) { return S.bookmarks.has(g.id); }), 'palyazati-ertesito-mentett-hataridok.ics');
     if (act === 'cal-copy') { var ci = $('#cal-url'); ci.select(); try { await navigator.clipboard.writeText(ci.value); toast('Link másolva.'); } catch (x) { document.execCommand('copy'); } return; }
     if (act === 'cal-rotate') { if (!confirm('Új naptár-linket kér? A régi link azonnal megszűnik.')) return; try { var rr = await window.gp.client.rpc('rotate_calendar_token'); if (rr.error) throw rr.error; render(); toast('Új naptár-link elkészült.'); } catch (x) { toast('Most nem sikerült új linket kérni.'); } return; }
     if (act === 'export') { exportData(); return; }
@@ -763,7 +763,7 @@
         data.account = { email: S.user.email, profile: r[0].data || null, bookmarks: r[1].data || [], leads: r[2].data || [], notifications: strip(r[3].data || null, ['unsubscribe_token', 'calendar_token']) };
       } catch (e) { data.accountError = 'A szerveren tárolt adatok most nem tölthetők le, próbálja újra később.'; }
     }
-    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })); a.download = 'aipalyazo-adataim.json'; document.body.appendChild(a); a.click(); a.remove();
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })); a.download = 'palyazati-ertesito-adataim.json'; document.body.appendChild(a); a.click(); a.remove();
   }
 
   function delCard() {

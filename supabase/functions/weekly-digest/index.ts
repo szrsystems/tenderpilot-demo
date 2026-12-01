@@ -86,7 +86,7 @@ function emailHtml(name: string, top: any[], urgent: any[], token: string) {
   <tr><td align="center">
     <table width="560" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;width:100%;background-color:#ffffff;border-radius:14px;border:1px solid #dcfce7;overflow:hidden;">
       <tr><td style="background-color:#16a34a;padding:22px 32px;">
-        <span style="font-size:21px;font-weight:800;color:#ffffff;letter-spacing:-0.5px;">AI<span style="color:#bbf7d0;">pályázó</span></span>
+        <span style="font-size:21px;font-weight:800;color:#ffffff;letter-spacing:-0.5px;">Pályázati <span style="color:#bbf7d0;">Értesítő</span></span>
       </td></tr>
       <tr><td style="padding:32px;">
         <h1 style="margin:0 0 6px;font-size:20px;line-height:1.3;color:#111827;">Heti pályázati összefoglaló</h1>

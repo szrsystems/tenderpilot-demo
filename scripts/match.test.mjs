@@ -154,7 +154,10 @@ test('size: 250+ is large (fails KKV-only calls), 101-249 is mid, legacy 100+ is
   const kkv = g({ title: 'Ipari gyártás', sizeClasses: ['mikrovállalkozás', 'kisvállalkozás', 'középvállalkozás'] });
   assert.deepEqual(fails(M.match(kkv, large, T3)), ['size']);
   assert.equal(sizeOf(M.match(g({ sizeClasses: ['mikrovállalkozás', 'kisvállalkozás', 'középvállalkozás', 'nagyvállalkozás'] }), large, T3)), 'ok');
-  assert.equal(sizeOf(M.match(g({}), large, T3)), 'ok');
+  // no size data on a domestic call is unknown, not a pass (audit C2); an explicit "any size" is ok
+  assert.equal(sizeOf(M.match(g({}), large, T3)), 'unknown');
+  assert.equal(sizeOf(M.match(g({ sizeClasses: ['vállalkozás'] }), large, T3)), 'ok');
+  assert.equal(sizeOf(M.match(g({ scope: 'eu' }), large, T3)), 'neutral');
   assert.equal(sizeOf(M.match(kkv, { ...large, employees: '101-249' }, T3)), 'ok');
   const legacy = M.match(kkv, { ...large, employees: '100+' }, T3);
   assert.equal(sizeOf(legacy), 'unknown');
@@ -165,14 +168,19 @@ test('size: 250+ is large (fails KKV-only calls), 101-249 is mid, legacy 100+ is
     assert.equal(M.match(byId3(id), large, T3).verdict, 'SKIP', id);
   }
 });
-test('large companies still get APPLY on calls open to them, consortium calls included', () => {
-  const large = { ...ok3, company: 'L', industries: ['Manufacturing'], employees: '250+', site_region: 'Közép-Dunántúl', teaor: '2932', years_operating: '5+', revenue: '10Mrd+' };
-  const rows = live3.map((x) => M.match(x, large, T3)).filter((m) => m.verdict === 'APPLY');
-  assert.ok(rows.length >= 5, `only ${rows.length} APPLY`);
-  assert.ok(rows.some((m) => m.group === 'consortium'), 'no consortium APPLY for a large firm');
+test('consortium calls are never the top label; large firms keep them high in "érdemes megnézni" (audit H6)', () => {
+  const large = { ...ok3, company: 'L', industries: ['Manufacturing'], employees: '250+', site_region: 'Közép-Dunántúl', teaor: '2932', years_operating: '5+', revenue: '10Mrd+', rnd: 'igen' };
+  const rows = live3.map((x) => M.match(x, large, T3));
+  assert.equal(rows.filter((m) => m.verdict === 'APPLY' && m.group === 'consortium').length, 0, 'consortium APPLY');
+  assert.ok(rows.filter((m) => m.group === 'consortium' && m.verdict === 'REVIEW').length > 20, 'consortium calls still shown');
   const cons = g({ title: 'Ipari gyártás', scope: 'eu', singleApplicant: false, requires: { consortium: true } });
-  assert.equal(M.match(cons, large, T3).verdict, 'APPLY');
-  assert.notEqual(M.match(cons, { ...large, employees: '6-10' }, T3).verdict, 'APPLY');
+  const big = M.match(cons, large, T3), small = M.match(cons, { ...large, employees: '6-10' }, T3);
+  assert.equal(big.verdict, 'REVIEW');
+  assert.equal(small.verdict, 'REVIEW');
+  assert.ok(big.score > small.score, 'large firms rank consortium calls higher');
+  // an EU topic without a real topic match (only a marked interest) is not APPLY either
+  const euSingle = g({ title: 'Quantum sensing pilot', scope: 'eu', cat: 'Kutatás-fejlesztés' });
+  assert.notEqual(M.match(euSingle, { ...large, categories: ['Kutatás-fejlesztés'] }, T3).verdict, 'APPLY');
 });
 test('generic business money is not APPLY without a topic match', () => {
   const p = { ...ok3, company: 'W', industries: ['Retail'], employees: '1-5', site_region: 'Észak-Alföld', teaor: '4791', years_operating: '2' };
@@ -188,7 +196,7 @@ test('TEÁOR: 4–6 digit codes, year labels ignored; missing TEÁOR leaves sect
   assert.deepEqual(M.teaorIndustries('2025: 6201'), ['IT']);
   assert.deepEqual(M.teaorIndustries('0111 Gabonafélék termesztése'), ['Agriculture']);
   const farm = { ...ok3, company: 'F', industries: ['Agriculture'], employees: '1', site_region: 'Dél-Alföld', years_operating: '5+' };
-  const fish = g({ title: 'Akvakultúra beruházás', requires: { fisheries: true } });
+  const fish = g({ title: 'Akvakultúra beruházás', sizeClasses: ['mikrovállalkozás', 'kisvállalkozás', 'középvállalkozás'], requires: { fisheries: true } });
   const r = M.match(fish, farm, T3);
   assert.equal(r.eligible, true);
   assert.notEqual(r.verdict, 'APPLY');
@@ -201,7 +209,7 @@ test('hard unknowns, empty budget and bonus stacking cap the verdict', () => {
   const p = { ...ok3, company: 'U', industries: ['General'], employees: '1' };
   assert.notEqual(M.match(byId3('v-vallalkozova-valast-elosegito-tamogatas'), p, T3).verdict, 'APPLY');
   const it = { ...ok3, company: 'I', industries: ['IT'], employees: '1-5', site_region: 'Budapest', teaor: '6201', years_operating: '3-5' };
-  const topic = g({ title: 'Szoftverfejlesztés támogatása' });
+  const topic = g({ title: 'Szoftverfejlesztés támogatása', sizeClasses: ['mikrovállalkozás', 'kisvállalkozás', 'középvállalkozás'] });
   assert.equal(M.match(topic, it, T3).verdict, 'APPLY');
   assert.equal(M.match({ ...topic, keret: 1e9, remaining: 0 }, it, T3).verdict, 'REVIEW');
   assert.equal(M.match({ ...topic, requires: { women_led: true } }, { ...it, women_led: undefined }, T3).verdict, 'REVIEW');
@@ -295,4 +303,43 @@ test('favoured districts: decree spot checks', () => {
     ['6720 Szeged', 'no'], ['6000 Kecskemét', 'no'], ['9000 Győr', 'no'], ['1052 Budapest', 'no'], ['Szeged', 'unknown']]) assert.equal(F.statusOfLocation(loc), want, loc);
   assert.equal(F.status('8756', 'Kisrécse'), 'yes');
   assert.equal(F.status('8756'), 'unknown');
+});
+
+
+// ---- audit 2026-12-01: wrong "yes" answers on real calls (C1) and unknown shown as passed (C2) ----
+test('audit C1: applicant type, missing operating time and supplementary-only calls are not APPLY', () => {
+  const base = { public_debt_free: 'igen', in_difficulty: 'nem', insolvency: 'nem', own_funds: 'igen' };
+  const farmKft = { ...base, legal_form: 'Kft', industries: ['Agriculture'], teaor: '0111', employees: '6-10', years_operating: '5+', site_region: 'Dél-Alföld', location: '6800 Hódmezővásárhely', revenue: '200M-500M', rnd: 'nem', tax_regime: 'normal', categories: ['KKV fejlesztés'] };
+  const newIt = { ...base, legal_form: 'Kft', industries: ['IT'], teaor: '6201', employees: '1-5', years_operating: '0', site_region: 'Pest', location: '2040 Budaörs', revenue: '<50M', rnd: 'igen', tax_regime: 'kiva', categories: ['Kutatás-fejlesztés', 'Digitális átalakulás'] };
+  const hotel = { ...base, legal_form: 'Kft', industries: ['Tourism'], teaor: '5510', employees: '11-25', years_operating: '5+', site_region: 'Dél-Dunántúl', location: '7621 Pécs', revenue: '200M-500M', rnd: 'nem', tax_regime: 'normal', categories: ['Energiahatékonyság'] };
+  const byCode = (c) => live3.find((x) => x.code === c) || verified3.find((x) => x.code === c);
+  const kap = M.match(byCode('KAP-RD09a-2-26'), farmKft, T3);
+  assert.equal(kap.verdict, 'SKIP');
+  assert.ok(kap.checks.some((c) => c.key === 'legal_form' && c.status === 'fail'));
+  assert.notEqual(M.match(byCode('KAP-RD09a-2-26'), { ...farmKft, legal_form: 'EV', employees: '1' }, T3).verdict, 'APPLY', 'farm size (STÉ) is not checked');
+  assert.notEqual(M.match(byCode('KAP-RD44-1-26'), farmKft, T3).verdict, 'APPLY');
+  for (const c of ['DIMOP_PLUSZ-1.2.3/A-24', 'KEHOP_PLUSZ-4.1.6-25']) {
+    const m = M.match(byCode(c), newIt, T3);
+    if (!m) continue;
+    assert.equal(m.verdict, 'SKIP', c);
+    assert.ok(m.checks.some((x) => x.key === 'years' && x.status === 'fail'), c);
+  }
+  assert.notEqual(M.match(byCode('TFF-5.1.5.-2026'), hotel, T3).verdict, 'APPLY');
+});
+test('audit C2: empty size / region data is never a green tick; EU calls are not "országos"', () => {
+  const p = { public_debt_free: 'igen', in_difficulty: 'nem', own_funds: 'igen', company: 'X', industries: ['Manufacturing'], employees: '26-50', site_region: 'Észak-Alföld', teaor: '2562', years_operating: '5+' };
+  const eu = M.match(g({ scope: 'eu', title: 'Advanced manufacturing pilot' }), p, T3);
+  assert.equal(eu.checks.find((c) => c.key === 'size').status, 'neutral');
+  const reg = eu.checks.find((c) => c.key === 'region');
+  assert.equal(reg.status, 'neutral');
+  assert.doesNotMatch(reg.reason, /Országos/);
+  const hu = M.match(g({ title: 'Gyártókapacitás bővítése' }), p, T3);
+  assert.equal(hu.checks.find((c) => c.key === 'size').status, 'unknown');
+  assert.notEqual(hu.verdict, 'APPLY');
+  // a young company on a domestic call with no stated minimum: unknown operating time
+  const young = M.match(g({ title: 'Gyártókapacitás bővítése', sizeClasses: ['kisvállalkozás'] }), { ...p, years_operating: '1' }, T3);
+  assert.equal(young.checks.find((c) => c.key === 'years').status, 'unknown');
+  assert.notEqual(young.verdict, 'APPLY');
+  // machine-read ("auto") entries are never the top label
+  assert.notEqual(M.match(g({ title: 'Gyártókapacitás bővítése', sizeClasses: ['kisvállalkozás'], confidence: 'auto' }), p, T3).verdict, 'APPLY');
 });

@@ -53,7 +53,7 @@ function ics(text: string, status: number, cache: string) {
     status,
     headers: {
       'Content-Type': status === 503 ? 'text/plain; charset=utf-8' : 'text/calendar; charset=utf-8',
-      'Content-Disposition': 'inline; filename="aipalyazo-hataridok.ics"',
+      'Content-Disposition': 'inline; filename="palyazati-ertesito-hataridok.ics"',
       'Cache-Control': cache,
       'X-Content-Type-Options': 'nosniff',
       'Referrer-Policy': 'no-referrer',
