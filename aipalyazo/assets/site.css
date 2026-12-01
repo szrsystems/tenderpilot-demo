@@ -447,3 +447,42 @@ select { max-width: 100%; }
 .gcard.expired{opacity:.55}
 
 .list-more{display:block;margin:16px auto 0}
+
+/* =========================================================================
+   Official layer (2026-12): same layout and colours, read as a public
+   service rather than a startup page — square corners, rules instead of
+   floating shadow cards, left-aligned headings, a dark institutional footer.
+   Remove this block to get the 2026-11 look back.
+   ========================================================================= */
+:root { --r: 4px; --r-lg: 6px; --shadow: none; --shadow-lg: none; }
+.site-head { border-top: 4px solid var(--brand-strong); }
+.eyebrow { font: 600 12.5px/1.4 var(--sans); letter-spacing: .06em; color: var(--ink-3); }
+.h-display { font-size: clamp(30px, 4.2vw, 46px); line-height: 1.12; letter-spacing: -0.02em; }
+.btn, .btn-primary { border-radius: 4px; box-shadow: none; }
+.badge, .gc-fit .sc, .catpills button, .catpills button .n, .bigsearch .chips button, .tag { border-radius: 3px; }
+.src-tag { border-radius: 4px; }
+.gcard { border-radius: 6px; box-shadow: none; }
+.gcard:hover { transform: none; box-shadow: none; border-color: var(--brand); }
+.gc-title::after { border-radius: 6px; }
+.register-row, .register-row:hover, .panel, .figure, .figure + .figure, .auth-card { box-shadow: none; }
+.bigsearch { border-radius: 6px; box-shadow: none; }
+.bigsearch input, .bigsearch .btn { border-radius: 4px; }
+.track, .track i { border-radius: 1px; }
+.numbered > li { background: none; border: 0; border-top: 2px solid var(--ink); border-radius: 0; padding: var(--s4) 0 0; }
+.numbered > li::before { content: counter(n) '.'; width: auto; height: auto; border-radius: 0; background: none; color: var(--brand-strong); font: 700 15px/1 var(--sans); text-align: left; }
+.faq { border-radius: 6px; }
+.notice { border-radius: 0 4px 4px 0; }
+.partner-strip { border-radius: 6px; }
+.stale-note { border-radius: 4px; }
+
+/* institutional footer */
+.site-foot { background: #10291c; color: #e7efe9; border-top: 0; }
+.site-foot a { color: #d3e3d9; }
+.site-foot a:hover { color: #ffffff; }
+.site-foot h4 { color: #ffffff; }
+.site-foot p, .site-foot .legal { color: #b4c8bc; }
+.site-foot .legal { border-top-color: rgba(255, 255, 255, .16); }
+.site-foot .brand { color: #ffffff; }
+.site-foot .brand b { color: #7fd6a6; }
+.site-foot :focus-visible { outline-color: #ffffff; }
+.filters button { border-radius: 3px; }
