@@ -203,7 +203,8 @@
     var exs = toks.map(expand);
     // research words (K+F, innováció…) legitimately reach EU programmes through
     // their concept; everyday words ("CNC", "weboldal") must not.
-    var research = exs.some(function (ex) { return ex.some(function (x) { return /kutat|innov|research|k\+f/.test(x[0]); }); });
+    // Women-founder programmes ("nők" → "női") are mostly EU calls too.
+    var research = exs.some(function (ex) { return ex.some(function (x) { return /kutat|innov|research|k\+f|women/.test(x[0]); }); });
     var M = docs.map(function (d) { return toks.map(function (t, i) { return tokMatch(t, d, exs[i]); }); });
     // rarity: tokens found in few calls weigh more
     var idf = toks.map(function (t, i) {

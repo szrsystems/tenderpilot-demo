@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://aipalyazo.hu/aipalyazo/index.html</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/index.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/index.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/impresszum.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/adatvedelem.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/aszf.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
@@ -113,7 +113,6 @@
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/eitum-fsts-2026-c4.html</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/eitum-founder-catalyst.html</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/eitum-sioc-2027-01.html</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/eitfood-poc-cofin-2026.html</loc><lastmod>2026-10-13</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/eurohpc-aif-playground-fastlane.html</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/eurohpc-quantum-pilot.html</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tef-health-oc2.html</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -136,9 +135,9 @@
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tff-5-1-5-2026-kth-start-kiegeszito.html</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/exim-jovo-exportorei-beruhazasi-hitel.html</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/exim-zold-beruhazasi-hitel.html</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/kap-rd09a-2-26.html</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/a-kap-rd40-2-26.html</loc><lastmod>2026-10-13</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/a-kap-rd41-4-26.html</loc><lastmod>2026-10-13</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/a-kap-rd09a-2-26.html</loc><lastmod>2026-10-13</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/a-canada-call-for-projects-number-8.html</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/a-kap-rd57-2-26.html</loc><lastmod>2026-10-20</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/a-kap-rd21-rd22-3-26.html</loc><lastmod>2026-10-22</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -160,7 +159,6 @@
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/cs-48351428.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/cs-44092120.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/cs-44121492.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/cs-46813062.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/horizon-eit-2026-prize-wip-leadership.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/horizon-cl5-2026-11-d3-04.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/horizon-cl5-2026-11-d3-06.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -418,32 +416,32 @@
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/cs-48165818.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/horizon-cl4-2027-space-07-84.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/horizon-cl4-2027-space-07-83.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/ginop-plusz.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/dimop-plusz.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/kehop-plusz.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/mahop-plusz.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/kap.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/horizon-europe.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/eic.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/eu-egyeb-programok.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/szechenyi-kartya.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/egyeni-vallalkozo.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/mikrovallalkozas.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/kkv.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/startup.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/mezogazdasagi-termelo.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/turisztikai-vallalkozas.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/vissza-nem-teritendo.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/hitel.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/toke.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/garancia.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-pest.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-kozep-dunantul.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-nyugat-dunantul.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-del-dunantul.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-eszak-magyarorszag.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-eszak-alfold.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-del-alfold.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/ginop-plusz.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/dimop-plusz.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/kehop-plusz.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/mahop-plusz.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/kap.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/horizon-europe.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/eic.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/eu-egyeb-programok.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/szechenyi-kartya.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/egyeni-vallalkozo.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/mikrovallalkozas.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/kkv.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/startup.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/mezogazdasagi-termelo.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/turisztikai-vallalkozas.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/vissza-nem-teritendo.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/hitel.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/toke.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/garancia.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-pest.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-kozep-dunantul.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-nyugat-dunantul.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-del-dunantul.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-eszak-magyarorszag.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-eszak-alfold.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/palyazat/tema/regio-del-alfold.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/utmutato/index.html</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/utmutato/kkv-minosites.html</loc><lastmod>2026-10-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/utmutato/de-minimis-tamogatas.html</loc><lastmod>2026-10-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -451,8 +449,8 @@
   <url><loc>https://aipalyazo.hu/aipalyazo/utmutato/hogyan-palyazzunk.html</loc><lastmod>2026-10-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/utmutato/eu-palyazatok-magyar-cegeknek.html</loc><lastmod>2026-10-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/utmutato/szechenyi-mikrohitel-max.html</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/hirek/index.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://aipalyazo.hu/aipalyazo/hirek/het-2026-11-30.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/hirek/index.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aipalyazo.hu/aipalyazo/hirek/het-2026-11-30.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/hirek/het-2026-11-23.html</loc><lastmod>2026-11-29</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/hirek/het-2026-11-16.html</loc><lastmod>2026-11-22</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://aipalyazo.hu/aipalyazo/hirek/het-2026-11-09.html</loc><lastmod>2026-11-15</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>

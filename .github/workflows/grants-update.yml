@@ -81,6 +81,27 @@ jobs:
             git push
           fi
 
+      # palyazati-ertesito.hu (Cloudflare Pages) is built from the
+      # domain/palyazati-ertesito branch, but scheduled jobs only run on the
+      # default branch. Carry today's data over and rebuild that branch's
+      # public pages, so the new domain is never days behind (audit C3).
+      # Remove this step once both domains deploy from one branch.
+      - name: Sync today's data to palyazati-ertesito.hu
+        continue-on-error: true
+        run: |
+          set -e
+          git fetch --depth=1 origin domain/palyazati-ertesito
+          rm -rf /tmp/pe && git worktree add -f /tmp/pe FETCH_HEAD
+          for f in aipalyazo/grants-status.json aipalyazo/grants_live.json aipalyazo/titles-hu.json aipalyazo/grants-meta.json aipalyazo/changes.json aipalyazo/summaries.json scripts/monitor/state.json scripts/monitor/flags.json scripts/monitor/auto-grants.json scripts/monitor/review-queue.json; do
+            cp "$f" "/tmp/pe/$f"
+          done
+          cd /tmp/pe
+          node scripts/build-pages.mjs
+          git add -A aipalyazo scripts/monitor robots.txt llms.txt
+          if git diff --cached --quiet; then echo "palyazati-ertesito.hu already up to date."; exit 0; fi
+          git commit -m "data: daily feed for palyazati-ertesito.hu ($(date -u +%Y-%m-%d))"
+          git push origin HEAD:refs/heads/domain/palyazati-ertesito
+
       # Tell Bing/Yandex (IndexNow) which pages changed today; a manual run
       # submits every page. Bing's index also feeds ChatGPT/Copilot search.
       - name: Ping search engines (IndexNow)

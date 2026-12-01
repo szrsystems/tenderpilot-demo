@@ -49,7 +49,13 @@ export const REQUIRES_VOCAB = {
   loan_max_ebit_x: 'number',  // loan ≤ N × operating profit (EBIT)
   not_started: 'bool',        // the project must not start before the application (incentive effect)
   new_assets_only: 'bool',    // only new (not used) assets are eligible
+  // --- applicant gate (audit C1, 2026-12) — hand-set only, never by the LLM ---
+  legal_forms: 'forms',       // only these legal forms (profile codes: Kft, Bt, EV, Zrt, Nyrt, Szövetkezet)
+  legal_forms_label: 'label', // the official wording of who may apply (shown to the user)
+  applicant_only: 'text',     // a group the profile cannot express (e.g. recognised producer groups)
 };
+const LEGAL_FORMS = ['Kft', 'Bt', 'EV', 'Zrt', 'Nyrt', 'Szövetkezet'];
+const HAND_ONLY = new Set(['forms', 'label', 'text']);
 const MAX_CODES = 80;
 // "47.11", "4711", "56" → "4711", "56"; anything else is dropped.
 export function cleanCodes(v) {
@@ -72,6 +78,9 @@ export function checkRequires(item) {
     if (t === 'bool' && v !== true) problems.push(`${k} must be true`);
     if (t === 'number' && !(typeof v === 'number' && v > 0)) problems.push(`${k} must be a positive number`);
     if (t === 'codes' && !(Array.isArray(v) && v.length && v.length <= MAX_CODES && v.every((c) => /^\d{2,6}$/.test(c)))) problems.push(`${k} must be a list of 2–6 digit codes`);
+    if (t === 'forms' && !(Array.isArray(v) && v.length && v.every((c) => LEGAL_FORMS.includes(c)))) problems.push(`${k} must list profile legal forms (${LEGAL_FORMS.join(', ')})`);
+    if ((t === 'text' || t === 'label') && !(typeof v === 'string' && v.trim().length >= 10 && v.length <= 300)) problems.push(`${k} must be a 10–300 character text`);
+    if (t === 'label') { if (!('legal_forms' in r)) problems.push(`${k} without legal_forms`); continue; }
     const e = ev && ev[k];
     if (typeof e !== 'string' || e.trim().length < 4) problems.push(`${k} has no evidence`);
     else if (e.length > MAX_EVIDENCE) problems.push(`${k} evidence longer than ${MAX_EVIDENCE}`);
@@ -87,7 +96,7 @@ export function cleanRequires(raw, isGrounded = () => true) {
   if (!raw || typeof raw !== 'object') return null;
   for (const [k, x] of Object.entries(raw)) {
     const t = REQUIRES_VOCAB[k];
-    if (!t || !x || typeof x !== 'object') continue;
+    if (!t || HAND_ONLY.has(t) || !x || typeof x !== 'object') continue;
     const v = t === 'number' ? Number(x.value) : t === 'codes' ? cleanCodes(x.value) : x.value === true;
     if (t === 'number' ? !(v > 0) : t === 'codes' ? !v.length : !v) continue;
     const e = typeof x.evidence === 'string' ? x.evidence.trim() : '';

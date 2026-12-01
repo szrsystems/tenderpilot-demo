@@ -182,7 +182,7 @@ export function requesterEmail(lead: Pick<LeadRow, 'lead_ref' | 'grant_title' | 
   const subject = `Konzultációs igényét rögzítettük (${lead.lead_ref}) — AIpályázó`;
   const html = `<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f0fdf4;padding:32px 16px;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;"><tr><td align="center">
 <table width="520" cellpadding="0" cellspacing="0" border="0" style="max-width:520px;width:100%;background:#fff;border-radius:14px;border:1px solid #dcfce7;">
-<tr><td style="background:#15803d;padding:20px 30px;"><span style="font-size:20px;font-weight:800;color:#fff;">AI<span style="color:#bbf7d0;">pályázó</span></span></td></tr>
+<tr><td style="background:#15803d;padding:20px 30px;"><span style="font-size:20px;font-weight:800;color:#fff;">Pályázati <span style="color:#bbf7d0;">Értesítő</span></span></td></tr>
 <tr><td style="padding:30px;">
 <p style="margin:0 0 14px;font-size:15px;color:#111827;">Tisztelt Érdeklődő!</p>
 <p style="margin:0 0 16px;font-size:15px;line-height:1.65;color:#374151;">Köszönjük, megkaptuk díjmentes előzetes konzultáció iránti igényét${trusted ? ' az alábbi pályázati felhívással kapcsolatban:' : '.'}</p>

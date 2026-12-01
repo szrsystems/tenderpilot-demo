@@ -414,12 +414,15 @@
   "verifiedAt": "2026-09-24",
   "confidence": "medium",
   "requires": {
-   "bank_loan": true
+   "bank_loan": true,
+   "min_closed_years": 1
   },
   "requiresEvidence": {
-   "bank_loan": "MFB Pontokon igényelhető."
+   "bank_loan": "MFB Pontokon igényelhető.",
+   "min_closed_years": "Legalább egy lezárt, teljes üzleti év szükséges."
   },
   "sources": [
+   "https://granitbank.hu/vallalat/dokumentumok/termektajekoztato-dimop-1-2-3a-24",
    "https://palyaz.hu/kkv-k-digitalizaciojanak-tamogatasa-hitelprogram-dimop-a/",
    "https://www.mfb.hu/vallalkozasok/mukodo/hitel/dimop-plusz--123a-24-mikro--kis--es-kozepvallalkozasok-digitalizaciojanak-tamogatasa-egymuveletes-kombinalt-hiteltermek-kereteben-t226-p226"
   ],
@@ -675,15 +678,17 @@
   "verifiedAt": "2026-09-24",
   "confidence": "medium",
   "requires": {
-   "bank_loan": true
+   "bank_loan": true,
+   "min_closed_years": 1
   },
   "requiresEvidence": {
-   "bank_loan": "MFB Pontokon igényelhető."
+   "bank_loan": "MFB Pontokon igényelhető.",
+   "min_closed_years": "Legalább egy lezárt, teljes üzleti év szükséges."
   },
   "sources": [
+   "https://bkik.hu/ckfinder/files/etlap_for-profit_2026.pdf",
    "https://www.mfb.hu/vallalkozasok/mikro/hitel/kehop-plusz--416-25-vallalkozasok-energiahatekonysagi-fejleszteseit-elosegito-hitelkonstrukcio-t269-p269",
-   "https://www.otpbank.hu/portal/hu/mfb-pont-plusz/kehop-plusz-4-1-6-25",
-   "https://novekedes.hu/penzugy/kamatmentes-energetikai-hitelprogram-feltetel-a-30-szazalekos-energiamegtakaritas"
+   "https://www.otpbank.hu/portal/hu/mfb-pont-plusz/kehop-plusz-4-1-6-25"
   ],
   "factors": {
    "size": 92,
@@ -1589,10 +1594,12 @@
   "confidence": "high",
   "scope": "hazai",
   "requires": {
-   "farmer": true
+   "farmer": true,
+   "applicant_only": "Csak elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat — ha a cége ilyen elismeréssel rendelkezik, jogosult lehet."
   },
   "requiresEvidence": {
-   "farmer": "Elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat; 3. szakasz 2026.11.05–12.16."
+   "farmer": "Elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat; 3. szakasz 2026.11.05–12.16.",
+   "applicant_only": "Elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat."
   },
   "lastChecked": "2026-11-30",
   "live": false,
@@ -1701,7 +1708,7 @@
  {
   "id": "v-horizon-eic-2026-accelerator-01",
   "code": "HORIZON-EIC-2026-ACCELERATOR-01",
-  "title": "EIC Accelerator: mélytech startupok/KKV-k skálázása",
+  "title": "EIC Accelerator 2026 – Open & Challenges (EIC Accelerator: mélytech startupok/KKV-k skálázása)",
   "issuer": "Horizon Europe – EIC",
   "cat": "Kutatás-fejlesztés",
   "type": "grant+equity",
@@ -1741,13 +1748,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "EIC Accelerator 2026 – Open & Challenges"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-49",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-49",
-  "title": "Piacigazolás korábbi Horizon-eredmények hasznosítására",
+  "title": "'Proof of market' to improve valorisation and commercialisation of Horizon generated R&I results (Piacigazolás korábbi Horizon-eredmények hasznosítására)",
   "issuer": "Horizon Europe",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -1785,13 +1791,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "'Proof of market' to improve valorisation and commercialisation of Horizon generated R&I results"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-08",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-08",
-  "title": "Textilkörforgás fejlett gyártástechnológiákkal",
+  "title": "Textile circularity through advanced processing and manufacturing technologies (Textilkörforgás fejlett gyártástechnológiákkal)",
   "issuer": "Horizon Europe",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -1829,13 +1834,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Textile circularity through advanced processing and manufacturing technologies"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-04-digital-emerging-04",
   "code": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-04",
-  "title": "Kihívásalapú MI-innovációs gyorsító",
+  "title": "Apply AI: Challenge-Driven AI Innovation Booster in Apply AI prioritised sectors (Kihívásalapú MI-innovációs gyorsító)",
   "issuer": "Horizon Europe",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -1873,13 +1877,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Apply AI: Challenge-Driven AI Innovation Booster in Apply AI prioritised sectors"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-04-digital-emerging-05",
   "code": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
-  "title": "MI-alapú ipari robotika bevezetése",
+  "title": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption (MI-alapú ipari robotika bevezetése)",
   "issuer": "Horizon Europe",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -1917,13 +1920,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-05-d4-05",
   "code": "HORIZON-CL5-2027-05-D4-05",
-  "title": "Robotizált építés és felújítás",
+  "title": "On-site robotic and automated techniques for building renovation and new construction (Robotizált építés és felújítás)",
   "issuer": "Horizon Europe",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -1961,13 +1963,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "On-site robotic and automated techniques for building renovation and new construction"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-02-farm2fork-05",
   "code": "HORIZON-CL6-2027-02-FARM2FORK-05",
-  "title": "Gazdák jövedelmezősége diverzifikált növénykultúrákkal",
+  "title": "Enhancing farmer's profitability and resilience through innovations for diversified crops and value chains (Gazdák jövedelmezősége diverzifikált növénykultúrákkal)",
   "issuer": "Horizon Europe",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -2005,13 +2006,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Enhancing farmer's profitability and resilience through innovations for diversified crops and value chains"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-02-communities-02",
   "code": "HORIZON-CL6-2027-02-COMMUNITIES-02",
-  "title": "Helyi városi élelmiszer-vállalkozások támogatása",
+  "title": "Empowering local urban food systems entrepreneurship and innovation (Helyi városi élelmiszer-vállalkozások támogatása)",
   "issuer": "Horizon Europe",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -2049,13 +2049,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Empowering local urban food systems entrepreneurship and innovation"
+  }
  },
  {
   "id": "v-horizon-neb-2026-01-regen-01",
   "code": "HORIZON-NEB-2026-01-REGEN-01",
-  "title": "Megfizethető hőkomfort-megoldások épületekben – NEB",
+  "title": "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings (Megfizethető hőkomfort-megoldások épületekben – NEB)",
   "issuer": "Horizon Europe",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -2093,13 +2092,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings"
+  }
  },
  {
   "id": "v-eurostars-3-call-12",
   "code": "EUROSTARS-3-CALL-12",
-  "title": "Eurostars 12. felhívás – KKV-vezette nemzetközi K+F",
+  "title": "Eurostars Call 12 (Eurostars 12. felhívás – KKV-vezette nemzetközi K+F)",
   "issuer": "Horizon Europe – Eurostars-3 partnership (Eureka)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2137,13 +2135,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Eurostars Call 12"
+  }
  },
  {
   "id": "v-horizon-eie-womentecheu-2",
   "code": "HORIZON-EIE-WOMENTECHEU-2",
-  "title": "Női alapítású mélytech startupok támogatása",
+  "title": "Women TechEU 2 – EIC (Női alapítású mélytech startupok támogatása)",
   "issuer": "Horizon Europe – EIC (FSTP)",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -2185,13 +2182,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "Women TechEU 2 – EIC"
+  }
  },
  {
   "id": "v-digital-eccc-2027-deploy-cyber-11-ai4sme",
   "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
-  "title": "KKV-k kiberbiztonsága MI-alapú megoldásokkal",
+  "title": "Strengthening cybersecurity capacities of European SMEs with cybersecure AI-powered solutions (KKV-k kiberbiztonsága MI-alapú megoldásokkal)",
   "issuer": "Digital Europe (ECCC)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2228,13 +2224,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Strengthening cybersecurity capacities of European SMEs with cybersecure AI-powered solutions"
+  }
  },
  {
   "id": "v-ngi-restack",
   "code": null,
-  "title": "Nyílt internetes technológiai verem – NGI",
+  "title": "NLnet Restack – Open Internet Stack fund (Nyílt internetes technológiai verem – NGI)",
   "issuer": "Horizon Europe – NGI cascade (FSTP)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2268,13 +2263,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "NLnet Restack – Open Internet Stack fund"
+  }
  },
  {
   "id": "v-ngi-codesupply",
   "code": null,
-  "title": "Szoftver-ellátási lánc biztonsága",
+  "title": "NLnet CodeSupply – software supply chain security (Szoftver-ellátási lánc biztonsága)",
   "issuer": "Horizon Europe – NGI cascade (FSTP)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2305,13 +2299,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "NLnet CodeSupply – software supply chain security"
+  }
  },
  {
   "id": "v-nostradamus-oc1",
   "code": "NOSTRADAMUS-OC1",
-  "title": "Digitális megoldások a fenntartható mezőgazdaságért",
+  "title": "NOSTRADAMUS Open Call #1 – Digital Solutions for Sustainable Agriculture (Digitális megoldások a fenntartható mezőgazdaságért)",
   "issuer": "Horizon Europe cascade (FSTP)",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -2345,13 +2338,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "NOSTRADAMUS Open Call #1 – Digital Solutions for Sustainable Agriculture"
+  }
  },
  {
   "id": "v-euipo-sme-fund-2026",
   "code": "EUIPO-SME-FUND-2026",
-  "title": "KKV Alap 2026 – szellemitulajdon-védelmi utalványok",
+  "title": "SME Fund 2026 – Ideas Powered for Business (KKV Alap 2026 – szellemitulajdon-védelmi utalványok)",
   "issuer": "Single Market Programme (EUIPO)",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -2382,13 +2374,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "SME Fund 2026 – Ideas Powered for Business"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-22",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-22",
-  "title": "Innovatív anyagok és gyártási eljárások a kritikus nyersanyagfüggőség csökkentésére",
+  "title": "Innovative advanced materials and new production processes – reducing dependencies on Critical and Strategic Raw Materials (IA) (Innovatív anyagok és gyártási eljárások a kritikus nyersanyagfüggőség csökkentésére)",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2426,13 +2417,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Innovative advanced materials and new production processes – reducing dependencies on Critical and Strategic Raw Materials (IA)"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-02",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-02",
-  "title": "Fejlett gyártás kulcstermékekhez – Made in Europe",
+  "title": "Advanced manufacturing for key products (IA) (Fejlett gyártás kulcstermékekhez – Made in Europe)",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2470,13 +2460,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Advanced manufacturing for key products (IA)"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-16",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-16",
-  "title": "Nyersanyag-feldolgozási innovatív technológiák",
+  "title": "Technologies for innovative processing of raw materials (IA) (Nyersanyag-feldolgozási innovatív technológiák)",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2514,13 +2503,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Technologies for innovative processing of raw materials (IA)"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-61",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-61",
-  "title": "Gyorsított K+F+I ipari technológiai áttörésekhez",
+  "title": "Fast Track to Research and Innovation for breakthroughs in industrial technologies (Gyorsított K+F+I ipari technológiai áttörésekhez)",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2558,13 +2546,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Fast Track to Research and Innovation for breakthroughs in industrial technologies"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-62",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-62",
-  "title": "Gyorsított innováció a vegyipari akcióterv áttöréseihez",
+  "title": "Fast Track to Innovation for breakthroughs in the Chemical Industry Action Plan (Gyorsított innováció a vegyipari akcióterv áttöréseihez)",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2602,13 +2589,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Fast Track to Innovation for breakthroughs in the Chemical Industry Action Plan"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-02-mat-prod-32-two-stage",
   "code": "HORIZON-CL4-2027-02-MAT-PROD-32-two-stage",
-  "title": "Megújuló energia és energiamenedzsment a feldolgozóiparban – kétfordulós",
+  "title": "Efficient energy input from renewable sources and energy management in the process industries (IA, two-stage) (Megújuló energia és energiamenedzsment a feldolgozóiparban – kétfordulós)",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -2646,13 +2632,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Efficient energy input from renewable sources and energy management in the process industries (IA, two-stage)"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-04-data-08",
   "code": "HORIZON-CL4-2027-04-DATA-08",
-  "title": "Telco edge-felhő keresleti oldali pilot demonstrátorok",
+  "title": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA) (Telco edge-felhő keresleti oldali pilot demonstrátorok)",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2690,13 +2675,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA)"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-04-data-09",
   "code": "HORIZON-CL4-2027-04-DATA-09",
-  "title": "MI-adatfeldolgozás energiahatékonysága adatközpontokban",
+  "title": "Energy efficiency and sustainability of AI data processing in Data Centres (IA) (MI-adatfeldolgozás energiahatékonysága adatközpontokban)",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2734,13 +2718,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Energy efficiency and sustainability of AI data processing in Data Centres (IA)"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-04-digital-emerging-06",
   "code": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-06",
-  "title": "Nemzetközi együttműködés a mesterséges intelligenciában",
+  "title": "International cooperation in AI (IA) (Nemzetközi együttműködés a mesterséges intelligenciában)",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2778,13 +2761,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "International cooperation in AI (IA)"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-space-03-12",
   "code": "HORIZON-CL4-2027-SPACE-03-12",
-  "title": "Digitális megoldások űrszállítási rendszerek autonómiájához",
+  "title": "Digital solutions for autonomy for space transportation systems, design and simulation tools (IA) (Digitális megoldások űrszállítási rendszerek autonómiájához)",
   "issuer": "Horizon Europe – Cluster 4 (Space)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2822,13 +2804,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Digital solutions for autonomy for space transportation systems, design and simulation tools (IA)"
+  }
  },
  {
   "id": "v-horizon-cl4-2027-space-03-34",
   "code": "HORIZON-CL4-2027-SPACE-03-34",
-  "title": "Földmegfigyelési és műholdas távközlési demonstrációs missziók előkészítése",
+  "title": "Preparing demonstration missions for collaborative Earth Observation and Satellite telecommunication (IA) (Földmegfigyelési és műholdas távközlési demonstrációs missziók előkészítése)",
   "issuer": "Horizon Europe – Cluster 4 (Space)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2866,13 +2847,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Preparing demonstration missions for collaborative Earth Observation and Satellite telecommunication (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2026-11-d3-05",
   "code": "HORIZON-CL5-2026-11-D3-05",
-  "title": "Szilárd bioüzemanyag-ellátás és nagy hatásfokú kapcsolt energiatermelés demonstrációja",
+  "title": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from sustainable regional value chains (IA) (Szilárd bioüzemanyag-ellátás és nagy hatásfokú kapcsolt energiatermelés demonstrációja)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -2910,13 +2890,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from sustainable regional value chains (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2026-11-d3-14",
   "code": "HORIZON-CL5-2026-11-D3-14",
-  "title": "Innovatív napelemes alkalmazások rendszertervezése",
+  "title": "Improved system design for innovative PV applications (IA) (Innovatív napelemes alkalmazások rendszertervezése)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -2954,13 +2933,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Improved system design for innovative PV applications (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2026-11-d3-23",
   "code": "HORIZON-CL5-2026-11-D3-23",
-  "title": "Adatmegosztás energetikai MI-alapmodellek fejlesztéséhez",
+  "title": "Data sharing to support the training and development of AI foundation models in the energy sector (IA) (Adatmegosztás energetikai MI-alapmodellek fejlesztéséhez)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2998,13 +2976,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Data sharing to support the training and development of AI foundation models in the energy sector (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-02-d2-05",
   "code": "HORIZON-CL5-2027-02-D2-05",
-  "title": "Akkumulátor-újrahasznosítási eljárások hatékonyságának javítása",
+  "title": "Improvement of Adaptability, Flexibility and Efficiency of Existing Battery Recycling Processes (IA) (Akkumulátor-újrahasznosítási eljárások hatékonyságának javítása)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3042,13 +3019,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Improvement of Adaptability, Flexibility and Efficiency of Existing Battery Recycling Processes (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-02-d2-06",
   "code": "HORIZON-CL5-2027-02-D2-06",
-  "title": "Fenntartható Li-ion és Na-ion cellagyártási technikák",
+  "title": "Sustainable and Competitive Cell Production Techniques for Lithium-ion and Sodium-ion Batteries (IA) (Fenntartható Li-ion és Na-ion cellagyártási technikák)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -3086,13 +3062,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Sustainable and Competitive Cell Production Techniques for Lithium-ion and Sodium-ion Batteries (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-02-d3-07",
   "code": "HORIZON-CL5-2027-02-D3-07",
-  "title": "Koncentrált napenergia ipari folyamatok dekarbonizációjára",
+  "title": "Concentrated solar thermal systems for decarbonising industrial processes (IA) (Koncentrált napenergia ipari folyamatok dekarbonizációjára)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3130,13 +3105,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Concentrated solar thermal systems for decarbonising industrial processes (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-02-d3-15",
   "code": "HORIZON-CL5-2027-02-D3-15",
-  "title": "Élvonalbeli napelemgyártási technológiák",
+  "title": "Production technologies for solar photovoltaics beyond the state-of-the-art (IA) (Élvonalbeli napelemgyártási technológiák)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3174,13 +3148,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Production technologies for solar photovoltaics beyond the state-of-the-art (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-02-d3-24",
   "code": "HORIZON-CL5-2027-02-D3-24",
-  "title": "Generatív MI-eszközök nagyléptékű validálása az energiarendszerben",
+  "title": "Large scale operational validation and upscaling of (Generative) AI tools powering a next generation digital energy system (IA) (Generatív MI-eszközök nagyléptékű validálása az energiarendszerben)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -3218,13 +3191,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Large scale operational validation and upscaling of (Generative) AI tools powering a next generation digital energy system (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-02-d3-30",
   "code": "HORIZON-CL5-2027-02-D3-30",
-  "title": "Közvetlen légköri szén-dioxid-leválasztás fejlesztése",
+  "title": "Advancements in Direct Air Capture (IA) (Közvetlen légköri szén-dioxid-leválasztás fejlesztése)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3262,13 +3234,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Advancements in Direct Air Capture (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-03-d5-04",
   "code": "HORIZON-CL5-2027-03-D5-04",
-  "title": "Zéró emissziós távolsági buszok demonstrációja",
+  "title": "Demonstration of zero emission coaches and buses in long distance operations (IA) (Zéró emissziós távolsági buszok demonstrációja)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -3306,13 +3277,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Demonstration of zero emission coaches and buses in long distance operations (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-03-d5-05",
   "code": "HORIZON-CL5-2027-03-D5-05",
-  "title": "MCS-kompatibilis moduláris hajtáslánc nehézgépjárművekhez",
+  "title": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (IA) (MCS-kompatibilis moduláris hajtáslánc nehézgépjárművekhez)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -3350,13 +3320,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-05-d2-08",
   "code": "HORIZON-CL5-2027-05-D2-08",
-  "title": "Hosszú időtartamú akkumulátoros energiatárolás demonstrációja",
+  "title": "Demonstration for Long-duration Battery Energy Storage Systems (IA) (Hosszú időtartamú akkumulátoros energiatárolás demonstrációja)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3394,13 +3363,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Demonstration for Long-duration Battery Energy Storage Systems (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-05-d4-06",
   "code": "HORIZON-CL5-2027-05-D4-06",
-  "title": "Szerverterem/edge adatközpont hulladékhő-hasznosítás",
+  "title": "Thermal energy optimisation and waste heat recovery of high energy demand IT rooms in buildings or small edge data centres (IA) (Szerverterem/edge adatközpont hulladékhő-hasznosítás)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3438,13 +3406,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Thermal energy optimisation and waste heat recovery of high energy demand IT rooms in buildings or small edge data centres (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-05-d4-09",
   "code": "HORIZON-CL5-2027-05-D4-09",
-  "title": "Ipari hulladékhő villamos/mechanikai energiává alakítása",
+  "title": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power (IA) (Ipari hulladékhő villamos/mechanikai energiává alakítása)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3482,13 +3449,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-07-d3-17",
   "code": "HORIZON-CL5-2027-07-D3-17",
-  "title": "Napelemes rendszerek ipari villamosításhoz és piaci részvételhez",
+  "title": "PV based electrification of the economy: PV systems supporting industrial electrification and electricity market participation (IA) (Napelemes rendszerek ipari villamosításhoz és piaci részvételhez)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3526,13 +3492,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "PV based electrification of the economy: PV systems supporting industrial electrification and electricity market participation (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-07-d3-26",
   "code": "HORIZON-CL5-2027-07-D3-26",
-  "title": "Fejlett elosztóhálózat-irányítási rendszerek",
+  "title": "Advanced Distribution Management Systems for more efficient and flexible distribution grids (IA) (Fejlett elosztóhálózat-irányítási rendszerek)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3570,13 +3535,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Advanced Distribution Management Systems for more efficient and flexible distribution grids (IA)"
+  }
  },
  {
   "id": "v-horizon-cl5-2027-07-d3-27",
   "code": "HORIZON-CL5-2027-07-D3-27",
-  "title": "Infrastruktúrák utólagos felszerelése innovatív energiatárolással",
+  "title": "Integrated Approaches for Retrofitting Infrastructures with Innovative Energy Storage Technologies (IA) (Infrastruktúrák utólagos felszerelése innovatív energiatárolással)",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3614,13 +3578,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Integrated Approaches for Retrofitting Infrastructures with Innovative Energy Storage Technologies (IA)"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-01-circbio-01",
   "code": "HORIZON-CL6-2027-01-CIRCBIO-01",
-  "title": "Fogyasztói elektronika ökodizájnja és körforgásossága",
+  "title": "Enhancing ecodesign and circularity of consumer electronics (IA) (Fogyasztói elektronika ökodizájnja és körforgásossága)",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3658,13 +3621,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Enhancing ecodesign and circularity of consumer electronics (IA)"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-01-circbio-02",
   "code": "HORIZON-CL6-2027-01-CIRCBIO-02",
-  "title": "Építőipari termékek ökodizájnja és körforgásossága",
+  "title": "Enhancing ecodesign and circularity of construction products (IA) (Építőipari termékek ökodizájnja és körforgásossága)",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3702,13 +3664,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Enhancing ecodesign and circularity of construction products (IA)"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-01-circbio-07",
   "code": "HORIZON-CL6-2027-01-CIRCBIO-07",
-  "title": "Biomassza-áramok javítása a körforgásos biogazdaságban",
+  "title": "Improving biomass flows for a sustainable and circular bioeconomy (IA) (Biomassza-áramok javítása a körforgásos biogazdaságban)",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -3746,13 +3707,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Improving biomass flows for a sustainable and circular bioeconomy (IA)"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-01-circbio-08",
   "code": "HORIZON-CL6-2027-01-CIRCBIO-08",
-  "title": "Biotechnológia a szén-dioxid-hasznosításban",
+  "title": "Biotechnology application for CCU (IA) (Biotechnológia a szén-dioxid-hasznosításban)",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3790,13 +3750,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Biotechnology application for CCU (IA)"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-01-circbio-09",
   "code": "HORIZON-CL6-2027-01-CIRCBIO-09",
-  "title": "Bioalapú szektor körforgásossága: upcycling és újrahasznosítás",
+  "title": "Increasing the circularity of bio-based sector: upcycling and recycling for higher value (IA) (Bioalapú szektor körforgásossága: upcycling és újrahasznosítás)",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3834,13 +3793,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Increasing the circularity of bio-based sector: upcycling and recycling for higher value (IA)"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-01-biodiv-03",
   "code": "HORIZON-CL6-2027-01-BIODIV-03",
-  "title": "Műszaki innováció az ökoszisztémák védelmére és helyreállítására",
+  "title": "Technical innovation to protect ecosystems and to scale up their restoration (IA) (Műszaki innováció az ökoszisztémák védelmére és helyreállítására)",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3878,13 +3836,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Technical innovation to protect ecosystems and to scale up their restoration (IA)"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-02-farm2fork-02",
   "code": "HORIZON-CL6-2027-02-FARM2FORK-02",
-  "title": "Takarmány-adalékok az üvegházgáz-kibocsátás csökkentésére",
+  "title": "Increasing mitigation of GHG emissions and feed efficiency through feed additives (IA) (Takarmány-adalékok az üvegházgáz-kibocsátás csökkentésére)",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -3922,13 +3879,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Increasing mitigation of GHG emissions and feed efficiency through feed additives (IA)"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-02-farm2fork-06",
   "code": "HORIZON-CL6-2027-02-FARM2FORK-06",
-  "title": "Fenntartható kisléptékű akvakultúra és horgászturizmus",
+  "title": "Unleashing the potential of sustainable small-scale aquatic food production and recreational fisheries (IA) (Fenntartható kisléptékű akvakultúra és horgászturizmus)",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -3966,13 +3922,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Unleashing the potential of sustainable small-scale aquatic food production and recreational fisheries (IA)"
+  }
  },
  {
   "id": "v-horizon-cl6-2027-02-farm2fork-07",
   "code": "HORIZON-CL6-2027-02-FARM2FORK-07",
-  "title": "Élelmiszer-rendszerek mikrobiom-megoldásainak piacra vitele",
+  "title": "Towards commercialization of food systems microbiome solutions (IA) (Élelmiszer-rendszerek mikrobiom-megoldásainak piacra vitele)",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -4010,13 +3965,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Towards commercialization of food systems microbiome solutions (IA)"
+  }
  },
  {
   "id": "v-horizon-hlth-2027-02-ind-02-two-stage",
   "code": "HORIZON-HLTH-2027-02-IND-02-two-stage",
-  "title": "Hordozható, sokoldalú helyszíni diagnosztika – kétfordulós",
+  "title": "Portable and versatile Point-of-care diagnostics (IA, two-stage) (Hordozható, sokoldalú helyszíni diagnosztika – kétfordulós)",
   "issuer": "Horizon Europe – Cluster 1 (Health)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4055,13 +4009,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Portable and versatile Point-of-care diagnostics (IA, two-stage)"
+  }
  },
  {
   "id": "v-horizon-hlth-2027-01-ind-01",
   "code": "HORIZON-HLTH-2027-01-IND-01",
-  "title": "Sejtmentes fehérjeszintézis-platformok biológiai gyógyszerekhez",
+  "title": "Development of cell-free protein synthesis platforms for discovery and/or production of biologicals (RIA) (Sejtmentes fehérjeszintézis-platformok biológiai gyógyszerekhez)",
   "issuer": "Horizon Europe – Cluster 1 (Health)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4100,13 +4053,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Development of cell-free protein synthesis platforms for discovery and/or production of biologicals (RIA)"
+  }
  },
  {
   "id": "v-horizon-hlth-2027-01-disease-08",
   "code": "HORIZON-HLTH-2027-01-DISEASE-08",
-  "title": "Innovatív antimikrobiális szerek rezisztens kórokozók ellen",
+  "title": "Development of innovative antimicrobials against pathogens resistant to antimicrobials (RIA) (Innovatív antimikrobiális szerek rezisztens kórokozók ellen)",
   "issuer": "Horizon Europe – Cluster 1 (Health)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4145,13 +4097,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Development of innovative antimicrobials against pathogens resistant to antimicrobials (RIA)"
+  }
  },
  {
   "id": "v-horizon-hlth-2027-03-tool-04",
   "code": "HORIZON-HLTH-2027-03-TOOL-04",
-  "title": "Virtuális emberi ikrek klinikai döntéstámogatáshoz",
+  "title": "Virtual Human Twins for integrated clinical decision support in prevention and diagnosis (RIA) (Virtuális emberi ikrek klinikai döntéstámogatáshoz)",
   "issuer": "Horizon Europe – Cluster 1 (Health)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -4190,13 +4141,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Virtual Human Twins for integrated clinical decision support in prevention and diagnosis (RIA)"
+  }
  },
  {
   "id": "v-horizon-cl3-2027-01-ssri-01",
   "code": "HORIZON-CL3-2027-01-SSRI-01",
-  "title": "KKV-innováció gyorsított bevezetése a biztonsági piacon – nyitott téma",
+  "title": "Accelerating uptake through open proposals for advanced SME innovation (IA) (KKV-innováció gyorsított bevezetése a biztonsági piacon – nyitott téma)",
   "issuer": "Horizon Europe – Cluster 3",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -4234,13 +4184,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Accelerating uptake through open proposals for advanced SME innovation (IA)"
+  }
  },
  {
   "id": "v-horizon-cl3-2027-01-drs-01",
   "code": "HORIZON-CL3-2027-01-DRS-01",
-  "title": "CBRN-E védőfelszerelések és okos védőeszközök",
+  "title": "Advanced protective gear for CBRN-E environments and smart protective equipment for disaster responders (IA) (CBRN-E védőfelszerelések és okos védőeszközök)",
   "issuer": "Horizon Europe – Cluster 3",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4278,13 +4227,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Advanced protective gear for CBRN-E environments and smart protective equipment for disaster responders (IA)"
+  }
  },
  {
   "id": "v-horizon-cl3-2027-01-drs-03",
   "code": "HORIZON-CL3-2027-01-DRS-03",
-  "title": "Döntéstámogató rendszerek katasztrófahelyzetekre",
+  "title": "Enhancing decision support systems for disaster crises using emerging technologies (IA) (Döntéstámogató rendszerek katasztrófahelyzetekre)",
   "issuer": "Horizon Europe – Cluster 3",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -4322,13 +4270,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Enhancing decision support systems for disaster crises using emerging technologies (IA)"
+  }
  },
  {
   "id": "v-horizon-cl3-2027-01-infra-01",
   "code": "HORIZON-CL3-2027-01-INFRA-01",
-  "title": "Kritikus infrastruktúrák fizikai védelme",
+  "title": "Enhancing physical protection of critical infrastructures (IA) (Kritikus infrastruktúrák fizikai védelme)",
   "issuer": "Horizon Europe – Cluster 3",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4366,13 +4313,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Enhancing physical protection of critical infrastructures (IA)"
+  }
  },
  {
   "id": "v-horizon-miss-2027-04-cit-01",
   "code": "HORIZON-MISS-2027-04-CIT-01",
-  "title": "Innovatív városi mikrohálózatok",
+  "title": "Innovative microgrids for improved energy system integration and efficiency in urban contexts (IA) (Innovatív városi mikrohálózatok)",
   "issuer": "Horizon Europe – Missions (Cities)",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -4410,13 +4356,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Innovative microgrids for improved energy system integration and efficiency in urban contexts (IA)"
+  }
  },
  {
   "id": "v-horizon-miss-2027-04-cit-ccri-04",
   "code": "HORIZON-MISS-2027-04-CIT-CCRI-04",
-  "title": "Körforgásos városi logisztikai megoldások",
+  "title": "Advancing circular logistics solutions in cities (IA) (Körforgásos városi logisztikai megoldások)",
   "issuer": "Horizon Europe – Missions (Cities)",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -4454,13 +4399,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Advancing circular logistics solutions in cities (IA)"
+  }
  },
  {
   "id": "v-horizon-miss-2027-05-soil-05-two-stage",
   "code": "HORIZON-MISS-2027-05-SOIL-05-two-stage",
-  "title": "Innovatív biotechnológiák a talajegészségért – kétfordulós",
+  "title": "Innovative biotechnologies to restore soil health and improve agricultural competitiveness (IA, two-stage) (Innovatív biotechnológiák a talajegészségért – kétfordulós)",
   "issuer": "Horizon Europe – Missions (Soil)",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -4498,13 +4442,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Innovative biotechnologies to restore soil health and improve agricultural competitiveness (IA, two-stage)"
+  }
  },
  {
   "id": "v-horizon-miss-2027-07-clima-cit-ccri-02",
   "code": "HORIZON-MISS-2027-07-CLIMA-CIT-CCRI-02",
-  "title": "Innovatív szennyvízkezelési és -hasznosítási megoldások",
+  "title": "Deploying innovative wastewater management, treatment and valorisation solutions in cities and regions (IA) (Innovatív szennyvízkezelési és -hasznosítási megoldások)",
   "issuer": "Horizon Europe – Missions (Climate/Cities)",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -4542,13 +4485,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Deploying innovative wastewater management, treatment and valorisation solutions in cities and regions (IA)"
+  }
  },
  {
   "id": "v-horizon-miss-2027-03-ocean-04",
   "code": "HORIZON-MISS-2027-03-OCEAN-04",
-  "title": "Közösségi üzleti modellek a tengerparti és édesvízi fenntartható turizmusban",
+  "title": "Towards community-driven business models: coastal and freshwaters sustainable tourism (IA) (Közösségi üzleti modellek a tengerparti és édesvízi fenntartható turizmusban)",
   "issuer": "Horizon Europe – Missions (Ocean & Waters)",
   "cat": "Turizmus",
   "type": "grant",
@@ -4586,13 +4528,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Towards community-driven business models: coastal and freshwaters sustainable tourism (IA)"
+  }
  },
  {
   "id": "v-horizon-widera-2027-01-widening-01",
   "code": "HORIZON-WIDERA-2027-01-WIDENING-01",
-  "title": "EIC Pre-akcelerátor a felzárkózó országok startupjainak",
+  "title": "EIC Pre-accelerator – Widening (EIC Pre-akcelerátor a felzárkózó országok startupjainak)",
   "issuer": "Horizon Europe – Widening",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -4628,13 +4569,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "EIC Pre-accelerator – Widening"
+  }
  },
  {
   "id": "v-horizon-widera-2027-04-widening-01",
   "code": "HORIZON-WIDERA-2027-04-WIDENING-01",
-  "title": "Kiválósági innovációs központok",
+  "title": "Excellence Hubs (Kiválósági innovációs központok)",
   "issuer": "Horizon Europe – Widening",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4672,13 +4612,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Excellence Hubs"
+  }
  },
  {
   "id": "v-digital-eccc-2027-deploy-cyber-11-dualuse",
   "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-DUALUSE",
-  "title": "Kettős felhasználású kiberbiztonsági technológiák",
+  "title": "Dual-use technologies (Kettős felhasználású kiberbiztonsági technológiák)",
   "issuer": "Digital Europe (DIGITAL-ECCC)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -4714,13 +4653,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Dual-use technologies"
+  }
  },
  {
   "id": "v-digital-eccc-2027-deploy-cyber-11-euleg",
   "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-EULEG",
-  "title": "Kiberbiztonsági képességek erősítése az uniós jogszabályi követelményekhez – pl. NIS2, CRA",
+  "title": "Strengthening EU cybersecurity capacities and capabilities in line with legislative requirements (Kiberbiztonsági képességek erősítése az uniós jogszabályi követelményekhez – pl. NIS2, CRA)",
   "issuer": "Digital Europe (DIGITAL-ECCC)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -4756,13 +4694,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Strengthening EU cybersecurity capacities and capabilities in line with legislative requirements"
+  }
  },
  {
   "id": "v-eitum-fsts-2026-c4",
   "code": "EITUM-FSTS-2026-C4",
-  "title": "Városi mobilitási startupok befektetési támogatása – 4. forduló",
+  "title": "Financial Support to Startups Open Call 2026 – 4th cut-off (Városi mobilitási startupok befektetési támogatása – 4. forduló)",
   "issuer": "EIT Urban Mobility",
   "cat": "KKV fejlesztés",
   "type": "equity",
@@ -4794,13 +4731,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "Financial Support to Startups Open Call 2026 – 4th cut-off"
+  }
  },
  {
   "id": "v-eitum-founder-catalyst",
   "code": null,
-  "title": "Pre-akcelerációs program mobilitási startupoknak",
+  "title": "Techstars x EIT Urban Mobility Founder Catalyst (Pre-akcelerációs program mobilitási startupoknak)",
   "issuer": "EIT Urban Mobility",
   "cat": "KKV fejlesztés",
   "type": "grant+equity",
@@ -4831,13 +4767,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "Techstars x EIT Urban Mobility Founder Catalyst"
+  }
  },
  {
   "id": "v-eitum-sioc-2027-01",
   "code": "EITUM-SIOC-2027-01",
-  "title": "Stratégiai innovációs felhívás városi mobilitásra",
+  "title": "Strategic Innovation Open Call – cut-off 28 Jan 2027 (Stratégiai innovációs felhívás városi mobilitásra)",
   "issuer": "EIT Urban Mobility",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4875,55 +4810,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Strategic Innovation Open Call – cut-off 28 Jan 2027"
- },
- {
-  "id": "v-eitfood-poc-cofin-2026",
-  "code": "EITFOOD-POC-COFIN-2026",
-  "title": "Agrárélelmiszer-startupok pilot projektjeinek társfinanszírozása",
-  "issuer": "EIT Food",
-  "cat": "Mezőgazdaság",
-  "type": "grant",
-  "amount": "Társfinanszírozás €60 000 alatti összköltségű startup–nagyvállalati PoC/pilot projektekhez",
-  "rate": null,
-  "deadline": "2026-11-30",
-  "rolling": false,
-  "windowOpen": null,
-  "sizeClasses": [],
-  "regions": [],
-  "note": "EIT Food régióiban (így Magyarországon) működő agrárélelmiszer-startupok vállalati ügyféllel közös pilotjára. Több beadási forduló; a következő 2026.10.30., az utolsó 2026.11.30. 12:00 (CET).",
-  "url": "https://www.eitfood.eu/open-calls/proof-of-concept-co-financing-instrument-2",
-  "source": "eitfood.eu",
-  "sources": [
-   "https://www.eitfood.eu/open-calls/proof-of-concept-co-financing-instrument-2",
-   "https://www.eitfood.eu/open-calls-overview",
-   "https://ncpflanders.be/news"
-  ],
-  "verifiedAt": "2026-10-13",
-  "confidence": "high",
-  "scope": "eu",
-  "singleApplicant": true,
-  "cutoffs": [
-   "2026-10-30",
-   "2026-11-30"
-  ],
-  "live": false,
-  "days": 0,
-  "score": 0,
-  "stale": true,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 72
-  },
-  "titleOriginal": "Proof-of-Concept Co-Financing Instrument"
+  }
  },
  {
   "id": "v-eurohpc-aif-playground-fastlane",
   "code": null,
-  "title": "Gyors GPU-hozzáférés MI-startupoknak és KKV-knak",
+  "title": "Playground & Fast Lane Access to AI Factories (Gyors GPU-hozzáférés MI-startupoknak és KKV-knak)",
   "issuer": "EuroHPC JU (Digital Europe/Horizon)",
   "cat": "Digitális átalakulás",
   "type": "in-kind",
@@ -4955,13 +4847,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "Playground & Fast Lane Access to AI Factories"
+  }
  },
  {
   "id": "v-eurohpc-quantum-pilot",
   "code": null,
-  "title": "Ingyenes hozzáférés az EuroHPC kvantumszámítógépekhez",
+  "title": "EuroHPC Quantum Computers – Pilot Access Call (Ingyenes hozzáférés az EuroHPC kvantumszámítógépekhez)",
   "issuer": "EuroHPC JU",
   "cat": "Kutatás-fejlesztés",
   "type": "in-kind",
@@ -4991,13 +4882,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "EuroHPC Quantum Computers – Pilot Access Call"
+  }
  },
  {
   "id": "v-tef-health-oc2",
   "code": "TEF-HEALTH-OC2",
-  "title": "Kedvezményes MI/robotika-validálási szolgáltatások egészségügyi KKV-knak",
+  "title": "TEF-Health OpenCall #2 – discounted AI & robotics validation services (Kedvezményes MI/robotika-validálási szolgáltatások egészségügyi KKV-knak)",
   "issuer": "EU kaszkád (Digital Europe – TEF)",
   "cat": "Digitális átalakulás",
   "type": "in-kind",
@@ -5034,13 +4924,12 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "TEF-Health OpenCall #2 – discounted AI & robotics validation services"
+  }
  },
  {
   "id": "v-eureka-xecs-call6",
   "code": "EUREKA-XECS-CALL6",
-  "title": "Eureka klaszter: elektronikai alkatrészek és rendszerek",
+  "title": "Xecs Call 6 – 2026 (Eureka klaszter: elektronikai alkatrészek és rendszerek)",
   "issuer": "Eureka Clusters (NKFIH)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -5078,13 +4967,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Xecs Call 6 – 2026"
+  }
  },
  {
   "id": "v-eye-rolling",
   "code": null,
-  "title": "Erasmus fiatal vállalkozóknak – külföldi tapasztalatszerzés tapasztalt vállalkozónál",
+  "title": "Erasmus for Young Entrepreneurs (Erasmus fiatal vállalkozóknak – külföldi tapasztalatszerzés tapasztalt vállalkozónál)",
   "issuer": "Erasmus Fiatal Vállalkozóknak (EU)",
   "cat": "Oktatás",
   "type": "grant",
@@ -5116,8 +5004,7 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "Erasmus for Young Entrepreneurs"
+  }
  },
  {
   "id": "v-eif-investeu-unicredit-hu",
@@ -5707,7 +5594,7 @@
  {
   "id": "v-eic-wip-2027",
   "code": "HORIZON-EIC-2026-PRIZE-WIP",
-  "title": "Európai díj női innovátoroknak 2027 – női alapítók díja",
+  "title": "2027 European Prize for Women Innovators (Európai díj női innovátoroknak 2027 – női alapítók díja)",
   "issuer": "European Commission – EIC / EISMEA, with EIT",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -5752,8 +5639,7 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  },
-  "titleOriginal": "2027 European Prize for Women Innovators"
+  }
  },
  {
   "id": "v-tff-5-1-5-2026-kth-start-kiegeszito",
@@ -5785,10 +5671,12 @@
   "confidence": "medium",
   "scope": "hazai",
   "requires": {
-   "tourism_ntak": true
+   "tourism_ntak": true,
+   "applicant_only": "Csak kiegészítő támogatás: annak jár, akinek a KTH már megítélt egy 1–2 M Ft-os Start Kölcsönt, és NTAK-regisztrált legkisebb turisztikai vállalkozás."
   },
   "requiresEvidence": {
-   "tourism_ntak": "Turisztikai vállalkozások, egyéni vállalkozók, adószámos magánszemélyek, akik a Nemzeti Turisztikai Adatszolgáltató Központban (NTAK) regisztrációval rendelkez…"
+   "tourism_ntak": "Turisztikai vállalkozások, egyéni vállalkozók, adószámos magánszemélyek, akik a Nemzeti Turisztikai Adatszolgáltató Központban (NTAK) regisztrációval rendelkez…",
+   "applicant_only": "feltétel, hogy a KTH 1–2 M Ft közötti Start Kölcsönt ítéljen meg"
   },
   "lastChecked": "2026-11-30",
   "live": false,
@@ -5873,6 +5761,58 @@
   "confidence": "medium",
   "scope": "hazai",
   "lastChecked": "2026-11-30",
+  "live": false,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 92,
+   "industry": 85,
+   "location": 95,
+   "preference": 85
+  }
+ },
+ {
+  "code": "KAP-RD09a-2-26",
+  "title": "Mezőgazdasági kisüzemek beruházási támogatása",
+  "issuer": "KAP Stratégiai Terv (kap.gov.hu)",
+  "cat": "Mezőgazdaság",
+  "type": "grant",
+  "rate": null,
+  "deadline": "2027-04-28",
+  "rolling": false,
+  "windowOpen": "2026-06-18",
+  "sizeClasses": [
+   "mikrovállalkozás",
+   "kisvállalkozás"
+  ],
+  "regions": [],
+  "url": "https://kap.gov.hu/node/3569",
+  "source": "kap.gov.hu",
+  "scope": "hazai",
+  "id": "v-kap-rd09a-2-26",
+  "amount": "max. 10 M Ft / kedvezményezett (teljes keret 15 Mrd Ft)",
+  "keret": 15000000000,
+  "note": "Csak mezőgazdasági őstermelők, mezőgazdasági egyéni vállalkozók és szociális szövetkezetek, 5 000–10 000 euró STÉ közötti üzemmérettel; Kft. nem pályázhat. Beadás 2026.06.18–2027.04.28.",
+  "sources": [
+   "https://kap.gov.hu/node/3569",
+   "https://kap.gov.hu/sites/default/files/2026-08/KAP-RD09a-2-26-%20Mez%C5%91gazdas%C3%A1gi%20kis%C3%BCzemek%20beruh%C3%A1z%C3%A1si%20t%C3%A1mogat%C3%A1sa.pdf"
+  ],
+  "verifiedAt": "2026-12-01",
+  "confidence": "medium",
+  "requires": {
+   "farmer": true,
+   "legal_forms": [
+    "EV",
+    "Szövetkezet"
+   ],
+   "legal_forms_label": "mezőgazdasági őstermelő, mezőgazdasági egyéni vállalkozó vagy szociális szövetkezet (5–10 ezer euró STÉ közötti üzemméret)",
+   "applicant_only": "Csak 5 000–10 000 euró standard termelési értékű (STÉ) mezőgazdasági kisüzem pályázhat — ellenőrizze az üzemméretet."
+  },
+  "requiresEvidence": {
+   "farmer": "Mezőgazdasági kisüzemek beruházási támogatása",
+   "legal_forms": "Kedvezményezett: mezőgazdasági őstermelő, mezőgazdasági egyéni vállalkozó, szociális szövetkezet (felhívás, 2026-08).",
+   "applicant_only": "Üzemméret: 5 000–10 000 euró STÉ (felhívás, 2026-08)."
+  },
   "live": false,
   "days": 0,
   "score": 0,
@@ -5992,61 +5932,9 @@
   }
  },
  {
-  "id": "a-kap-rd09a-2-26",
-  "code": "KAP-RD09a-2-26",
-  "title": "Mezőgazdasági kisüzemek beruházási támogatása",
-  "issuer": "KAP Stratégiai Terv (kap.gov.hu)",
-  "cat": "Mezőgazdaság",
-  "type": "grant",
-  "amount": "15 milliárd Ft",
-  "rate": null,
-  "deadline": "2027-04-28",
-  "rolling": false,
-  "windowOpen": "2026-06-18",
-  "sizeClasses": [
-   "mikrovállalkozás",
-   "kisvállalkozás"
-  ],
-  "regions": [],
-  "regionNote": null,
-  "note": "Mezőgazdasági kisüzemek számára szóló beruházási támogatási felhívás.",
-  "url": "https://kap.gov.hu/node/3569",
-  "source": "kap.gov.hu",
-  "sources": [
-   "https://kap.gov.hu/node/3569"
-  ],
-  "verifiedAt": "2026-10-13",
-  "confidence": "auto",
-  "autoVerified": true,
-  "scope": "hazai",
-  "evidence": {
-   "title": "Megjelent a „Mezőgazdasági kisüzemek beruházási támogatása” című (KAP-RD09a-2-26 kódszámú) pályázati felhívás",
-   "status": "A támogatási kérelmek benyújtására 2026. június 18. és 2027. április 28. között van lehetőség.",
-   "deadline": "2027. április 28.",
-   "amount": "15 milliárd Ft",
-   "eligibility": "Mezőgazdasági kisüzemek beruházási támogatása"
-  },
-  "requires": {
-   "farmer": true
-  },
-  "requiresEvidence": {
-   "farmer": "Mezőgazdasági kisüzemek beruházási támogatása"
-  },
-  "live": false,
-  "days": 0,
-  "score": 0,
-  "stale": true,
-  "factors": {
-   "size": 92,
-   "industry": 85,
-   "location": 95,
-   "preference": 85
-  }
- },
- {
   "id": "a-canada-call-for-projects-number-8",
   "code": null,
-  "title": "8. Kanadai projekttámogatási felhívás",
+  "title": "Canada call for projects number 8",
   "issuer": "Eureka open calls",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -6097,8 +5985,7 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Canada call for projects number 8"
+  }
  },
  {
   "id": "a-kap-rd57-2-26",
@@ -6291,7 +6178,7 @@
  {
   "id": "a-innovation-validation-call-2027",
   "code": null,
-  "title": "Innováció-validációs felhívás 2027",
+  "title": "Innovation Validation Call 2027",
   "issuer": "EIT opportunities",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -6342,13 +6229,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Innovation Validation Call 2027"
+  }
  },
  {
   "id": "a-globalstars-call-with-japan-2026",
   "code": null,
-  "title": "Globalstars felhívás Japánnal 2026",
+  "title": "Globalstars call with Japan 2026",
   "issuer": "Eureka open calls",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -6399,13 +6285,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Globalstars call with Japan 2026"
+  }
  },
  {
   "id": "a-seasonal-schools-in-creative-entrepreneurship",
   "code": null,
-  "title": "Szezonális iskolák a kreatív vállalkozás területén",
+  "title": "Seasonal Schools in Creative Entrepreneurship",
   "issuer": "EIT Culture & Creativity calls",
   "cat": "Oktatás",
   "type": "grant",
@@ -6454,13 +6339,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Seasonal Schools in Creative Entrepreneurship"
+  }
  },
  {
   "id": "a-resilience-roadmaps",
   "code": null,
-  "title": "Reiliencia útitervek",
+  "title": "Resilience Roadmaps",
   "issuer": "EIT Culture & Creativity calls",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -6509,13 +6393,12 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Resilience Roadmaps"
+  }
  },
  {
   "id": "a-continuous-professional-development-cpd-courses-on-creative-",
   "code": null,
-  "title": "Képzések a kreatív vállalkozásról",
+  "title": "Continuous Professional Development (CPD) Courses on Creative Entrepreneurship",
   "issuer": "EIT Culture & Creativity calls",
   "cat": "Oktatás",
   "type": "grant",
@@ -6564,8 +6447,7 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  },
-  "titleOriginal": "Continuous Professional Development (CPD) Courses on Creative Entrepreneurship"
+  }
  },
  {
   "id": "eu-cs-46214053",
@@ -6883,36 +6765,6 @@
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; egyedül is pályázható.",
   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44121492",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": true,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 72
-  }
- },
- {
-  "id": "eu-cs-46813062",
-  "code": null,
-  "parentTopic": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-  "title": "Specialised Education Programmes in Key Capacity Areas — kaszkád (FSTP) nyílt felhívás",
-  "issuer": "EU kaszkád (FSTP) felhívás",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "",
-  "deadline": "2026-11-30",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; egyedül is pályázható.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
   "source": "ec.europa.eu",
   "scope": "eu",
   "singleApplicant": true,

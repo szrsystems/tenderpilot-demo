@@ -48,7 +48,6 @@ function gpForceClearAuthStorage() {
         sessionStorage.removeItem('gp_auth_token');
         sessionStorage.removeItem('gp_user_email');
         sessionStorage.removeItem('gp_auth_time');
-        console.log('[gp] forced clear, removed', keys.length, 'localStorage keys:', keys);
     } catch (e) { console.warn('[gp] force clear failed', e); }
 }
 

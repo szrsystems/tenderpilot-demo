@@ -387,3 +387,14 @@ test('grant hardening: browser roles keep only what the site uses; no truncate; 
   await db.exec(`insert into public.leads (user_id, grant_id, grant_title, name, email) values ('${B}', 'g-h', 'Teszt pályázat', 'Teszt Elek', 'teszt@example.com')`);
   assert.match((await db.query(`select lead_ref from public.leads where grant_id = 'g-h'`)).rows[0].lead_ref, /^L-[A-Z2-7]{6}$/);
 });
+
+test('default privileges: a table created later is closed to browser roles (audit M5)', async () => {
+  await db.exec(sql('20261201000001_default_privileges.sql')); // re-runnable
+  const who = (await db.query('select current_user as u')).rows[0].u;
+  await db.exec(`create table public.zz_future (id int); insert into public.zz_future values (1)`);
+  if (who === 'postgres') {
+    await as('anon', null, () => rejects(db.query(`select * from public.zz_future`), /permission denied/));
+    await as('authenticated', { id: B, email: 'b@example.com' }, () => rejects(db.exec(`truncate public.zz_future`), /permission denied/));
+  }
+  await db.exec(`drop table public.zz_future`);
+});

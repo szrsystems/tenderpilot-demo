@@ -4475,6 +4475,11 @@
    "type": "deadline",
    "from": "2026-11-18",
    "to": "2026-11-30"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "removed",
+   "title": "Specialised Education Programmes in Key Capacity Areas — kaszkád (FSTP) nyílt felhívás"
   }
  ],
  "eu-cs-46827222": [
@@ -5163,6 +5168,11 @@
   {
    "date": "2026-11-30",
    "type": "page"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "removed",
+   "title": "Agrárélelmiszer-startupok pilot projektjeinek társfinanszírozása"
   }
  ],
  "v-eitrm-kava14-ris": [
@@ -6342,6 +6352,13 @@
    "date": "2026-10-29",
    "type": "removed",
    "title": "Generációs megújulás gazdaságátvevő támogatásával"
+  }
+ ],
+ "v-kap-rd09a-2-26": [
+  {
+   "date": "2026-12-01",
+   "type": "keret",
+   "to": 15000000000
   }
  ],
  "v-kap-rd35-1-25": [

@@ -75,7 +75,7 @@
   var BONUS_CAP = 22;      // all fit bonuses together
   // Checks whose 'unknown' blocks an APPLY verdict (stays REVIEW at most).
   var HARD = ['basics', 'size', 'region', 'years', 'jobseeker', 'startup', 'women_led', 'revenue', 'employer', 'farmer', 'fisheries', 'forestry', 'tourism_ntak', 'restaurant', 'youth_founder', 'rnd', 'kata',
-    'status', 'presence', 'org', 'compliance', 'equity', 'sole_trader', 'headcount', 'teaor_codes', 'szvz', 'settlement', 'incentive'];
+    'status', 'presence', 'org', 'compliance', 'equity', 'sole_trader', 'headcount', 'teaor_codes', 'szvz', 'settlement', 'incentive', 'legal_form'];
   var TIER_LABEL = { micro: 'mikrovállalkozás', small: 'kisvállalkozás', mid: 'középvállalkozás', large: 'nagyvállalkozás' };
   // Call text that says "SMEs only" / text that says larger firms may apply too.
   var KKV_TEXT = /\bKKV|\bSMEs?\b|SME's|mikro-, kis- és közép|kis- és középvállal/i;
@@ -239,7 +239,11 @@
     var ASK = 'Pontosítsa a létszámot a profilban (101–249 fő vagy 250 fő felett).';
     if (!cls.length || (generic && !nagy && !kozep && !kis && !mikro)) {
       if (big && saysKkv) return r('unknown', 'A leírás szerint KKV-knak szól — nagyvállalatként ellenőrizze a felhívásban.' + (legacy ? ' ' + ASK : ''));
-      return r('ok', 'A felhívás nem korlátozza a cégméretet.');
+      // An explicit "any size" entry is a real answer; an empty field is not.
+      if (generic) return r('ok', 'A felhívás nem korlátozza a cégméretet.');
+      // EU programmes rarely limit company size; domestic calls almost always do.
+      if (g.scope === 'eu') return r('neutral', 'A felhívás adataiban nincs méretkorlát — EU-s programoknál ez gyakori, a kiírásban ellenőrizze.');
+      return r('unknown', 'A felhívás adataiból nem derül ki, milyen méretű cégek pályázhatnak — ellenőrizze a hivatalos kiírásban.');
     }
     if (!tier && !legacy && !publicOwned) return r('unknown', 'Adja meg a létszámot a profilban.');
     if (publicOwned && !nagy) return r('fail', 'Állami / önkormányzati 25%-os vagy nagyobb tulajdon mellett a cég nem minősül KKV-nak.');
@@ -261,9 +265,11 @@
     var regs = Array.isArray(g.regions) ? g.regions : [];
     var site = (p && p.site_region) || '';
     if (!regs.length) {
-      return g.regionNote
-        ? { key: 'region', label: 'Helyszín', status: 'unknown', reason: g.regionNote }
-        : { key: 'region', label: 'Helyszín', status: 'ok', reason: 'Országos felhívás.' };
+      if (g.regionNote) return { key: 'region', label: 'Helyszín', status: 'unknown', reason: g.regionNote };
+      if (g.scope === 'eu') return { key: 'region', label: 'Helyszín', status: 'neutral', reason: 'EU-s felhívás: a magyarországi telephely helye nem számít.' };
+      // Most domestic loans are nationwide, but the feed does not say so for
+      // every call: shown as "not stated", without a tick and without points.
+      return { key: 'region', label: 'Helyszín', status: 'neutral', reason: 'A felhívás adataiban nincs területi korlátozás — a hivatalos kiírásban ellenőrizze.' };
     }
     var desc = regs.length === 7 && regs.indexOf('Budapest') < 0 ? 'Budapesten kívül' : regs.join(', ');
     if (!site || site === 'Több') return { key: 'region', label: 'Helyszín', status: 'unknown', reason: 'Csak itt: ' + desc + '. Adja meg a beruházás helyét a profilban.' };
@@ -329,7 +335,14 @@
 
   function checkYears(g, p) {
     var m = String(g.note || '').match(/(?:^|[\s(.,;])(\d|egy|két|kettő|három|négy|öt)\s*(?:teljes\s+)?lezárt/i);
-    if (!m) return null;
+    if (!m) {
+      // No stated minimum. Most domestic grants and loans want 1–2 closed
+      // business years, so a young company cannot be told it qualifies.
+      var y = yearsOf(p);
+      if (g.scope !== 'eu' && g.type !== 'equity' && typeof y === 'number' && y < 2)
+        return { key: 'years', label: 'Működési idő', status: 'unknown', reason: 'A felhívás adataiból nem derül ki a minimális működési idő; a hazai felhívások többsége 1–2 lezárt üzleti évet kér — ellenőrizze.' };
+      return null;
+    }
     var WORD = { egy: 1, 'két': 2, 'kettő': 2, 'három': 3, 'négy': 4, 'öt': 5 };
     var need = /\d/.test(m[1]) ? +m[1] : WORD[m[1].toLowerCase()];
     var have = yearsOf(p);
@@ -594,6 +607,23 @@
     return out;
   }
 
+  // Who may apply at all (legal form / applicant group), from hand-checked tags:
+  //   requires.legal_forms: ['EV', 'Szövetkezet', …] (profile legal_form codes)
+  //   requires.legal_forms_label: the official wording
+  //   requires.applicant_only: a group the profile cannot express
+  var LF_LABEL = { Kft: 'Kft.', Bt: 'Bt.', EV: 'egyéni vállalkozó', Zrt: 'Zrt.', Nyrt: 'Nyrt.', 'Szövetkezet': 'szövetkezet' };
+  function checkLegalForm(g, p) {
+    var rq = g.requires || {}, out = [];
+    if (Array.isArray(rq.legal_forms) && rq.legal_forms.length) {
+      var lf = p && p.legal_form, who = rq.legal_forms_label || rq.legal_forms.map(function (x) { return LF_LABEL[x] || x; }).join(', ');
+      if (!lf || lf === 'Egyéb') out.push({ key: 'legal_form', label: 'Pályázói kör', status: 'unknown', reason: 'Csak: ' + who + '. Adja meg a cégformát a profilban.' });
+      else if (rq.legal_forms.indexOf(lf) >= 0) out.push({ key: 'legal_form', label: 'Pályázói kör', status: 'ok', reason: (LF_LABEL[lf] || lf) + ' pályázhat (' + who + ').' });
+      else out.push({ key: 'legal_form', label: 'Pályázói kör', status: 'fail', reason: (LF_LABEL[lf] || lf) + ' nem pályázhat — csak: ' + who + '.' });
+    }
+    if (rq.applicant_only) out.push({ key: 'applicant_only', label: 'Pályázói kör', status: 'unknown', hard: true, cap: true, reason: String(rq.applicant_only) });
+    return out;
+  }
+
   function checkApplicant(g) {
     if (/projekttársaság/i.test(g.note || '')) return { key: 'applicant', label: 'Pályázói kör', status: 'warn', cap: true, reason: 'Csak erre a célra létrehozott projekttársaság igényelheti.' };
     if (/támogatói okirattal rendelkez|okirattal rendelkező kedvezményezett|már támogatásban részesült/i.test(g.note || '')) return { key: 'applicant', label: 'Pályázói kör', status: 'warn', cap: true, reason: 'Csak annak, akinek már van erre vonatkozó támogatói döntése (okirata).' };
@@ -630,7 +660,7 @@
     // A tag-based target-group check replaces the keyword sector guess when it
     // decides the same question (and is more reliable).
     if (covered.sector && sector && !sector.specific && (sector.status === 'fail' || sector.status === 'unknown' || sector.status === 'warn')) sector = null;
-    var checks = [checkSize(g, p), checkRegion(g, p), sector, checkTeaor(g, p), (g.requires && typeof g.requires.min_closed_years === 'number') ? null : checkYears(g, p), checkBasics(g, p)].concat(checkDetail(g, p), req, [checkApplicant(g), checkMoney(g, p), checkTiming(g, today)])
+    var checks = [checkSize(g, p), checkRegion(g, p), sector, checkTeaor(g, p), (g.requires && typeof g.requires.min_closed_years === 'number') ? null : checkYears(g, p), checkBasics(g, p)].concat(checkLegalForm(g, p), checkDetail(g, p), req, [checkApplicant(g), checkMoney(g, p), checkTiming(g, today)])
       .filter(Boolean);
     var fails = checks.filter(function (c) { return c.status === 'fail'; }).length;
     var warns = checks.filter(function (c) { return c.status === 'warn'; }).length;
@@ -676,7 +706,11 @@
     // only when the company said it plans R&D.
     var rq = g.requires || {};
     var tier = (p && p._tier) || sizeTier(p && p.employees);
-    var consortiumCap = group === 'consortium' && tier !== 'large' && tier !== 'mid';
+    // Consortium calls need partners in several countries: never the top label,
+    // for any company size (audit H6, 2026-12). Bigger firms still see them as
+    // "Érdemes megnézni"; only small firms are also pushed down the list.
+    var consortiumCap = group === 'consortium';
+    var consortiumLow = consortiumCap && tier !== 'large' && tier !== 'mid';
     // EU programme money is almost always an R&D / innovation project in
     // English with a heavy application: a top recommendation only for
     // companies that said they plan one.
@@ -685,13 +719,20 @@
     var euNoRnd = g.scope === 'eu' && !(p && p.rnd === 'igen') && tier !== 'large' && tier !== 'mid';
     // EU cascade (FSTP) calls with no stated money are never a top recommendation.
     var capped = checks.some(function (c) { return c.cap; }) || (g.scope === 'eu' && !g.amount && !(g.keret > 0) && /kaszkád|FSTP|cascade/i.test(g.title || ''));
+    // Machine-read entries ("auto") are never a top recommendation.
+    if (g.confidence === 'auto') capped = true;
+    // EU topics (mostly consortium research) are a top recommendation only when
+    // the topic itself matches the company's activity — a marked interest
+    // (e.g. "K+F") or a generic bonus is not enough (audit H6, 2026-12).
+    var euTopic = checks.some(function (c) { return c.key === 'sector' && c.status === 'ok' && c.bonus >= 18; });
+    if (g.scope === 'eu' && !euTopic) capped = true;
     if (verdict === 'APPLY' && (capped || consortiumCap || euNoRnd || !topical || hardUnknown || noMoney || ((rq.rnd_project || rq.deeptech) && !(p && p.rnd === 'igen')))) {
       verdict = 'REVIEW';
       score = Math.min(score, 74);
     }
     // EU programme / consortium calls a micro or small firm would rarely win
     // must not outrank realistic domestic options.
-    if (p && !fails && (consortiumCap || euNoRnd) && score > 64) score = 60 + Math.min(4, Math.round((score - 64) / 6));
+    if (p && !fails && (consortiumLow || euNoRnd) && score > 64) score = 60 + Math.min(4, Math.round((score - 64) / 6));
     return { score: score, verdict: verdict, eligible: !fails, personal: !!p, checks: checks, group: group };
   }
 

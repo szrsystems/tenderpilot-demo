@@ -58,7 +58,7 @@ function emailHtml(name: string, fresh: any[], budget: any[], token: string) {
   const unsub = `${UNSUB_PAGE}?t=${encodeURIComponent(token)}&k=instant`;
   return `<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f0fdf4;padding:28px 16px;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;"><tr><td align="center">
   <table width="560" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;width:100%;background:#fff;border-radius:14px;border:1px solid #dcfce7;">
-    <tr><td style="background:#15803d;padding:18px 28px;"><span style="font-size:20px;font-weight:800;color:#fff;">AI<span style="color:#bbf7d0;">pályázó</span></span></td></tr>
+    <tr><td style="background:#15803d;padding:18px 28px;"><span style="font-size:20px;font-weight:800;color:#fff;">Pályázati <span style="color:#bbf7d0;">Értesítő</span></span></td></tr>
     <tr><td style="padding:26px 28px;">
       <p style="margin:0 0 14px;font-size:14px;color:#374151;">${name ? `Tisztelt ${esc(name)}!` : 'Tisztelt Felhasználónk!'}</p>
       ${fresh.length ? `<h2 style="margin:0 0 6px;font-size:17px;color:#111827;">Új felhívás, amelyre cége jogosult lehet</h2><table width="100%" cellpadding="0" cellspacing="0">${fresh.map((x) => row(x.g, x.why)).join('')}</table>` : ''}

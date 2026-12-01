@@ -74,8 +74,10 @@
     if (opts.isNew) out.push('<span class="badge new">Új</span>');
     // not open yet: show the opening date instead of any "expires soon" warning
     if (notOpen(g, opts)) out.push('<span class="badge blue">Nyílik: ' + esc(huDate(g.windowOpen)) + '</span>');
-    else if (d !== null && d <= 14) out.push('<span class="badge red">' + (d <= 0 ? 'Ma jár le' : d === 1 ? 'Holnap jár le' : 'Sürgős · ' + d + ' nap') + '</span>');
-    else if (d !== null && d <= 30) out.push('<span class="badge amber">Hamarosan lejár · ' + d + ' nap</span>');
+    // data-dl: site.js recomputes the day count in the browser, so a static
+    // page built days ago never shows a stale "N nap" (audit C3).
+    else if (d !== null && d <= 14) out.push('<span class="badge red" data-dl="' + esc(g.deadline) + '" data-dlf="badge">' + (d <= 0 ? 'Ma jár le' : d === 1 ? 'Holnap jár le' : 'Sürgős · ' + d + ' nap') + '</span>');
+    else if (d !== null && d <= 30) out.push('<span class="badge amber" data-dl="' + esc(g.deadline) + '" data-dlf="badge">Hamarosan lejár · ' + d + ' nap</span>');
     if ((b && b.left === 0) || (!b && g.budgetExhausted)) out.push('<span class="badge red">Keret lekötve</span>');
     else if (b && b.pct <= 25) out.push('<span class="badge amber">Keret fogyóban</span>');
     if (FIN_BADGE[finKind(g)]) out.push('<span class="badge fin">' + esc(FIN_BADGE[finKind(g)]) + '</span>');
@@ -110,7 +112,7 @@
       var pct = Math.max(0, Math.min(100, Math.round(d / span * 100)));
       var c2 = d <= 14 ? 'red' : d <= 30 ? 'amber' : 'green';
       var scaleNote = win ? 'a beadási időszakból' : '90 napos skálán';
-      h += '<div class="gbar"><div class="gbar-top"><span>Beadási határidő' + (win ? '' : '<span class="of"> · 90 napos skála</span>') + '</span><b class="' + c2 + '">' + esc(huDate(g.deadline)) + '<span class="of"> · ' + (d <= 0 ? 'ma' : d === 1 ? 'holnap' : 'még ' + d + ' nap') + '</span></b></div>' +
+      h += '<div class="gbar"><div class="gbar-top"><span>Beadási határidő</span><b class="' + c2 + '">' + esc(huDate(g.deadline)) + '<span class="of" data-dl="' + esc(g.deadline) + '" data-dlf="bar"> · ' + (d <= 0 ? 'ma' : d === 1 ? 'holnap' : 'még ' + d + ' nap') + '</span></b></div>' +
         '<div class="track" role="img" aria-label="Hátralévő idő: ' + d + ' nap (' + scaleNote + ')"><i class="' + c2 + ' ' + w(Math.max(pct, 5)) + '"></i></div></div>';
     } else {
       h += '<div class="gbar"><div class="gbar-top"><span>Beadási határidő</span><b class="green">Nincs fix határidő<span class="of"> · folyamatos, a keret kimerüléséig</span></b></div><div class="track"><i class="soft p100"></i></div></div>';

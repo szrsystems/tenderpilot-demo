@@ -31,7 +31,11 @@ test('without a window the deadline bar uses a fixed, labelled 90-day scale', ()
   assert.equal(width(at(90), 'Beadási határidő'), 100);
   assert.equal(width(at(400), 'Beadási határidő'), 100);
   assert.equal(width(at(1), 'Beadási határidő'), 5); // still visible
-  assert.match(at(45), /90 napos skála/);
+  // the scale is named for screen readers only; the visible label was noise (audit M18)
+  assert.match(at(45), /aria-label="[^"]*90 napos skálán/);
+  assert.doesNotMatch(at(45), /<span class="of"> · 90 napos skála</);
+  // the day count carries its deadline so site.js can recompute it in the browser (audit C3)
+  assert.match(at(45), /data-dl="\d{4}-\d{2}-\d{2}" data-dlf="bar"/);
   assert.doesNotMatch(at(45), /style=/);
 });
 test('bar widths are always p0…p100 classes in 5% steps', () => {
