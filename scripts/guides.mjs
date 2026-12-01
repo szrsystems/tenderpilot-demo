@@ -193,7 +193,7 @@ export const GUIDES = [
 </form>
 <div id="loan-out" class="notice ok loan-out" aria-live="polite"><p>A kalkulátorhoz JavaScript szükséges.</p></div>
 <p class="muted">Tájékoztató számítás havi törlesztéssel és fix 3,0% kamattal; a díjakat (regisztrációs, kezességi) nem tartalmazza. A pontos ajánlatot a KAVOSZ ügyintéző adja.</p>
-<script src="../assets/loan-calc.js" defer></script>` },
+<script src="../assets/loan-calc.js?v=r12" defer></script>` },
       { h: 'Hogyan igényelhető?', html: `<ol><li>A szükséges dokumentumok listája a KAVOSZ oldalán érhető el.</li><li>Az igénylés online, a KAVOSZ Széchenyi Kártya ügyfélportálon kezdhető el, vagy személyesen egy KAVOSZ-ügyintézőnél (például a kamarai irodákban, előzetes időpontfoglalással).</li><li>A hitelt a programban részt vevő bank bírálja el és folyósítja.</li></ol>` },
     ],
     live: (open, link) => {

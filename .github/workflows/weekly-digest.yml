@@ -1,6 +1,6 @@
 name: Weekly digest e-mail
 
-# Every Monday 07:00 UTC (09:00 Budapest in summer) triggers the weekly-digest
+# Every Monday ~06:23 UTC (off the full hour, see grants-update.yml) triggers the weekly-digest
 # Edge Function, which e-mails opted-in users a personalised grant summary via
 # Resend. Protected by CRON_SECRET (a GitHub repo secret) so only this job can
 # fire it. The anon key below is public by design (RLS is the real control).

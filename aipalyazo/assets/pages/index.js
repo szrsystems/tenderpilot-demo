@@ -16,16 +16,32 @@
     return '<article class="gcard' + C.cardClass(g) + '"><div class="gc-head">' + C.srcTag(g) + '<div class="gc-main"><a class="gc-title" href="' + pageUrl(g) + '">' + esc(g.title) + '</a><div class="gc-sub">' + esc([g.code, g.issuer].filter(Boolean).join(' · ')) + '</div><div class="badges">' + C.badges(g, { today: TODAY }) + '</div></div><div class="gc-side"><div><div class="gc-amt-label">Támogatás</div><div class="gc-amt">' + esc(g.amount || '—') + '</div>' + C.rateLine(g) + '</div></div></div>' + C.bars(g, { today: TODAY }) + (extra || '') + '</article>';
   }
 
-  Promise.all([
-    fetch('grants_live.json').then(function (r) { return r.ok ? r.json() : []; }),
-    fetch('grants-meta.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
-    fetch('palyazat/pages.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
-  ]).then(function (res) {
-    FEED = (Array.isArray(res[0]) ? res[0] : []).filter(function (g) { var d = days(g.deadline); return d === null || d >= 0; });
-    Object.keys(res[2] || {}).forEach(function (slug) { var m = res[2][slug]; if (m && m.id && !m.closedAt) SLUGS[m.id] = slug; });
-    figures(res[1] || {});
-    ruler();
-  }).catch(function () { $('[data-asof]').textContent = 'Az adatok most nem tölthetők be. Próbálja újra később.'; });
+  // The feed (~55 KB compressed) is only needed for the quick check and to refresh
+  // the pre-rendered figures and deadlines, so it loads when the visitor gets
+  // near the check section or starts filling it in, not on every page view.
+  var loading = null;
+  function load() {
+    if (loading) return loading;
+    loading = Promise.all([
+      fetch('grants_live.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }),
+      fetch('grants-meta.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+      fetch('palyazat/pages.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    ]).then(function (res) {
+      FEED = (Array.isArray(res[0]) ? res[0] : []).filter(function (g) { var d = days(g.deadline); return d === null || d >= 0; });
+      Object.keys(res[2] || {}).forEach(function (slug) { var m = res[2][slug]; if (m && m.id && !m.closedAt) SLUGS[m.id] = slug; });
+      figures(res[1] || {});
+      ruler();
+    }).catch(function () { loading = null; $('[data-asof]').textContent = 'Az adatok most nem tölthetők be. Próbálja újra később.'; });
+    return loading;
+  }
+  (function trigger() {
+    var target = document.getElementById('ellenorzes');
+    $('#quick').addEventListener('focusin', load, { once: true });
+    if (target && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (en) { if (en.some(function (x) { return x.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: '100px 0px' });
+      io.observe(target);
+    } else load();
+  })();
 
   function figures(meta) {
     var hu = FEED.filter(function (g) { return g.scope !== 'eu'; });
@@ -42,6 +58,10 @@
   // ---- quick check ----
   $('#quick').addEventListener('submit', function (e) {
     e.preventDefault();
+    if (!FEED.length) { load().then(function () { if (FEED.length) check(); }); return; }
+    check();
+  });
+  function check() {
     // The 4-question check cannot ask about tax debt or financial difficulty:
     // it assumes the usual answer (and says so), otherwise nothing could be recommended.
     var p = { company: 'gyors-ellenorzes', industries: [$('#q-sector').value], employees: $('#q-emp').value, years_operating: $('#q-years').value, site_region: $('#q-region').value, public_debt_free: 'igen', in_difficulty: 'nem', insolvency: 'nem' };
@@ -82,7 +102,7 @@
     html += '<div class="results-foot"><a class="btn btn-primary" href="signup.html?from=quick">Teljes lista, értesítések — ingyenes regisztráció</a><p class="tiny muted" style="margin:0">A „?” pontokat a teljes profilban tudja pontosítani (TEÁOR, köztartozás, önerő). Adószám alapján a cégadatokat kitöltjük.</p></div>';
     var box = $('#results'); box.innerHTML = html; box.hidden = false;
     box.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
-  });
+  }
 
   // ---- next deadlines (simple list) ----
   function ruler() {

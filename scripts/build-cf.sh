@@ -26,8 +26,13 @@ cat > dist/_redirects <<'EOF'
 /aipalyazo/*      /:splat   301
 EOF
 
+# Caching: CSS/JS are referenced with ?v=rNN, which is
+# bumped on every release, so a week of caching is safe and saves the
+# revalidation round-trips. Data JSON and HTML keep the default (revalidate).
+printf '%s\n' '/assets/*' '  Cache-Control: public, max-age=604800' '/lib/*' '  Cache-Control: public, max-age=604800' > dist/_headers
+
 if [ "${PE_INDEX:-0}" != "1" ]; then
-  printf '/*\n  X-Robots-Tag: noindex\n' > dist/_headers
+  printf '/*\n  X-Robots-Tag: noindex\n' >> dist/_headers
 fi
 
 echo "build-cf: $(find dist -type f | wc -l | tr -d ' ') files, index=${PE_INDEX:-0}"

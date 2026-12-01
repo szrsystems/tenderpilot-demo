@@ -398,3 +398,18 @@ test('default privileges: a table created later is closed to browser roles (audi
   }
   await db.exec(`drop table public.zz_future`);
 });
+
+test('RLS initplan rewrite keeps every user to their own rows (advisor 0003)', async () => {
+  await db.exec(sql('20261201000002_rls_initplan.sql')); // re-runnable
+  const pol = (await db.query(`select count(*)::int n from pg_policies where schemaname = 'public' and (qual ~ '^\\(auth\\.' or with_check ~ '^\\(auth\\.')`)).rows[0].n;
+  assert.equal(pol, 0, 'no policy calls auth.uid() per row any more');
+  await db.exec(`delete from public.bookmarks where grant_id in ('rls-a', 'rls-b'); insert into public.bookmarks (user_id, grant_id) values ('${A}', 'rls-a'), ('${B}', 'rls-b')`);
+  await as('authenticated', { id: A, email: 'a@example.com' }, async () => {
+    const mine = (await db.query(`select grant_id from public.bookmarks where grant_id in ('rls-a', 'rls-b')`)).rows.map((r) => r.grant_id);
+    assert.deepEqual(mine, ['rls-a']);
+    await rejects(db.exec(`insert into public.bookmarks (user_id, grant_id) values ('${B}', 'rls-x')`), /row-level security/);
+    const upd = await db.query(`update public.profiles set display_name = 'x' where id = '${B}' returning id`);
+    assert.equal(upd.rows.length, 0);
+  });
+  assert.equal((await db.query(`select count(*)::int n from pg_indexes where indexname = 'leads_user_id_idx'`)).rows[0].n, 1);
+});
