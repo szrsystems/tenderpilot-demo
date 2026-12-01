@@ -46,7 +46,7 @@ function shell({ preheader, title, body }) {
 ${body}
 </td></tr>
 <tr><td style="padding:18px 32px;background-color:#f9fafb;border-top:1px solid #f0f0f0;border-radius:0 0 12px 12px;">
-<p style="margin:0;font-family:${FONT};font-size:12px;line-height:1.6;color:#9ca3af;">Pályázati Értesítő — pályázatfigyelés magyar vállalkozásoknak · <a href="${SITE}/index.html" style="color:${BRAND};">palyazati-ertesito.hu</a> · <a href="${SITE}/adatvedelem.html" style="color:${BRAND};">Adatkezelés</a> · <a href="mailto:info@aipalyazo.hu" style="color:${BRAND};">info@aipalyazo.hu</a><br>Ezt az automatikus levelet a(z) {{ .Email }} címre küldtük. Kérjük, ne válaszoljon rá.</p>
+<p style="margin:0;font-family:${FONT};font-size:12px;line-height:1.6;color:#9ca3af;">Pályázati Értesítő — pályázatfigyelés magyar vállalkozásoknak · <a href="${SITE}/index.html" style="color:${BRAND};">palyazati-ertesito.hu</a> · <a href="${SITE}/adatvedelem.html" style="color:${BRAND};">Adatkezelés</a> · <a href="mailto:info@szrsystems.hu" style="color:${BRAND};">info@szrsystems.hu</a><br>Ezt az automatikus levelet a(z) {{ .Email }} címre küldtük. Kérjük, ne válaszoljon rá.</p>
 </td></tr>
 </table>
 </td></tr>
@@ -77,7 +77,7 @@ export const TEMPLATES = [
       title: 'Jelszó visszaállítása',
       body: p('Jelszó-visszaállítást kértek a Pályázati Értesítő-fiókjához. Az alábbi gombbal új jelszót állíthat be. A link 1 óráig érvényes, és csak egyszer használható.') +
         button(URL_, 'Új jelszó beállítása') + fallbackLink(URL_) +
-        small('Ha nem Ön kérte, hagyja figyelmen kívül ezt a levelet: a jelszava nem változik. Ha többször kap ilyen levelet kérés nélkül, írjon nekünk az info@aipalyazo.hu címre.'),
+        small('Ha nem Ön kérte, hagyja figyelmen kívül ezt a levelet: a jelszava nem változik. Ha többször kap ilyen levelet kérés nélkül, írjon nekünk az info@szrsystems.hu címre.'),
     }),
   },
   {
@@ -88,7 +88,7 @@ export const TEMPLATES = [
       title: 'E-mail-cím módosítása',
       body: p('A Pályázati Értesítő-fiókjához tartozó e-mail-címet a(z) <b>{{ .Email }}</b> címről a(z) <b>{{ .NewEmail }}</b> címre kérték módosítani. A módosítás az alábbi gombbal erősíthető meg.') +
         button(URL_, 'Módosítás megerősítése') + fallbackLink(URL_) +
-        small('Ha nem Ön kérte, ne kattintson a linkre, és írjon nekünk az info@aipalyazo.hu címre.'),
+        small('Ha nem Ön kérte, ne kattintson a linkre, és írjon nekünk az info@szrsystems.hu címre.'),
     }),
   },
   {
@@ -110,7 +110,7 @@ export const TEMPLATES = [
       title: 'Megerősítő kód',
       body: p('Biztonsági okból meg kell erősítenie, hogy Ön kezdeményezte a módosítást. Adja meg az alábbi kódot:') +
         `<p style="margin:0 0 24px;font-family:'SFMono-Regular',Menlo,Consolas,monospace;font-size:28px;font-weight:700;letter-spacing:6px;color:#111827;">{{ .Token }}</p>` +
-        small('Ha nem Ön kezdeményezte, ne adja meg a kódot senkinek, és írjon nekünk az info@aipalyazo.hu címre.'),
+        small('Ha nem Ön kezdeményezte, ne adja meg a kódot senkinek, és írjon nekünk az info@szrsystems.hu címre.'),
     }),
   },
   {

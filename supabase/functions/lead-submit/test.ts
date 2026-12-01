@@ -231,10 +231,10 @@ Deno.test('partner mail failure: lead kept, error recorded, not marked notified'
   assertEquals(mailer.sent.length, 1, 'confirmation still sent');
 });
 
-Deno.test('no LEAD_NOTIFY_TO → the lead goes to info@aipalyazo.hu', async () => {
+Deno.test('no LEAD_NOTIFY_TO → the lead goes to info@szrsystems.hu', async () => {
   const { store, mailer, deps } = setup({ ...ENV, LEAD_NOTIFY_TO: undefined });
   assertEquals((await handler(req(body()), deps)).status, 200);
-  assert(mailer.sent.some((m: any) => JSON.stringify(m.to).includes('info@aipalyazo.hu')));
+  assert(mailer.sent.some((m: any) => JSON.stringify(m.to).includes('info@szrsystems.hu')));
   assert(store.rows[0].notified_at);
 });
 

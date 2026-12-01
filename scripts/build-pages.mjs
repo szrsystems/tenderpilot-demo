@@ -148,7 +148,7 @@ ${noindex ? '<meta name="robots" content="noindex, follow">' : `<link rel="canon
 <link rel="icon" type="image/svg+xml" href="${up}favicon.svg">
 <link rel="alternate" type="application/rss+xml" title="Pályázati Értesítő – új pályázatok" href="${BASE}/hirek/rss.xml">
 <link rel="preload" href="${up}assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${up}assets/site.css?v=r9">
+<link rel="stylesheet" href="${up}assets/site.css?v=r10">
 <style>${PAGE_CSS}</style>
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -175,15 +175,15 @@ ${body}
     <div class="cols">
       <div><a class="brand" href="${up}index.html">${MARK}<span>Pályázati <b>Értesítő</b></span></a><p class="brand-p">Ingyenes pályázatfigyelő magyar vállalkozásoknak. Tájékoztató szolgáltatás: beadás előtt mindig a hivatalos felhívás az irányadó.</p></div>
       <div><h4>Pályázatok</h4><ul><li><a href="${up}palyazat/index.html">Nyitott felhívások</a></li><li><a href="${up}palyazat/index.html#temak">Témák és programok</a></li><li><a href="${up}utmutato/index.html">Útmutatók</a></li><li><a href="${up}hirek/index.html">Heti hírek</a></li><li><a href="${up}portal.html">Portál</a></li></ul></div>
-      <div><h4>Rólunk</h4><ul><li><a href="mailto:info@aipalyazo.hu">info@aipalyazo.hu</a></li></ul></div>
+      <div><h4>Rólunk</h4><ul><li><a href="mailto:info@szrsystems.hu">info@szrsystems.hu</a></li></ul></div>
       <div><h4>Jogi</h4><ul><li><a href="${up}impresszum.html">Impresszum</a></li><li><a href="${up}adatvedelem.html">Adatkezelés</a></li><li><a href="${up}aszf.html">ÁSZF</a></li></ul></div>
     </div>
-    <div class="legal"><span>© 2026 Pályázati Értesítő (korábban AIpályázó) · Széphelyi Olivér Soma egyéni vállalkozó</span><span>Nem használunk követő sütiket.</span></div>
+    <div class="legal"><span>© 2026 Pályázati Értesítő (korábban AIpályázó) · SZR Systems Europe Kft.</span><span>Nem használunk követő sütiket.</span></div>
   </div>
 </footer>
-<script src="${up}lib/attribution.js?v=r9"></script>
-<script src="${up}assets/site.js?v=r9" defer></script>
-<script src="${up}assets/analytics.js?v=r9" defer></script>
+<script src="${up}lib/attribution.js?v=r10"></script>
+<script src="${up}assets/site.js?v=r10" defer></script>
+<script src="${up}assets/analytics.js?v=r10" defer></script>
 </body>
 </html>
 `;
@@ -506,8 +506,8 @@ export function renderIndex(open, slugs, { updatedAt, hubs = [] } = {}) {
 <p class="empty-note" id="empty" hidden>Nincs találat. Próbáljon rövidebb keresőszót.</p>
 ${hubLinks(hubs)}
 <div class="side-box narrow"><h2>Melyikre jogosult a cége?</h2><p>Négy adat alapján azonnal megmutatjuk, regisztráció nélkül.</p><a class="btn btn-primary" href="../index.html#ellenorzes">Gyors ellenőrzés</a></div>
-<script src="../lib/search.js?v=r9"></script>
-<script src="../assets/list-filter.js?v=r9" defer></script>`;
+<script src="../lib/search.js?v=r10"></script>
+<script src="../assets/list-filter.js?v=r10" defer></script>`;
   const jsonld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Nyitott pályázatok magyar vállalkozásoknak', url: `${BASE}/palyazat/index.html` };
   return shell({ title: 'Nyitott pályázatok vállalkozásoknak (hazai és EU) — naponta frissítve | Pályázati Értesítő', description: `${open.length} nyitott hazai és EU-s pályázat, hitel és tőkeprogram magyar cégeknek, naponta frissítve hivatalos forrásokból. Ingyenes illeszkedés-vizsgálat.`, canonical: `${BASE}/palyazat/index.html`, noindex: false, body, jsonld });
 }
@@ -822,7 +822,7 @@ ${GUIDES.map((x) => `- [${x.title}](${BASE}/utmutato/${x.slug}.html): ${x.descri
 ${hubs.map(hub).join('\n')}
 
 ## Kapcsolat és jogi információk
-- [Impresszum](${BASE}/impresszum.html) — Széphelyi Olivér Soma egyéni vállalkozó, info@aipalyazo.hu
+- [Impresszum](${BASE}/impresszum.html) — SZR Systems Europe Kft., info@szrsystems.hu
 - [Adatkezelési tájékoztató](${BASE}/adatvedelem.html)
 `;
 }

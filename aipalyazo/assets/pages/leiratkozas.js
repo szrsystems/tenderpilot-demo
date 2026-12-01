@@ -31,7 +31,7 @@
             if (action === 'off') { if (kind === 'all') $('done-text').textContent = 'Minden e-mailt kikapcsoltunk. A portál Beállítások menüjében bármikor újra bekapcsolhatja őket.'; show('step-done'); }
             else { msg(kind === 'instant' ? 'Az azonnali értesítések újra bekapcsolva.' : kind === 'all' ? 'Az e-mailes értesítések újra bekapcsolva.' : 'Újra feliratkozott a heti összefoglalóra.', 'ok'); $('btn-on').classList.add('hidden'); }
         } catch (e) {
-            msg('A művelet nem sikerült. Kérjük, próbálja újra, vagy írjon az info@aipalyazo.hu címre.', 'err');
+            msg('A művelet nem sikerült. Kérjük, próbálja újra, vagy írjon az info@szrsystems.hu címre.', 'err');
         } finally {
             btn.disabled = false;
         }

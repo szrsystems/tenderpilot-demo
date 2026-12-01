@@ -121,7 +121,7 @@ async function resendBatch(mails: Mail[]) {
       // "Leiratkozás" button that POSTs to UNSUB_API. Required by Gmail and
       // Yahoo for bulk senders since 2024.
       headers: {
-        'List-Unsubscribe': `<${UNSUB_API}?t=${m.token}>, <mailto:info@aipalyazo.hu?subject=Leiratkozas>`,
+        'List-Unsubscribe': `<${UNSUB_API}?t=${m.token}>, <mailto:info@szrsystems.hu?subject=Leiratkozas>`,
         'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click',
       },
     }))),

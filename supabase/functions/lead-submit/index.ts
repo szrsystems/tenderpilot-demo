@@ -232,7 +232,7 @@ export async function handler(req: Request, deps: Deps = {}): Promise<Response> 
         const stamp = now.toISOString().slice(0, 13);
         try {
           await alertMailer({
-            to: parseRecipients(env('LEAD_NOTIFY_TO') || 'info@aipalyazo.hu'),
+            to: parseRecipients(env('LEAD_NOTIFY_TO') || 'info@szrsystems.hu'),
             subject: `[Pályázati Értesítő] Konzultációs kérések korlátja elérve (${capHit === 'hourly' ? 'óránkénti ' + hourCap : 'napi ' + dayCap})`,
             html: `<p>A konzultációs űrlap ${capHit === 'hourly' ? 'óránkénti' : 'napi'} összesített korlátja (${capHit === 'hourly' ? hourCap : dayCap}) betelt, az új kéréseket a rendszer átmenetileg elutasítja.</p><p>Ha ez valós forgalom (pl. kampány), emelje a korlátot a <code>${capHit === 'hourly' ? 'LEAD_GLOBAL_HOURLY_CAP' : 'LEAD_GLOBAL_DAILY_CAP'}</code> Supabase secrettel. Ha támadás, nem kell tennie semmit: a korlát véd.</p>`,
             idempotencyKey: `lead-cap-${capHit}-${stamp}`,
@@ -295,7 +295,7 @@ export async function handler(req: Request, deps: Deps = {}): Promise<Response> 
       console.error('[lead-submit] RESEND_API_KEY not set — lead stored, no e-mail sent', lead.lead_ref);
     } else {
       await notifyOperator(lead, {
-        store, mailer, recipients: parseRecipients(env('LEAD_NOTIFY_TO') || 'info@aipalyazo.hu'),
+        store, mailer, recipients: parseRecipients(env('LEAD_NOTIFY_TO') || 'info@szrsystems.hu'),
         statusSecret: env('LEAD_STATUS_SECRET'),
       });
       try {

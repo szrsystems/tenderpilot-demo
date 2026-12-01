@@ -54,7 +54,7 @@
             if (!r.ok) throw new Error('HTTP ' + r.status);
             show('step-done');
         } catch (e) {
-            msg('A mentés nem sikerült. Kérjük, próbálja újra, vagy írjon az info@aipalyazo.hu címre.', 'err');
+            msg('A mentés nem sikerült. Kérjük, próbálja újra, vagy írjon az info@szrsystems.hu címre.', 'err');
         } finally {
             btn.disabled = false;
         }

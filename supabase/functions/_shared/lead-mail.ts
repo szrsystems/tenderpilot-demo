@@ -190,7 +190,7 @@ ${titleHtml}
 <p style="margin:0 0 16px;font-size:15px;line-height:1.65;color:#374151;">Hivatkozási szám: <b style="color:#111827;">${esc(lead.lead_ref)}</b><br><span style="font-size:13px;color:#6b7280;">Kérjük, ha kapcsolatba lép velünk, erre hivatkozzon.</span></p>
 <p style="margin:0 0 16px;font-size:15px;line-height:1.65;color:#374151;">${A} ${p} pályázatírói <b>2 munkanapon belül</b> felveszik Önnel a kapcsolatot a megadott elérhetőségek egyikén. A konzultáció díjmentes és nem jár kötelezettséggel.</p>
 <p style="margin:0 0 16px;font-size:13px;line-height:1.6;color:#6b7280;">Adatainak kezelése: a megadott nevet, e-mail-címet, telefonszámot, üzenetet és a felhíváshoz tartozó cégprofil-adatokat kizárólag a konzultáció megszervezéséhez használjuk, és ehhez továbbítjuk ${a} ${p} részére. Részletek: <a href="${PRIVACY_URL}" style="color:#15803d;">Adatkezelési tájékoztató</a>.</p>
-<p style="margin:0;font-size:13px;line-height:1.6;color:#6b7280;">Ha nem Ön küldte ezt az igényt, kérjük, jelezze az <a href="mailto:info@aipalyazo.hu" style="color:#15803d;">info@aipalyazo.hu</a> címen, és töröljük az adatokat.</p>
+<p style="margin:0;font-size:13px;line-height:1.6;color:#6b7280;">Ha nem Ön küldte ezt az igényt, kérjük, jelezze az <a href="mailto:info@szrsystems.hu" style="color:#15803d;">info@szrsystems.hu</a> címen, és töröljük az adatokat.</p>
 </td></tr>
 <tr><td style="padding:16px 30px;background:#f9fafb;border-top:1px solid #f3f4f6;font-size:12px;line-height:1.6;color:#9ca3af;">Pályázati Értesítő — pályázatfigyelés magyar vállalkozásoknak · <a href="${PRIVACY_URL}" style="color:#15803d;">Adatkezelés</a></td></tr>
 </table></td></tr></table>`;
@@ -200,7 +200,7 @@ ${titleHtml}
     `Hivatkozási szám: ${lead.lead_ref}`, '',
     `${A} ${partnerName} pályázatírói 2 munkanapon belül felveszik Önnel a kapcsolatot.`, '',
     `Adatkezelési tájékoztató: ${PRIVACY_URL}`,
-    'Ha nem Ön küldte ezt az igényt, írjon az info@aipalyazo.hu címre.',
+    'Ha nem Ön küldte ezt az igényt, írjon az info@szrsystems.hu címre.',
   ].join('\n');
   return { subject, html, text };
 }

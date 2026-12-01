@@ -33,7 +33,7 @@
       var r = await withClient(function (c) { return c.auth.signInWithPassword({ email: email, password: pw }); });
       if (!r.error && r.data.session) {
         var del = await window.gp.checkDeletedAccount();
-        if (del.deleted) { await window.gp.client.auth.signOut({ scope: 'local' }); show('error-msg', 'Ez a fiók törölve lett. Új fiókhoz regisztráljon másik e-mail-címmel, vagy írjon az info@aipalyazo.hu címre.'); }
+        if (del.deleted) { await window.gp.client.auth.signOut({ scope: 'local' }); show('error-msg', 'Ez a fiók törölve lett. Új fiókhoz regisztráljon másik e-mail-címmel, vagy írjon az info@szrsystems.hu címre.'); }
         else { location.replace('portal.html'); return; }
       } else {
         var m = r.error && r.error.message || '';

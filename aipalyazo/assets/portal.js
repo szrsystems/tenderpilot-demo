@@ -391,7 +391,7 @@
     $('#needs-form').addEventListener('submit', function (e) { e.preventDefault(); S.list.q = ''; needsSearch($('#needs-q').value.trim()); });
   };
 
-  // needs finder: AI intent (signed-in) → categories/keywords; otherwise the local search
+  // needs finder: local keyword/synonym search in the browser (the server-side AI search was removed, audit M3)
   function summaryText(g) { var sm = S.summaries[g.id]; return sm && sm.sections ? sm.sections.map(function (x) { return (x.items || []).map(function (i) { return i.text; }).join(' '); }).join(' ') : ''; }
   // local needs search: keeps every hit that scores at least a fifth of the best one (no fixed top-N cut);
   // null when the query has no usable words, so the full list is shown in its normal order
@@ -403,22 +403,7 @@
   async function needsSearch(q) {
     S.list.needQ = q; S.list.page = 1;
     if (!q) { S.list.needIds = null; render(); return; }
-    var ids = null;
-    if (S.user) {
-      try {
-        var out = await aiCall('needs', { query: q, categories: Array.from(new Set(S.feed.map(function (g) { return g.cat; }))).slice(0, 40) });
-        if (out && (out.categories || out.keywords)) {
-          var cats = (out.categories || []).map(function (c) { return String(c).toLowerCase(); }), kws = (out.keywords || []).map(function (k) { return String(k).toLowerCase(); }).filter(function (k) { return k.length >= 3; });
-          ids = S.feed.map(function (g) {
-            var t = (g.title + ' ' + (g.note || '')).toLowerCase(), c = (g.cat || '').toLowerCase(), s = 0;
-            if (cats.some(function (x) { return c && (x === c || c.indexOf(x) >= 0 || x.indexOf(c) >= 0); })) s += 12;
-            kws.forEach(function (k) { if (t.indexOf(k) >= 0) s += 4; });
-            return s > 0 ? { id: g.id, s: s + rank(g) / 400 } : null;
-          }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).slice(0, 40).map(function (x) { return x.id; });
-        }
-      } catch (e) {}
-    }
-    if (!ids || !ids.length) ids = needsLocal(q);
+    var ids = needsLocal(q);
     S.list.needIds = ids; S.list.sort = 'fit';
     track('needs-search');
     render();
@@ -682,8 +667,8 @@
       : status === 403 ? 'A robotszűrő nem engedte át a kérést. Kérjük, próbálja újra.'
       : status === 400 ? 'Kérjük, ellenőrizze a megadott adatokat' + (res && res.field ? ' (' + esc(({ name: 'név', email: 'e-mail-cím', phone: 'telefonszám', company: 'cégnév', message: 'üzenet', consent: 'hozzájárulás', grantId: 'felhívás' })[res.field] || 'űrlap') + ')' : '') + '.'
       : 'A kérést most nem sikerült elküldeni.';
-    var mail = 'mailto:info@aipalyazo.hu?subject=' + encodeURIComponent('Konzultációs kérés: ' + g.title) + '&body=' + encodeURIComponent('Név: ' + name + '\nE-mail: ' + email + '\nTelefon: ' + phone + '\nFelhívás: ' + g.title + ' (' + (g.code || g.id) + ')');
-    err.innerHTML = esc(msg) + ' Írhat nekünk közvetlenül is: <a href="' + esc(mail) + '">info@aipalyazo.hu</a>';
+    var mail = 'mailto:info@szrsystems.hu?subject=' + encodeURIComponent('Konzultációs kérés: ' + g.title) + '&body=' + encodeURIComponent('Név: ' + name + '\nE-mail: ' + email + '\nTelefon: ' + phone + '\nFelhívás: ' + g.title + ' (' + (g.code || g.id) + ')');
+    err.innerHTML = esc(msg) + ' Írhat nekünk közvetlenül is: <a href="' + esc(mail) + '">info@szrsystems.hu</a>';
     err.hidden = false;
     if (window.turnstile && CFG.turnstileSiteKey) try { window.turnstile.reset('#ts-box'); tsToken = ''; } catch (e) {}
   }
@@ -803,10 +788,10 @@
       msg.textContent = 'Fiók véglegesen törölve.';
       setTimeout(signOut, 1200);
     } else if (status === 500 && res && res.dataDeleted) {
-      msg.textContent = 'Személyes adatait töröltük, de a bejelentkezési fiók törlése nem sikerült. Kérjük, próbálja újra később, vagy írjon az info@aipalyazo.hu címre.';
+      msg.textContent = 'Személyes adatait töröltük, de a bejelentkezési fiók törlése nem sikerült. Kérjük, próbálja újra később, vagy írjon az info@szrsystems.hu címre.';
     } else {
       $('#del-go').disabled = false;
-      msg.textContent = 'A fiók törlése nem sikerült, adatai nem törlődtek. Kérjük, próbálja újra, vagy írjon az info@aipalyazo.hu címre.';
+      msg.textContent = 'A fiók törlése nem sikerült, adatai nem törlődtek. Kérjük, próbálja újra, vagy írjon az info@szrsystems.hu címre.';
     }
   }
 
