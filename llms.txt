@@ -9,47 +9,47 @@
 - Hivatkozáskor kérjük, a felhívás saját oldalára mutasson (palyazat/<felhívás>.html).
 
 ## Fő oldalak
-- [Nyitott pályázatok listája](https://palyazati-ertesito.hu/aipalyazo/palyazat/index.html): minden nyitott felhívás határidő szerint, hazai és EU-s bontásban
-- [Heti pályázati hírek](https://palyazati-ertesito.hu/aipalyazo/hirek/index.html): új felhívások, határidő- és keretváltozások hétről hétre (RSS: https://palyazati-ertesito.hu/aipalyazo/hirek/rss.xml)
-- [Gyors jogosultság-ellenőrzés](https://palyazati-ertesito.hu/aipalyazo/index.html#ellenorzes): 4 adat alapján, regisztráció nélkül
-- [Oldaltérkép](https://palyazati-ertesito.hu/aipalyazo/sitemap.xml)
+- [Nyitott pályázatok listája](https://palyazati-ertesito.hu/palyazat/): minden nyitott felhívás határidő szerint, hazai és EU-s bontásban
+- [Heti pályázati hírek](https://palyazati-ertesito.hu/hirek/): új felhívások, határidő- és keretváltozások hétről hétre (RSS: https://palyazati-ertesito.hu/hirek/rss.xml)
+- [Gyors jogosultság-ellenőrzés](https://palyazati-ertesito.hu/#ellenorzes): 4 adat alapján, regisztráció nélkül
+- [Oldaltérkép](https://palyazati-ertesito.hu/sitemap.xml)
 
 ## Útmutatók (forrásokkal)
-- [Mikro-, kis- vagy középvállalkozás? A KKV-minősítés határai](https://palyazati-ertesito.hu/aipalyazo/utmutato/kkv-minosites.html): Mikrovállalkozás: 10 főnél kevesebb, legfeljebb 2 millió euró árbevétel vagy mérlegfőösszeg. A kis- és középvállalkozás határai, kapcsolt cégek.
-- [Mi az a de minimis támogatás? 300 000 eurós keret három év alatt](https://palyazati-ertesito.hu/aipalyazo/utmutato/de-minimis-tamogatas.html): A de minimis támogatás felső határa 2024 óta 300 000 euró vállalkozásonként, bármely három év alatt. Kire vonatkozik, mi a kivétel.
-- [Vissza nem térítendő támogatás vagy kedvezményes hitel? A különbség](https://palyazati-ertesito.hu/aipalyazo/utmutato/vissza-nem-teritendo-vagy-hitel.html): A vissza nem térítendő támogatást nem kell visszafizetni, a kedvezményes hitelt igen, de olcsóbban. Mikor melyik éri meg?
-- [Hogyan pályázzunk? A pályázás lépései vállalkozásoknak](https://palyazati-ertesito.hu/aipalyazo/utmutato/hogyan-palyazzunk.html): A pályázás lépései: felhívás, jogosultság, költségvetés, elektronikus beadás a palyazat.gov.hu-n, hiánypótlás, döntés, elszámolás.
-- [EU-s pályázatok magyar cégeknek: Horizon Europe, EIC, konzorcium](https://palyazati-ertesito.hu/aipalyazo/utmutato/eu-palyazatok-magyar-cegeknek.html): EU-s pályázatok (Horizon Europe, EIC, LIFE) a Funding & Tenders portálon, többnyire konzorciumban. Kinek érdemes, hogyan induljon.
-- [Széchenyi Mikrohitel MAX+: feltételek és törlesztő-kalkulátor](https://palyazati-ertesito.hu/aipalyazo/utmutato/szechenyi-mikrohitel-max.html): Széchenyi Mikrohitel MAX+: 1–150 millió Ft, fix 3% kamat, 13–120 hónap futamidő, max. 24 hónap türelmi idő. Feltételek és havi törlesztő-kalkulátor.
+- [Mikro-, kis- vagy középvállalkozás? A KKV-minősítés határai](https://palyazati-ertesito.hu/utmutato/kkv-minosites): Mikrovállalkozás: 10 főnél kevesebb, legfeljebb 2 millió euró árbevétel vagy mérlegfőösszeg. A kis- és középvállalkozás határai, kapcsolt cégek.
+- [Mi az a de minimis támogatás? 300 000 eurós keret három év alatt](https://palyazati-ertesito.hu/utmutato/de-minimis-tamogatas): A de minimis támogatás felső határa 2024 óta 300 000 euró vállalkozásonként, bármely három év alatt. Kire vonatkozik, mi a kivétel.
+- [Vissza nem térítendő támogatás vagy kedvezményes hitel? A különbség](https://palyazati-ertesito.hu/utmutato/vissza-nem-teritendo-vagy-hitel): A vissza nem térítendő támogatást nem kell visszafizetni, a kedvezményes hitelt igen, de olcsóbban. Mikor melyik éri meg?
+- [Hogyan pályázzunk? A pályázás lépései vállalkozásoknak](https://palyazati-ertesito.hu/utmutato/hogyan-palyazzunk): A pályázás lépései: felhívás, jogosultság, költségvetés, elektronikus beadás a palyazat.gov.hu-n, hiánypótlás, döntés, elszámolás.
+- [EU-s pályázatok magyar cégeknek: Horizon Europe, EIC, konzorcium](https://palyazati-ertesito.hu/utmutato/eu-palyazatok-magyar-cegeknek): EU-s pályázatok (Horizon Europe, EIC, LIFE) a Funding & Tenders portálon, többnyire konzorciumban. Kinek érdemes, hogyan induljon.
+- [Széchenyi Mikrohitel MAX+: feltételek és törlesztő-kalkulátor](https://palyazati-ertesito.hu/utmutato/szechenyi-mikrohitel-max): Széchenyi Mikrohitel MAX+: 1–150 millió Ft, fix 3% kamat, 13–120 hónap futamidő, max. 24 hónap türelmi idő. Feltételek és havi törlesztő-kalkulátor.
 
 ## Témák, programok, cégtípusok és régiók
-- [GINOP Plusz pályázatok és hitelek](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/ginop-plusz.html): 9 nyitott felhívás
-- [DIMOP Plusz pályázatok és hitelek](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/dimop-plusz.html): 3 nyitott felhívás
-- [KEHOP Plusz pályázatok és hitelek vállalkozásoknak](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/kehop-plusz.html): 2 nyitott felhívás
-- [MAHOP Plusz halászati és akvakultúra pályázatok](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/mahop-plusz.html): 3 nyitott felhívás
-- [KAP Stratégiai Terv pályázatok (agrár és vidékfejlesztés)](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/kap.html): 10 nyitott felhívás
-- [Horizon Europe felhívások magyar vállalkozásoknak](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/horizon-europe.html): 263 nyitott felhívás
-- [Európai Innovációs Tanács (EIC) felhívások](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/eic.html): 9 nyitott felhívás
-- [Erasmus+, Digital Europe, EIT és egyéb EU-s felhívások](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/eu-egyeb-programok.html): 89 nyitott felhívás
-- [Széchenyi Kártya Program hitelei](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/szechenyi-kartya.html): 8 nyitott felhívás
-- [Pályázatok és hitelek egyéni vállalkozóknak](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/egyeni-vallalkozo.html): 8 nyitott felhívás
-- [Pályázatok és hitelek mikrovállalkozásoknak](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/mikrovallalkozas.html): 51 nyitott felhívás
-- [Pályázatok és hitelek kis- és középvállalkozásoknak (KKV)](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/kkv.html): 56 nyitott felhívás
-- [Pályázatok, tőke és hitel induló vállalkozásoknak és startupoknak](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/startup.html): 11 nyitott felhívás
-- [Pályázatok és hitelek mezőgazdasági termelőknek](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/mezogazdasagi-termelo.html): 13 nyitott felhívás
-- [Pályázatok és hitelek turisztikai és vendéglátó vállalkozásoknak](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/turisztikai-vallalkozas.html): 4 nyitott felhívás
-- [Vissza nem térítendő támogatások vállalkozásoknak](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/vissza-nem-teritendo.html): 381 nyitott felhívás
-- [Kedvezményes hitelek és lízing vállalkozásoknak](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/hitel.html): 26 nyitott felhívás
-- [Kockázati tőke és tőkebefektetési programok](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/toke.html): 6 nyitott felhívás
-- [Hitelgarancia és kezességvállalás vállalkozásoknak](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/garancia.html): 5 nyitott felhívás
-- [Régiós pályázatok és hitelek: Pest](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/regio-pest.html): 5 nyitott felhívás
-- [Régiós pályázatok és hitelek: Közép-Dunántúl](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/regio-kozep-dunantul.html): 6 nyitott felhívás
-- [Régiós pályázatok és hitelek: Nyugat-Dunántúl](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/regio-nyugat-dunantul.html): 6 nyitott felhívás
-- [Régiós pályázatok és hitelek: Dél-Dunántúl](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/regio-del-dunantul.html): 7 nyitott felhívás
-- [Régiós pályázatok és hitelek: Észak-Magyarország](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/regio-eszak-magyarorszag.html): 7 nyitott felhívás
-- [Régiós pályázatok és hitelek: Észak-Alföld](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/regio-eszak-alfold.html): 6 nyitott felhívás
-- [Régiós pályázatok és hitelek: Dél-Alföld](https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/regio-del-alfold.html): 6 nyitott felhívás
+- [GINOP Plusz pályázatok és hitelek](https://palyazati-ertesito.hu/palyazat/tema/ginop-plusz): 9 nyitott felhívás
+- [DIMOP Plusz pályázatok és hitelek](https://palyazati-ertesito.hu/palyazat/tema/dimop-plusz): 3 nyitott felhívás
+- [KEHOP Plusz pályázatok és hitelek vállalkozásoknak](https://palyazati-ertesito.hu/palyazat/tema/kehop-plusz): 2 nyitott felhívás
+- [MAHOP Plusz halászati és akvakultúra pályázatok](https://palyazati-ertesito.hu/palyazat/tema/mahop-plusz): 3 nyitott felhívás
+- [KAP Stratégiai Terv pályázatok (agrár és vidékfejlesztés)](https://palyazati-ertesito.hu/palyazat/tema/kap): 10 nyitott felhívás
+- [Horizon Europe felhívások magyar vállalkozásoknak](https://palyazati-ertesito.hu/palyazat/tema/horizon-europe): 263 nyitott felhívás
+- [Európai Innovációs Tanács (EIC) felhívások](https://palyazati-ertesito.hu/palyazat/tema/eic): 9 nyitott felhívás
+- [Erasmus+, Digital Europe, EIT és egyéb EU-s felhívások](https://palyazati-ertesito.hu/palyazat/tema/eu-egyeb-programok): 89 nyitott felhívás
+- [Széchenyi Kártya Program hitelei](https://palyazati-ertesito.hu/palyazat/tema/szechenyi-kartya): 8 nyitott felhívás
+- [Pályázatok és hitelek egyéni vállalkozóknak](https://palyazati-ertesito.hu/palyazat/tema/egyeni-vallalkozo): 8 nyitott felhívás
+- [Pályázatok és hitelek mikrovállalkozásoknak](https://palyazati-ertesito.hu/palyazat/tema/mikrovallalkozas): 51 nyitott felhívás
+- [Pályázatok és hitelek kis- és középvállalkozásoknak (KKV)](https://palyazati-ertesito.hu/palyazat/tema/kkv): 56 nyitott felhívás
+- [Pályázatok, tőke és hitel induló vállalkozásoknak és startupoknak](https://palyazati-ertesito.hu/palyazat/tema/startup): 11 nyitott felhívás
+- [Pályázatok és hitelek mezőgazdasági termelőknek](https://palyazati-ertesito.hu/palyazat/tema/mezogazdasagi-termelo): 13 nyitott felhívás
+- [Pályázatok és hitelek turisztikai és vendéglátó vállalkozásoknak](https://palyazati-ertesito.hu/palyazat/tema/turisztikai-vallalkozas): 4 nyitott felhívás
+- [Vissza nem térítendő támogatások vállalkozásoknak](https://palyazati-ertesito.hu/palyazat/tema/vissza-nem-teritendo): 381 nyitott felhívás
+- [Kedvezményes hitelek és lízing vállalkozásoknak](https://palyazati-ertesito.hu/palyazat/tema/hitel): 26 nyitott felhívás
+- [Kockázati tőke és tőkebefektetési programok](https://palyazati-ertesito.hu/palyazat/tema/toke): 6 nyitott felhívás
+- [Hitelgarancia és kezességvállalás vállalkozásoknak](https://palyazati-ertesito.hu/palyazat/tema/garancia): 5 nyitott felhívás
+- [Régiós pályázatok és hitelek: Pest](https://palyazati-ertesito.hu/palyazat/tema/regio-pest): 5 nyitott felhívás
+- [Régiós pályázatok és hitelek: Közép-Dunántúl](https://palyazati-ertesito.hu/palyazat/tema/regio-kozep-dunantul): 6 nyitott felhívás
+- [Régiós pályázatok és hitelek: Nyugat-Dunántúl](https://palyazati-ertesito.hu/palyazat/tema/regio-nyugat-dunantul): 6 nyitott felhívás
+- [Régiós pályázatok és hitelek: Dél-Dunántúl](https://palyazati-ertesito.hu/palyazat/tema/regio-del-dunantul): 7 nyitott felhívás
+- [Régiós pályázatok és hitelek: Észak-Magyarország](https://palyazati-ertesito.hu/palyazat/tema/regio-eszak-magyarorszag): 7 nyitott felhívás
+- [Régiós pályázatok és hitelek: Észak-Alföld](https://palyazati-ertesito.hu/palyazat/tema/regio-eszak-alfold): 6 nyitott felhívás
+- [Régiós pályázatok és hitelek: Dél-Alföld](https://palyazati-ertesito.hu/palyazat/tema/regio-del-alfold): 6 nyitott felhívás
 
 ## Kapcsolat és jogi információk
-- [Impresszum](https://palyazati-ertesito.hu/aipalyazo/impresszum.html) — Széphelyi Olivér Soma egyéni vállalkozó, info@aipalyazo.hu
-- [Adatkezelési tájékoztató](https://palyazati-ertesito.hu/aipalyazo/adatvedelem.html)
+- [Impresszum](https://palyazati-ertesito.hu/impresszum) — Széphelyi Olivér Soma egyéni vállalkozó, info@aipalyazo.hu
+- [Adatkezelési tájékoztató](https://palyazati-ertesito.hu/adatvedelem)

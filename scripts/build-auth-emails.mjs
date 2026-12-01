@@ -12,7 +12,7 @@
 import { writeFileSync } from 'node:fs';
 
 const DIR = new URL('../supabase/email-templates/', import.meta.url);
-const SITE = 'https://palyazati-ertesito.hu/aipalyazo';
+const SITE = 'https://palyazati-ertesito.hu';
 const BRAND = '#12844a';
 const FONT = "-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 

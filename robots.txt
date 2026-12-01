@@ -3,11 +3,11 @@
 # See also https://palyazati-ertesito.hu/llms.txt
 User-agent: *
 Allow: /
-Disallow: /aipalyazo/portal.html
-Disallow: /aipalyazo/login.html
-Disallow: /aipalyazo/reset-password.html
-Disallow: /aipalyazo/confirm-email.html
-Disallow: /aipalyazo/leiratkozas.html
+Disallow: /portal
+Disallow: /login
+Disallow: /reset-password
+Disallow: /confirm-email
+Disallow: /leiratkozas
 Disallow: /tenderpilot/
 
-Sitemap: https://palyazati-ertesito.hu/aipalyazo/sitemap.xml
+Sitemap: https://palyazati-ertesito.hu/sitemap.xml

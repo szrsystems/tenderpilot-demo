@@ -15,7 +15,7 @@
   });
   document.getElementById('google-btn').addEventListener('click', async function () {
     try {
-      var r = await withClient(function (c) { return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname.replace(/signup\.html$/, 'onboarding.html'), queryParams: { prompt: 'select_account' } } }); });
+      var r = await withClient(function (c) { return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname.replace(/signup(\.html)?$/, 'onboarding.html'), queryParams: { prompt: 'select_account' } } }); });
       if (r.error) throw r.error;
     } catch (e) { show('error-msg', 'A Google-regisztráció nem sikerült. Kérjük, próbálja újra, vagy regisztráljon e-mail-címmel.'); }
   });
@@ -30,7 +30,7 @@
     if (!document.getElementById('gdpr').checked) { show('error-msg', 'A regisztrációhoz fogadja el az adatkezelési tájékoztatót és az ÁSZF-et.'); return; }
     var btn = document.getElementById('submit-btn'); btn.disabled = true; btn.textContent = 'Fiók létrehozása…';
     try {
-      var r = await withClient(function (c) { return c.auth.signUp({ email: email, password: pw, options: { data: { full_name: name, company: company, phone: phone }, emailRedirectTo: location.origin + location.pathname.replace(/signup\.html$/, 'confirm-email.html') } }); });
+      var r = await withClient(function (c) { return c.auth.signUp({ email: email, password: pw, options: { data: { full_name: name, company: company, phone: phone }, emailRedirectTo: location.origin + location.pathname.replace(/signup(\.html)?$/, 'confirm-email.html') } }); });
       if (r.error) throw r.error;
       try {
         var prev = JSON.parse(localStorage.getItem('grantpilot:profile') || '{}');

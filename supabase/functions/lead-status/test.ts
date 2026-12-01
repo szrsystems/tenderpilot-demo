@@ -26,7 +26,7 @@ Deno.test('token verification: right token only, bound to ref, status and secret
   assert(!(await verifyStatusToken(SECRET, 'L-ABCDEF', 'paid', paid)), 'paid is admin-only');
   assert(timingSafeEqual('abc', 'abc') && !timingSafeEqual('abc', 'abd') && !timingSafeEqual('abc', 'abcd'));
   const link = await statusLink(SECRET, 'L-ABCDEF', 'won');
-  assertEquals(link, `https://palyazati-ertesito.hu/aipalyazo/lead-status.html?ref=L-ABCDEF&s=won&t=${t}`);
+  assertEquals(link, `https://palyazati-ertesito.hu/lead-status.html?ref=L-ABCDEF&s=won&t=${t}`);
 });
 
 Deno.test('valid POST updates status (+note); wrong token 403; unknown ref 404', async () => {

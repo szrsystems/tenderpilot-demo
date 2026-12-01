@@ -20,7 +20,7 @@ test('page escapes feed text, links the portal deep link and never trusts non-ht
   assert.ok(!html.includes('<felhívás>'));
   assert.ok(!html.includes('javascript:'));
   assert.ok(html.includes('../portal.html?grant=pg-GINOP_PLUSZ-1.2.3%2FB-24'));
-  assert.ok(html.includes('rel="canonical" href="https://palyazati-ertesito.hu/aipalyazo/palyazat/x.html"'));
+  assert.ok(html.includes('rel="canonical" href="https://palyazati-ertesito.hu/palyazat/x.html"'));
   assert.ok(html.includes('"@type":"MonetaryGrant"'));
   assert.ok(!/<\/script>[^]*<\/script>[^]*MonetaryGrant/.test(''));
 });
@@ -78,7 +78,7 @@ test('topic hubs: only with ≥2 open calls, linked from the index, in the sitem
 
   const html = r.files.get('palyazat/tema/ginop-plusz.html');
   assert.match(html, /<h1>GINOP Plusz pályázatok és hitelek<\/h1>/);
-  assert.ok(html.includes('rel="canonical" href="https://palyazati-ertesito.hu/aipalyazo/palyazat/tema/ginop-plusz.html"'));
+  assert.ok(html.includes('rel="canonical" href="https://palyazati-ertesito.hu/palyazat/tema/ginop-plusz.html"'));
   assert.ok(html.includes('"@type":"CollectionPage"'));
   assert.ok(html.includes('href="../ginop-plusz-1-4-3-24.html"') && html.includes('href="../ginop-plusz-1-1-6-25.html"'));
   assert.ok(!html.includes('Lejárt'));
@@ -160,7 +160,7 @@ test('guides: valid content, JSON-LD, hub links only to existing hubs, in sitema
     const blocks = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]));
     const types = blocks.flat().map((b) => b['@type']);
     assert.deepEqual(types, ['Article', 'FAQPage', 'BreadcrumbList']);
-    assert.match(html, new RegExp(`<link rel="canonical" href="https://palyazati-ertesito.hu/aipalyazo/utmutato/${x.slug}.html">`));
+    assert.match(html, new RegExp(`<link rel="canonical" href="https://palyazati-ertesito.hu/utmutato/${x.slug}.html">`));
     // only hubs that exist are linked
     for (const m of html.matchAll(/palyazat\/tema\/([a-z0-9-]+)\.html/g)) assert.equal(m[1], 'kkv');
     assert.ok(!/undefined|NaN/.test(html), x.slug + ' has no undefined');
@@ -237,11 +237,22 @@ test('homepage pre-render: figures, deadline cards and date are written into the
   assert.equal(prerenderHome(out, { open, slugs, today: '2026-10-20' }), out);
 });
 
-import { STATIC_PAGES, BASE } from './build-pages.mjs';
+import { STATIC_PAGES, BASE, prettyUrls } from './build-pages.mjs';
 test('sitemap static pages exist, are indexable and self-canonical (Search Console "noindex" warnings)', () => {
   for (const [p] of STATIC_PAGES) {
     const html = rfs(new URL('../aipalyazo/' + p, import.meta.url), 'utf8');
     assert.ok(!/name="robots" content="noindex/.test(html), p + ' is noindex but listed in the sitemap');
-    assert.match(html, new RegExp(`<link rel="canonical" href="${BASE.replace(/\./g, '\\.')}/${p.replace(/\./g, '\\.')}">`), p + ' canonical');
+    assert.ok(html.includes(`<link rel="canonical" href="${prettyUrls(`${BASE}/${p}`)}">`), p + ' canonical');
   }
+});
+
+test('pretty URLs: absolute site links use the form Cloudflare Pages serves (no .html, no index.html)', () => {
+  assert.equal(prettyUrls('https://palyazati-ertesito.hu/index.html'), 'https://palyazati-ertesito.hu/');
+  assert.equal(prettyUrls('"https://palyazati-ertesito.hu/palyazat/index.html"'), '"https://palyazati-ertesito.hu/palyazat/"');
+  assert.equal(prettyUrls('<loc>https://palyazati-ertesito.hu/palyazat/x-1.html</loc>'), '<loc>https://palyazati-ertesito.hu/palyazat/x-1</loc>');
+  assert.equal(prettyUrls('https://palyazati-ertesito.hu/portal.html?grant=a#b'), 'https://palyazati-ertesito.hu/portal?grant=a#b');
+  assert.equal(prettyUrls('https://example.com/a.html'), 'https://example.com/a.html');
+  const home = rfs(new URL('../aipalyazo/index.html', import.meta.url), 'utf8');
+  assert.ok(!/palyazati-ertesito\.hu\/aipalyazo/.test(home), 'no /aipalyazo/ in absolute URLs');
+  assert.ok(home.includes('"alternateName":["AIpályázó","aipalyazo.hu"]'), 'old brand declared as alternate name');
 });

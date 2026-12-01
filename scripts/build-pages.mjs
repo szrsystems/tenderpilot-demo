@@ -22,7 +22,7 @@ const Cards = createRequire(import.meta.url)('../aipalyazo/lib/cards.js');
 const todayHU = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Budapest' });
 
 export const SITE = 'https://palyazati-ertesito.hu';
-export const BASE = `${SITE}/aipalyazo`;
+export const BASE = SITE; // the site is served from the domain root
 const KEEP_CLOSED_DAYS = 365;
 
 const TYPE_HU = { grant: 'Vissza nem térítendő támogatás', loan: 'Kedvezményes hitel', equity: 'Tőkebefektetés', 'grant+equity': 'Támogatás + tőkebefektetés', 'grant+loan': 'Kombinált (támogatás + hitel)', guarantee: 'Garancia', prize: 'Díj / pályázati nyeremény', voucher: 'Utalvány' };
@@ -178,7 +178,7 @@ ${body}
       <div><h4>Rólunk</h4><ul><li><a href="mailto:info@aipalyazo.hu">info@aipalyazo.hu</a></li></ul></div>
       <div><h4>Jogi</h4><ul><li><a href="${up}impresszum.html">Impresszum</a></li><li><a href="${up}adatvedelem.html">Adatkezelés</a></li><li><a href="${up}aszf.html">ÁSZF</a></li></ul></div>
     </div>
-    <div class="legal"><span>© 2026 Pályázati Értesítő · Széphelyi Olivér Soma egyéni vállalkozó</span><span>Nem használunk követő sütiket.</span></div>
+    <div class="legal"><span>© 2026 Pályázati Értesítő (korábban AIpályázó) · Széphelyi Olivér Soma egyéni vállalkozó</span><span>Nem használunk követő sütiket.</span></div>
   </div>
 </footer>
 <script src="${up}lib/attribution.js?v=r6"></script>
@@ -830,15 +830,23 @@ export const ROBOTS = `# Search engines and AI assistants (GPTBot, OAI-SearchBot
 # See also https://palyazati-ertesito.hu/llms.txt
 User-agent: *
 Allow: /
-Disallow: /aipalyazo/portal.html
-Disallow: /aipalyazo/login.html
-Disallow: /aipalyazo/reset-password.html
-Disallow: /aipalyazo/confirm-email.html
-Disallow: /aipalyazo/leiratkozas.html
+Disallow: /portal
+Disallow: /login
+Disallow: /reset-password
+Disallow: /confirm-email
+Disallow: /leiratkozas
 Disallow: /tenderpilot/
 
 Sitemap: ${BASE}/sitemap.xml
 `;
+
+// Cloudflare Pages serves every page without ".html" (and "/" for index.html)
+// and 308-redirects the long form, so absolute URLs that search engines see
+// (canonical, og:url, JSON-LD, sitemap, RSS, llms.txt) use the final form.
+export const prettyUrls = (s) => String(s)
+  .replace(/(https:\/\/palyazati-ertesito\.hu\/[A-Za-z0-9\/_.%-]*?)index\.html(?=[?#"'\s<)\]&]|$)/g, '$1')
+  .replace(/(https:\/\/palyazati-ertesito\.hu\/[A-Za-z0-9\/_.%-]*?)\.html(?=[?#"'\s<)\]&]|$)/g, '$1');
+const pretty = (rel, c) => (/\.(html|xml|txt)$/.test(rel) ? prettyUrls(c) : c);
 
 const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
 
@@ -904,7 +912,7 @@ function main() {
   mkdirSync(join(site, 'palyazat', 'tema'), { recursive: true });
   mkdirSync(join(site, 'utmutato'), { recursive: true });
   mkdirSync(join(site, 'hirek'), { recursive: true });
-  for (const [rel, content] of files) writeFileSync(join(site, rel), content);
+  for (const [rel, content] of files) writeFileSync(join(site, rel), pretty(rel, content));
   for (const rel of removed) { const p = join(site, rel); if (existsSync(p)) unlinkSync(p); }
   // Stray html files not in the manifest (e.g. hand-deleted manifest) are removed.
   const keep = new Set([...files.keys()].map((k) => k.replace(/^palyazat\//, '')));
@@ -918,11 +926,11 @@ function main() {
     const before = readFileSync(homeP, 'utf8');
     const openNow = grants.filter((g) => g && g.id && g.title && isOpen(g, today));
     const slugMap = new Map(Object.entries(JSON.parse(files.get('palyazat/pages.json'))).filter(([, m]) => !m.closedAt).map(([slug, m]) => [m.id, slug]));
-    const after = prerenderHome(before, { open: openNow, slugs: slugMap, today, updatedAt: meta.updatedAt });
+    const after = prettyUrls(prerenderHome(before, { open: openNow, slugs: slugMap, today, updatedAt: meta.updatedAt }));
     if (after !== before) writeFileSync(homeP, after);
   }
-  writeFileSync(join(root, 'robots.txt'), ROBOTS);
-  writeFileSync(join(root, 'llms.txt'), buildLlmsTxt({ open: stats.open, hubs: selectHubs(grants.filter((g) => g && g.id && g.title && isOpen(g, today))), today }));
+  writeFileSync(join(root, 'robots.txt'), prettyUrls(ROBOTS));
+  writeFileSync(join(root, 'llms.txt'), prettyUrls(buildLlmsTxt({ open: stats.open, hubs: selectHubs(grants.filter((g) => g && g.id && g.title && isOpen(g, today))), today })));
   console.log(`build-pages: ${stats.open} open pages (${stats.withSummary} with summary), ${stats.hubs} topic hubs, ${stats.guides} guides, ${stats.newsWeeks} news weeks, ${stats.closed} closed kept, ${stats.removed} removed`);
 }
 
