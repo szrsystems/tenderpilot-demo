@@ -1,10 +1,11 @@
-// Small HTTP helpers shared by the AIpályázó edge functions.
+// Small HTTP helpers shared by the Pályázati Értesítő edge functions.
 
 export const SITE_ORIGINS = [
-  'https://aipalyazo.hu',
-  'https://www.aipalyazo.hu',
   'https://palyazati-ertesito.hu',
   'https://www.palyazati-ertesito.hu',
+  // old domain: kept while it 301-redirects, so open tabs and cached pages keep working
+  'https://aipalyazo.hu',
+  'https://www.aipalyazo.hu',
   // test copy of the new domain (Cloudflare Pages)
   'https://teszt.palyazati-ertesito.hu',
   'https://palyazati-ertesito.pages.dev',

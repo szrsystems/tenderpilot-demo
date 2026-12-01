@@ -1,5 +1,5 @@
 // =========================================================================
-// AIpályázó — lead-submit Edge Function
+// Pályázati Értesítő — lead-submit Edge Function
 // =========================================================================
 // The only way a consultation request ("lead") enters the database. Replaces
 // the browser's direct INSERT into public.leads + the lead-notify call.
@@ -39,7 +39,10 @@ import { type Mailer, notifyOperator, parseRecipients, PARTNER_NAME_DEFAULT, req
 // each lead sends 2 e-mails. Global caps are configurable without a deploy:
 // LEAD_GLOBAL_HOURLY_CAP, LEAD_GLOBAL_DAILY_CAP (Supabase secrets).
 // perIp1h is generous because offices and mobile networks share one IP.
-export const LIMITS = { perEmail24h: 5, perIp1h: 30, global1h: 600, global24h: 5000 };
+// Lowered 2026-12 (audit M19): the confirmation goes to whatever address is typed,
+// so the caps bound how much mail a stranger could trigger. A real campaign day
+// can raise the global caps with LEAD_GLOBAL_HOURLY_CAP / LEAD_GLOBAL_DAILY_CAP.
+export const LIMITS = { perEmail24h: 3, perIp1h: 10, global1h: 60, global24h: 300 };
 const CAP_MAX = 100000;
 function capFrom(raw: string | undefined, fallback: number): number {
   const n = parseInt(raw ?? '', 10);
@@ -175,7 +178,7 @@ async function verifyTurnstile(secret: string, token: string, ip: string | null,
     if (!r.ok) return false;
     const j = await r.json();
     // the token must come from our own site (a key reused elsewhere is rejected)
-    return j?.success === true && (!j.hostname || /(^|\.)(aipalyazo|palyazati-ertesito)\.hu$/.test(String(j.hostname)));
+    return j?.success === true && (!j.hostname || /(^|\.)(palyazati-ertesito|aipalyazo)\.hu$/.test(String(j.hostname)));
   } catch (e) {
     console.error('[lead-submit] turnstile unreachable', String(e).slice(0, 120));
     return false; // fail closed
@@ -202,8 +205,10 @@ export async function handler(req: Request, deps: Deps = {}): Promise<Response> 
   }
 
   const ip = clientIp(req);
+  // The CAPTCHA is always required (audit M19): without its secret the form refuses.
   const turnstileSecret = env('TURNSTILE_SECRET');
-  if (turnstileSecret && !(await verifyTurnstile(turnstileSecret, v.turnstileToken, ip, doFetch))) {
+  if (!turnstileSecret) { console.error('[lead-submit] TURNSTILE_SECRET missing — refusing'); return reply({ error: 'not_configured' }, 503); }
+  if (!(await verifyTurnstile(turnstileSecret, v.turnstileToken, ip, doFetch))) {
     return reply({ error: 'captcha_failed' }, 403);
   }
 
@@ -227,8 +232,8 @@ export async function handler(req: Request, deps: Deps = {}): Promise<Response> 
         const stamp = now.toISOString().slice(0, 13);
         try {
           await alertMailer({
-            to: parseRecipients(env('LEAD_NOTIFY_TO') || 'info@aipalyazo.hu'),
-            subject: `[AIpályázó] Konzultációs kérések korlátja elérve (${capHit === 'hourly' ? 'óránkénti ' + hourCap : 'napi ' + dayCap})`,
+            to: parseRecipients(env('LEAD_NOTIFY_TO') || 'info@szrsystems.hu'),
+            subject: `[Pályázati Értesítő] Konzultációs kérések korlátja elérve (${capHit === 'hourly' ? 'óránkénti ' + hourCap : 'napi ' + dayCap})`,
             html: `<p>A konzultációs űrlap ${capHit === 'hourly' ? 'óránkénti' : 'napi'} összesített korlátja (${capHit === 'hourly' ? hourCap : dayCap}) betelt, az új kéréseket a rendszer átmenetileg elutasítja.</p><p>Ha ez valós forgalom (pl. kampány), emelje a korlátot a <code>${capHit === 'hourly' ? 'LEAD_GLOBAL_HOURLY_CAP' : 'LEAD_GLOBAL_DAILY_CAP'}</code> Supabase secrettel. Ha támadás, nem kell tennie semmit: a korlát véd.</p>`,
             idempotencyKey: `lead-cap-${capHit}-${stamp}`,
           });
@@ -290,7 +295,7 @@ export async function handler(req: Request, deps: Deps = {}): Promise<Response> 
       console.error('[lead-submit] RESEND_API_KEY not set — lead stored, no e-mail sent', lead.lead_ref);
     } else {
       await notifyOperator(lead, {
-        store, mailer, recipients: parseRecipients(env('LEAD_NOTIFY_TO') || 'info@aipalyazo.hu'),
+        store, mailer, recipients: parseRecipients(env('LEAD_NOTIFY_TO') || 'info@szrsystems.hu'),
         statusSecret: env('LEAD_STATUS_SECRET'),
       });
       try {

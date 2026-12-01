@@ -1,5 +1,5 @@
 // =========================================================================
-// AIpályázó — company-lookup Edge Function (tax number → company data)
+// Pályázati Értesítő — company-lookup Edge Function (tax number → company data)
 // =========================================================================
 // POST { taxNumber: "12345678" | "12345678-1-41" }  (signed-in users only)
 // → { found, name, legalForm, postalCode, city, street, county, region, sites[], cached }
@@ -39,7 +39,7 @@ const DAILY_LIMIT = 150; // shared per-user daily AI/lookup counter (overall abu
 const LOOKUP_LIMIT = 10;  // different tax numbers per user per 24 h (audit 2026-11-27)
 const CACHE_DAYS = 30;
 
-const ALLOWED_ORIGINS = ['https://aipalyazo.hu', 'https://www.aipalyazo.hu', 'https://palyazati-ertesito.hu', 'https://www.palyazati-ertesito.hu', 'https://teszt.palyazati-ertesito.hu', 'https://palyazati-ertesito.pages.dev'];
+const ALLOWED_ORIGINS = ['https://palyazati-ertesito.hu', 'https://www.palyazati-ertesito.hu', 'https://aipalyazo.hu', 'https://www.aipalyazo.hu', 'https://teszt.palyazati-ertesito.hu', 'https://palyazati-ertesito.pages.dev'];
 function cors(origin: string | null) {
   return {
     'Access-Control-Allow-Origin': origin && ALLOWED_ORIGINS.includes(origin) ? origin : ALLOWED_ORIGINS[0],

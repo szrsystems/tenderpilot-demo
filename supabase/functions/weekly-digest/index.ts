@@ -1,9 +1,9 @@
 // =========================================================================
-// AIpályázó — weekly-digest Edge Function
+// Pályázati Értesítő — weekly-digest Edge Function
 // =========================================================================
 // For every user who has the weekly e-mail report enabled AND a filled-in
 // cégprofil, this matches the live grant list to their profile and sends a
-// personalised Hungarian summary via Resend (from noreply@aipalyazo.hu).
+// personalised Hungarian summary via Resend (from noreply@palyazati-ertesito.hu).
 //
 // Triggered by a GitHub Actions cron (weekly). Protected by a shared secret:
 // the caller must send  x-cron-secret: <CRON_SECRET>.
@@ -29,11 +29,11 @@ const SERVICE_ROLE = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 const RESEND_API_KEY = Deno.env.get('RESEND_API_KEY') ?? '';
 const CRON_SECRET = Deno.env.get('CRON_SECRET') ?? '';
 // The live daily feed — NOT grants.json (the old 300-item demo bundle).
-const GRANTS_URL = 'https://aipalyazo.hu/aipalyazo/grants_live.json';
-const UNSUB_PAGE = 'https://aipalyazo.hu/aipalyazo/leiratkozas.html';
+const GRANTS_URL = 'https://palyazati-ertesito.hu/grants_live.json';
+const UNSUB_PAGE = 'https://palyazati-ertesito.hu/leiratkozas.html';
 const UNSUB_API = `${SUPABASE_URL}/functions/v1/unsubscribe`;
-const PORTAL_URL = 'https://aipalyazo.hu/aipalyazo/portal.html';
-const FROM = 'AIpályázó <noreply@aipalyazo.hu>';
+const PORTAL_URL = 'https://palyazati-ertesito.hu/portal.html';
+const FROM = 'Pályázati Értesítő <noreply@palyazati-ertesito.hu>';
 
 function esc(s: unknown) {
   return String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] as string));
@@ -99,9 +99,9 @@ function emailHtml(name: string, top: any[], urgent: any[], token: string) {
       </td></tr>
       <tr><td style="padding:18px 32px;background-color:#f9fafb;border-top:1px solid #f3f4f6;">
         <p style="margin:0;font-size:12px;line-height:1.6;color:#9ca3af;">
-          Ezt az összefoglalót azért kapja, mert feliratkozott az AIpályázó heti e-mail jelentésére. ·
+          Ezt az összefoglalót azért kapja, mert feliratkozott a Pályázati Értesítő heti e-mail jelentésére. ·
           <a href="${unsubUrl}" style="color:#16a34a;">Leiratkozás egy kattintással</a> ·
-          <a href="https://aipalyazo.hu/aipalyazo/adatvedelem.html" style="color:#16a34a;">Adatkezelés</a>
+          <a href="https://palyazati-ertesito.hu/adatvedelem.html" style="color:#16a34a;">Adatkezelés</a>
         </p>
       </td></tr>
     </table>
@@ -121,7 +121,7 @@ async function resendBatch(mails: Mail[]) {
       // "Leiratkozás" button that POSTs to UNSUB_API. Required by Gmail and
       // Yahoo for bulk senders since 2024.
       headers: {
-        'List-Unsubscribe': `<${UNSUB_API}?t=${m.token}>, <mailto:info@aipalyazo.hu?subject=Leiratkozas>`,
+        'List-Unsubscribe': `<${UNSUB_API}?t=${m.token}>, <mailto:info@szrsystems.hu?subject=Leiratkozas>`,
         'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click',
       },
     }))),
@@ -204,7 +204,7 @@ export async function handler(req: Request, deps: { admin?: any; sendBatch?: (m:
     // No separate "urgent deadlines" section any more (2026-11-25): the
     // digest lists only the best fits; deadlines show on each row.
     const urgent: any[] = [];
-    mails.push({ to, subject: 'Heti pályázati összefoglaló — AIpályázó', html: emailHtml(p.display_name, top, urgent, token), token });
+    mails.push({ to, subject: 'Heti pályázati összefoglaló — Pályázati Értesítő', html: emailHtml(p.display_name, top, urgent, token), token });
     sentIds.push(row.user_id);
   }
 

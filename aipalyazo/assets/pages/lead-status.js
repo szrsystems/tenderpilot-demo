@@ -34,7 +34,7 @@
         el.textContent = LABELS[status];
         if (status === 'lost' || status === 'spam') el.classList.add('bad');
     });
-    document.title = 'Igény ' + ref + ' — ' + LABELS[status] + ' — AIpályázó';
+    document.title = 'Igény ' + ref + ' — ' + LABELS[status] + ' — Pályázati Értesítő';
     show('step-confirm');
     // Keep the token out of the address bar / history once read.
     try { history.replaceState(null, '', location.pathname); } catch (e) {}
@@ -54,7 +54,7 @@
             if (!r.ok) throw new Error('HTTP ' + r.status);
             show('step-done');
         } catch (e) {
-            msg('A mentés nem sikerült. Kérjük, próbálja újra, vagy írjon az info@aipalyazo.hu címre.', 'err');
+            msg('A mentés nem sikerült. Kérjük, próbálja újra, vagy írjon az info@szrsystems.hu címre.', 'err');
         } finally {
             btn.disabled = false;
         }

@@ -1,9 +1,9 @@
 // =========================================================================
-// AIpályázó monitor — shared helpers (no dependencies)
+// Pályázati Értesítő monitor — shared helpers (no dependencies)
 // =========================================================================
 import { createHash } from 'node:crypto';
 
-export const UA = 'Mozilla/5.0 (compatible; AIpalyazoBot/1.0; +https://aipalyazo.hu/aipalyazo/impresszum.html)';
+export const UA = 'Mozilla/5.0 (compatible; AIpalyazoBot/1.0; +https://palyazati-ertesito.hu/impresszum.html)';
 
 // ---- polite fetching ------------------------------------------------------
 // One request at a time per host, a pause between requests, robots.txt

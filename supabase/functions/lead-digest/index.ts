@@ -1,5 +1,5 @@
 // =========================================================================
-// AIpályázó — lead-digest Edge Function (daily cron)
+// Pályázati Értesítő — lead-digest Edge Function (daily cron)
 // =========================================================================
 // Called daily 07:10 UTC by .github/workflows/lead-digest.yml with
 // header x-cron-secret: <CRON_SECRET>.
@@ -9,10 +9,15 @@
 //       sends LEAD_NOTIFY_TO a table of the last 7 days' leads plus every lead
 //       the partner received more than 2 working days ago and still hasn't
 //       reported on (status new/sent), flagged, with the status links again;
-//   (c) purges deleted_emails hashes older than 180 days.
+//   (c) purges deleted_emails hashes older than 180 days;
+//   (d) data health: fetches the live site's grants-meta.json and emails
+//       OPS_ALERT_TO (default info@szrsystems.hu) when the grant data is older
+//       than STALE_HOURS, a data source failed, or the site is unreachable.
+//       Runs right after the 06:00 UTC data refresh, so one missed refresh is
+//       reported the same morning.
 //
 // Deploy:  supabase functions deploy lead-digest --no-verify-jwt --project-ref kacnvchwfwvpkkyhyupb
-// Secrets: CRON_SECRET, RESEND_API_KEY, LEAD_NOTIFY_TO, LEAD_STATUS_SECRET
+// Secrets: CRON_SECRET, RESEND_API_KEY, LEAD_NOTIFY_TO, LEAD_STATUS_SECRET, OPS_ALERT_TO (optional)
 // =========================================================================
 // deno-lint-ignore-file no-explicit-any
 
@@ -28,7 +33,27 @@ export type Deps = {
   mailer?: Mailer;
   purge?: () => Promise<number>;
   now?: () => Date;
+  fetchMeta?: () => Promise<any>;
 };
+
+export const STALE_HOURS = 26;
+export const META_URL = 'https://palyazati-ertesito.hu/grants-meta.json';
+
+/** Problems with the published grant data; empty when healthy. */
+export function dataProblems(meta: any, now: Date): string[] {
+  const out: string[] = [];
+  const t = Date.parse(meta?.updatedAt ?? '');
+  if (!Number.isFinite(t)) out.push('A grants-meta.json nem tartalmaz érvényes frissítési időt.');
+  else {
+    const h = (now.getTime() - t) / 3600e3;
+    if (h > STALE_HOURS) out.push(`A pályázati adatok ${Math.floor(h)} órája nem frissültek (utolsó frissítés: ${budapestDateTime(new Date(t))}). A napi frissítés (GitHub Actions: grants-update) valószínűleg hibára futott.`);
+  }
+  if (meta?.apiFailed) out.push('A hazai pályázati forrás (palyazat.gov.hu API) a legutóbbi frissítéskor nem válaszolt — a hazai adatok a korábbi állapotot mutatják.');
+  if (meta?.euApiFailed) out.push('Az EU-s forrás (Funding & Tenders API) a legutóbbi frissítéskor nem válaszolt — az EU-s adatok a korábbi állapotot mutatják.');
+  const total = Number(meta?.counts?.total);
+  if (Number.isFinite(total) && total < 50) out.push(`Gyanúsan kevés felhívás van az oldalon (${total}).`);
+  return out;
+}
 
 const DAY = 86400e3;
 
@@ -108,7 +133,7 @@ export async function handler(req: Request, deps: Deps = {}): Promise<Response> 
   const getAdmin = () => admin ??= createClient(env('SUPABASE_URL')!, env('SUPABASE_SERVICE_ROLE_KEY')!, { auth: { persistSession: false } });
   const store = deps.store ?? supabaseLeadStore(getAdmin());
   const mailer = deps.mailer ?? resendMailer(env('RESEND_API_KEY') ?? '');
-  const recipients = parseRecipients(env('LEAD_NOTIFY_TO') || 'info@aipalyazo.hu');
+  const recipients = parseRecipients(env('LEAD_NOTIFY_TO') || 'info@szrsystems.hu');
   const statusSecret = env('LEAD_STATUS_SECRET');
   const out: Record<string, unknown> = { ok: true };
 
@@ -136,7 +161,7 @@ export async function handler(req: Request, deps: Deps = {}): Promise<Response> 
       try {
         await mailer({
           to: recipients,
-          subject: `[AIpályázó] Heti lead-összesítő — ${recent.length} új, ${overdue.length} visszajelzésre vár`,
+          subject: `[Pályázati Értesítő] Heti lead-összesítő — ${recent.length} új, ${overdue.length} visszajelzésre vár`,
           html,
           idempotencyKey: `lead-weekly-${budapestDate(now)}`,
         });
@@ -167,6 +192,30 @@ export async function handler(req: Request, deps: Deps = {}): Promise<Response> 
   } catch (e) {
     console.error('[lead-digest] purge_deleted_emails failed', String(e).slice(0, 200));
     out.purged = 'failed';
+  }
+  // (d) data health → operator alert
+  try {
+    const fetchMeta = deps.fetchMeta ?? (async () => {
+      const r = await fetch(META_URL + '?t=' + now.getTime(), { headers: { 'user-agent': 'palyazati-ertesito-health/1.0' } });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return await r.json();
+    });
+    let problems: string[];
+    try { problems = dataProblems(await fetchMeta(), now); }
+    catch (e) { problems = [`Az oldal adatfájlja nem érhető el (${String(e).slice(0, 120)}). Ellenőrizze, hogy a palyazati-ertesito.hu betölt-e.`]; }
+    out.health = problems.length ? problems : 'ok';
+    const ops = parseRecipients(env('OPS_ALERT_TO') || 'info@szrsystems.hu');
+    if (problems.length && ops.length) {
+      await mailer({
+        to: ops,
+        subject: '[Pályázati Értesítő] FIGYELEM: probléma a pályázati adatokkal',
+        html: `<div style="font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;max-width:640px;color:#111827;"><h2 style="margin:0 0 10px;font-size:18px;color:#b91c1c;">Probléma a pályázati adatokkal</h2><ul style="font-size:14px;line-height:1.6;">${problems.map((p) => `<li>${esc(p)}</li>`).join('')}</ul><p style="font-size:13px;color:#6b7280;">Teendő: GitHub → Actions → „grants-update” → a legutóbbi futás naplója; javítás után a munkafolyamat kézzel újraindítható (Run workflow). Ez az ellenőrzés naponta egyszer fut.</p></div>`,
+        idempotencyKey: `data-health-${budapestDate(now)}`,
+      });
+    }
+  } catch (e) {
+    console.error('[lead-digest] health check failed', String(e).slice(0, 200));
+    out.health = 'check_failed';
   }
   return jsonResponse(out, out.ok ? 200 : 502);
 }

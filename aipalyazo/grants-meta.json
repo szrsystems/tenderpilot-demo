@@ -364,24 +364,7 @@
    "why": "Csak közintézmények, egyházak, nonprofitok; 2026-09-25-én zár."
   }
  ],
- "changes": [
-  {
-   "id": "v-kap-rd09a-2-26",
-   "type": "keret",
-   "to": 15000000000,
-   "title": "Mezőgazdasági kisüzemek beruházási támogatása"
-  },
-  {
-   "id": "v-eitfood-poc-cofin-2026",
-   "type": "removed",
-   "title": "Agrárélelmiszer-startupok pilot projektjeinek társfinanszírozása"
-  },
-  {
-   "id": "eu-cs-46813062",
-   "type": "removed",
-   "title": "Specialised Education Programmes in Key Capacity Areas — kaszkád (FSTP) nyílt felhívás"
-  }
- ],
+ "changes": [],
  "offlineRebuild": {
   "at": "2026-12-01",
   "apiDataFrom": "2026-11-30T18:07:16.285Z"

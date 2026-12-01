@@ -1,5 +1,5 @@
 /* =========================================================================
-   AIpályázó portal (2026-10 rewrite)
+   Pályázati Értesítő portal (2026-10 rewrite)
    One file, no framework. Rules that keep it safe:
    - every value that comes from the feed, the profile or the URL goes
      through esc() before it touches innerHTML; links go through safeUrl();
@@ -57,7 +57,7 @@
       - (m.group === 'consortium' && tier !== 'large' && tier !== 'mid' ? 10 : 0) + m.score;
   }
   // Profile employee-count option → label ('100+' is the old top option: ask to refine it).
-  var EMP_LABEL = { '1': '1 fő (csak a tulajdonos)', '1-5': '2–5 fő', '6-10': '6–10 fő', '11-25': '11–25 fő', '26-50': '26–50 fő', '51-100': '51–100 fő', '101-249': '101–249 fő', '250+': '250 fő felett', '100+': '100 fő felett — kérjük, pontosítsa' };
+  var EMP_LABEL = { '1': '1 fő (csak a tulajdonos)', '1-5': '2–5 fő', '6-10': '6–9 fő', '11-25': '10–25 fő', '26-50': '26–49 fő', '51-100': '50–100 fő', '101-249': '101–249 fő', '250+': '250 fő felett', '100+': '100 fő felett — kérjük, pontosítsa' };
   function empLabel(v) { return v ? (EMP_LABEL[v] || v) : ''; }
   function byId(id) { for (var i = 0; i < S.feed.length; i++) if (S.feed[i].id === id) return S.feed[i]; return null; }
   function publicUrl(g) { return S.slugs[g.id] ? 'palyazat/' + encodeURIComponent(S.slugs[g.id]) + '.html' : ''; }
@@ -303,7 +303,7 @@
     var saved = S.feed.filter(function (g) { return S.bookmarks.has(g.id); }).sort(function (a, b) { return (a.deadline || '9').localeCompare(b.deadline || '9'); });
     var recentChanges = [];
     saved.forEach(function (g) { (S.changes[g.id] || []).forEach(function (c) { if (c.type !== 'new' && days(c.date) !== null && days(c.date) >= -30) recentChanges.push({ g: g, c: c }); }); });
-    var h = head(esc(S.profile && S.profile.company ? S.profile.company : 'AIpályázó portál'), greet, stampLine()) + freshness() + profileCallout();
+    var h = head(esc(S.profile && S.profile.company ? S.profile.company : 'Pályázati Értesítő portál'), greet, stampLine()) + freshness() + profileCallout();
     h += '<div class="figures" style="margin-bottom:var(--s5)">' +
       '<div class="figure"><div class="v num">' + S.feed.length + '</div><div class="k">nyitott felhívás</div></div>' +
       // 0 "fits well" is a dead end: show the "worth a look" count instead, and say which it is.
@@ -391,7 +391,7 @@
     $('#needs-form').addEventListener('submit', function (e) { e.preventDefault(); S.list.q = ''; needsSearch($('#needs-q').value.trim()); });
   };
 
-  // needs finder: AI intent (signed-in) → categories/keywords; otherwise the local search
+  // needs finder: local keyword/synonym search in the browser (the server-side AI search was removed, audit M3)
   function summaryText(g) { var sm = S.summaries[g.id]; return sm && sm.sections ? sm.sections.map(function (x) { return (x.items || []).map(function (i) { return i.text; }).join(' '); }).join(' ') : ''; }
   // local needs search: keeps every hit that scores at least a fifth of the best one (no fixed top-N cut);
   // null when the query has no usable words, so the full list is shown in its normal order
@@ -403,22 +403,7 @@
   async function needsSearch(q) {
     S.list.needQ = q; S.list.page = 1;
     if (!q) { S.list.needIds = null; render(); return; }
-    var ids = null;
-    if (S.user) {
-      try {
-        var out = await aiCall('needs', { query: q, categories: Array.from(new Set(S.feed.map(function (g) { return g.cat; }))).slice(0, 40) });
-        if (out && (out.categories || out.keywords)) {
-          var cats = (out.categories || []).map(function (c) { return String(c).toLowerCase(); }), kws = (out.keywords || []).map(function (k) { return String(k).toLowerCase(); }).filter(function (k) { return k.length >= 3; });
-          ids = S.feed.map(function (g) {
-            var t = (g.title + ' ' + (g.note || '')).toLowerCase(), c = (g.cat || '').toLowerCase(), s = 0;
-            if (cats.some(function (x) { return c && (x === c || c.indexOf(x) >= 0 || x.indexOf(c) >= 0); })) s += 12;
-            kws.forEach(function (k) { if (t.indexOf(k) >= 0) s += 4; });
-            return s > 0 ? { id: g.id, s: s + rank(g) / 400 } : null;
-          }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).slice(0, 40).map(function (x) { return x.id; });
-        }
-      } catch (e) {}
-    }
-    if (!ids || !ids.length) ids = needsLocal(q);
+    var ids = needsLocal(q);
     S.list.needIds = ids; S.list.sort = 'fit';
     track('needs-search');
     render();
@@ -521,7 +506,7 @@
     h += '<section class="card"><h2>Cégprofil</h2>' + (hasProfile() ? '<table class="facts">' + [['Cégnév', p.company], ['Tevékenység', (p.industries || []).map(function (c) { return industryLabel(c); }).join(', ')], ['Létszám', empLabel(p.employees)], ['Régió', p.site_region], ['TEÁOR', p.teaor], ['Lezárt üzleti évek', p.years_operating]].map(function (r) { return '<tr><th>' + r[0] + '</th><td>' + esc(r[1] || '—') + '</td></tr>'; }).join('') + '</table>' : '<p class="muted">Még nincs cégprofil.</p>') + '<p style="margin-top:var(--s4);display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-primary" href="onboarding.html">' + (hasProfile() ? 'Profil szerkesztése' : 'Cégprofil megadása') + '</a>' + (hasProfile() ? '<a class="btn btn-ghost" href="adatlap.html">Részletes adatlap' + (window.AIPElig ? ' (' + AIPElig.completeness(p.elig || {}).pct + '%)' : '') + '</a>' : '') + '</p></section>';
     if (S.user) {
       h += '<section class="card"><h2>Értesítések</h2><p class="muted small">A leveleket ide küldjük: <b>' + esc(S.user.email) + '</b></p>' +
-        '<label class="toggle"><input type="checkbox" id="n-weekly"><span><b>Heti összefoglaló</b><span>Új, Önnek illő felhívások és közelgő határidők.</span></span></label>' +
+        '<label class="toggle"><input type="checkbox" id="n-weekly"><span><b>Heti összefoglaló</b><span>Hetente egyszer az új, Önnek illő felhívások.</span></span></label>' +
         '<div class="field" style="margin:4px 0 8px 34px;max-width:240px"><label for="n-freq" class="visually-hidden">Gyakoriság</label><select id="n-freq"><option value="heti">Hetente</option><option value="kétheti">Kéthetente</option><option value="havi">Havonta</option></select></div>' +
         '<label class="toggle"><input type="checkbox" id="n-instant"><span><b>Azonnali értesítés</b><span>Ha új, jól illeszkedő felhívás jelenik meg, vagy egy mentett felhívás keretének 80%-a elfogyott. Legfeljebb napi egy levél.</span></span></label>' +
         '<p class="small" id="n-msg" role="status" style="min-height:1.5em;margin:8px 0 0"></p></section>';
@@ -630,7 +615,7 @@
       '<div class="row2"><div class="field"><label for="ld-email">E-mail <span style="color:var(--danger)">*</span></label><input id="ld-email" type="email" autocomplete="email" value="' + esc((S.user && S.user.email) || p.email || '') + '"></div>' +
       '<div class="field"><label for="ld-phone">Telefon <span style="color:var(--danger)">*</span></label><input id="ld-phone" type="tel" inputmode="tel" placeholder="+36 30 123 4567" autocomplete="tel" value="' + esc(p.phone || '') + '"></div></div>' +
       '<div class="field"><label for="ld-msg">Röviden a tervezett projektről <span class="muted">(nem kötelező)</span></label><textarea id="ld-msg" maxlength="2000" placeholder="Pl. új gyártósor, kb. 40 M Ft, jövő tavasszal indulna.">' + esc(p.notes || '') + '</textarea></div>' +
-      '<label class="check" style="margin-bottom:var(--s4)"><input type="checkbox" id="ld-consent"><span>Hozzájárulok, hogy az AIpályázó a fenti adataimat és a jogosultsági ellenőrzés eredményét továbbítsa a pályázatíró partnernek a kapcsolatfelvétel céljából. <a href="adatvedelem.html" target="_blank" rel="noopener">Részletek</a></span></label>' +
+      '<label class="check" style="margin-bottom:var(--s4)"><input type="checkbox" id="ld-consent"><span>Hozzájárulok, hogy a Pályázati Értesítő a fenti adataimat és a jogosultsági ellenőrzés eredményét továbbítsa a pályázatíró partnernek a kapcsolatfelvétel céljából. <a href="adatvedelem.html" target="_blank" rel="noopener">Részletek</a></span></label>' +
       '<div id="ts-box" style="margin-bottom:var(--s3)"></div>' +
       '<p class="form-error" id="ld-err" role="alert" hidden></p>' +
       '<button class="btn btn-primary" type="submit" id="ld-btn">Konzultációt kérek</button></form></section>';
@@ -682,8 +667,8 @@
       : status === 403 ? 'A robotszűrő nem engedte át a kérést. Kérjük, próbálja újra.'
       : status === 400 ? 'Kérjük, ellenőrizze a megadott adatokat' + (res && res.field ? ' (' + esc(({ name: 'név', email: 'e-mail-cím', phone: 'telefonszám', company: 'cégnév', message: 'üzenet', consent: 'hozzájárulás', grantId: 'felhívás' })[res.field] || 'űrlap') + ')' : '') + '.'
       : 'A kérést most nem sikerült elküldeni.';
-    var mail = 'mailto:info@aipalyazo.hu?subject=' + encodeURIComponent('Konzultációs kérés: ' + g.title) + '&body=' + encodeURIComponent('Név: ' + name + '\nE-mail: ' + email + '\nTelefon: ' + phone + '\nFelhívás: ' + g.title + ' (' + (g.code || g.id) + ')');
-    err.innerHTML = esc(msg) + ' Írhat nekünk közvetlenül is: <a href="' + esc(mail) + '">info@aipalyazo.hu</a>';
+    var mail = 'mailto:info@szrsystems.hu?subject=' + encodeURIComponent('Konzultációs kérés: ' + g.title) + '&body=' + encodeURIComponent('Név: ' + name + '\nE-mail: ' + email + '\nTelefon: ' + phone + '\nFelhívás: ' + g.title + ' (' + (g.code || g.id) + ')');
+    err.innerHTML = esc(msg) + ' Írhat nekünk közvetlenül is: <a href="' + esc(mail) + '">info@szrsystems.hu</a>';
     err.hidden = false;
     if (window.turnstile && CFG.turnstileSiteKey) try { window.turnstile.reset('#ts-box'); tsToken = ''; } catch (e) {}
   }
@@ -693,13 +678,13 @@
   function icsFold(line) { var out = []; while (line.length > 73) { out.push(line.slice(0, 73)); line = ' ' + line.slice(73); } out.push(line); return out.join('\r\n'); }
   function downloadICS(list, filename) {
     var stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
-    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//AIpalyazo//Hataridok//HU', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:AIpályázó határidők'], n = 0;
+    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//PalyazatiErtesito//Hataridok//HU', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:Pályázati Értesítő határidők'], n = 0;
     list.forEach(function (g) {
       if (!isDate(g.deadline)) return;
       var next = new Date(g.deadline + 'T12:00:00Z'); next.setUTCDate(next.getUTCDate() + 1);
-      var link = 'https://aipalyazo.hu/aipalyazo/portal.html?grant=' + encodeURIComponent(g.id);
+      var link = 'https://palyazati-ertesito.hu/portal.html?grant=' + encodeURIComponent(g.id);
       L.push('BEGIN:VEVENT', 'UID:' + String(g.id).replace(/[^A-Za-z0-9._-]/g, '_') + '@aipalyazo.hu', 'DTSTAMP:' + stamp, 'DTSTART;VALUE=DATE:' + g.deadline.replace(/-/g, ''), 'DTEND;VALUE=DATE:' + next.toISOString().slice(0, 10).replace(/-/g, ''),
-        'SUMMARY:' + icsEscape('Pályázati határidő: ' + g.title), 'DESCRIPTION:' + icsEscape((g.amount ? 'Összeg: ' + g.amount + '\n' : '') + 'Hivatalos oldal: ' + (safeUrl(g.url) || '—') + '\nAIpályázó: ' + link + '\nA határidőt mindig ellenőrizze a hivatalos kiírásban.'), 'URL:' + link,
+        'SUMMARY:' + icsEscape('Pályázati határidő: ' + g.title), 'DESCRIPTION:' + icsEscape((g.amount ? 'Összeg: ' + g.amount + '\n' : '') + 'Hivatalos oldal: ' + (safeUrl(g.url) || '—') + '\nPályázati Értesítő: ' + link + '\nA határidőt mindig ellenőrizze a hivatalos kiírásban.'), 'URL:' + link,
         'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + icsEscape('2 hét múlva lejár: ' + g.title), 'TRIGGER:-P14D', 'END:VALARM', 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + icsEscape('3 nap múlva lejár: ' + g.title), 'TRIGGER:-P3D', 'END:VALARM', 'END:VEVENT');
       n++;
     });
@@ -772,32 +757,26 @@
     if (DEL.step === 1) return '<h2>Biztosan törölni szeretné?</h2><p>A törléssel véglegesen elveszik:</p><ul class="del-list"><li>a cégprofilja és a jogosultsági beállítások,</li><li>az összes mentett felhívás és naptár-link,</li><li>a heti összefoglaló és az azonnali értesítések,</li><li>a konzultációs kérései személyes adatai (anonimizáljuk).</li></ul>' +
       '<div class="notice info" style="margin:var(--s4) 0">Csak a leveleket kapcsolná ki? Ezt az <b>Értesítések</b> résznél egy kattintással megteheti, a fiók törlése nélkül.</div>' +
       '<div class="row"><button class="btn btn-ghost" type="button" data-act="del-cancel">Mégsem</button><button class="btn btn-ghost" type="button" data-act="del-2" style="color:var(--danger);border-color:var(--danger)">Tovább a törléshez</button></div>';
-    return '<h2>Végleges törlés megerősítése</h2><p class="muted">Ez nem visszavonható. A folytatáshoz töltse ki mindhárom mezőt.</p>' +
-      '<div class="field"><label for="del-reason">Miért törli a fiókját?</label><select id="del-reason"><option value="">Válasszon…</option><option>Nem találtam megfelelő pályázatot</option><option>Túl sok e-mailt kaptam</option><option>Más szolgáltatást használok</option><option>Adatvédelmi okból</option><option>Egyéb</option></select></div>' +
-      '<div class="field"><label for="del-email">Írja be a fiókja e-mail-címét' + (email ? ' (' + esc(email) + ')' : '') + '</label><input id="del-email" type="email" autocomplete="off"></div>' +
-      '<div class="field"><label for="del-word">Írja be nagybetűvel: <b>TÖRLÉS</b></label><input id="del-word" type="text" autocomplete="off" autocapitalize="characters"></div>' +
-      '<label class="check" style="margin-bottom:var(--s4)"><input type="checkbox" id="del-ok"><span>Megértettem, hogy a fiókom és az adataim véglegesen törlődnek, és ez nem vonható vissza.</span></label>' +
+    // One typed confirmation is enough (audit M8): no countdown, no extra word, reason optional.
+    return '<h2>Végleges törlés megerősítése</h2><p class="muted">Ez nem visszavonható. A folytatáshoz írja be a fiókja e-mail-címét.</p>' +
+      '<div class="field"><label for="del-email">A fiókja e-mail-címe' + (email ? ' (' + esc(email) + ')' : '') + '</label><input id="del-email" type="email" autocomplete="off"></div>' +
+      '<div class="field"><label for="del-reason">Miért törli a fiókját? <span class="muted">(nem kötelező)</span></label><select id="del-reason"><option value="">Válasszon…</option><option>Nem találtam megfelelő pályázatot</option><option>Túl sok e-mailt kaptam</option><option>Más szolgáltatást használok</option><option>Adatvédelmi okból</option><option>Egyéb</option></select></div>' +
       '<div class="row"><button class="btn btn-ghost" type="button" data-act="del-cancel">Mégsem</button><button class="btn btn-danger" type="button" data-act="delete-account" id="del-go" disabled>Fiók végleges törlése</button></div><p class="small" id="del-msg" role="alert" style="margin-top:8px"></p>';
   }
   function delRender() { var c = $('#del-card'); if (c) c.innerHTML = delCard(); if (DEL.step === 2) delWire(); }
   function delValid() {
     var email = ((S.user && S.user.email) || '').toLowerCase();
-    return $('#del-reason').value && $('#del-email').value.trim().toLowerCase() === email && $('#del-word').value.trim() === 'TÖRLÉS' && $('#del-ok').checked;
+    return !!email && $('#del-email').value.trim().toLowerCase() === email;
   }
   function delWire() {
-    var go = $('#del-go'), wait = 0;
-    var check = function () {
-      clearInterval(DEL.timer);
-      if (!delValid()) { go.disabled = true; go.textContent = 'Fiók végleges törlése'; return; }
-      wait = 10; go.disabled = true; go.textContent = 'Várjon ' + wait + ' mp…';
-      DEL.timer = setInterval(function () { wait--; if (!delValid()) return check(); if (wait <= 0) { clearInterval(DEL.timer); go.disabled = false; go.textContent = 'Fiók végleges törlése'; } else go.textContent = 'Várjon ' + wait + ' mp…'; }, 1000);
-    };
-    ['#del-reason', '#del-email', '#del-word', '#del-ok'].forEach(function (sel) { $(sel).addEventListener('input', check); $(sel).addEventListener('change', check); });
+    var go = $('#del-go');
+    var check = function () { go.disabled = !delValid(); };
+    $('#del-email').addEventListener('input', check);
+    $('#del-email').addEventListener('change', check);
   }
   async function deleteAccount() {
     var msg = $('#del-msg');
-    if (!delValid()) { msg.textContent = 'Töltse ki mindhárom mezőt.'; return; }
-    if (!confirm('Utolsó lépés: a fiókja és minden adata most véglegesen törlődik. Folytatja?')) return;
+    if (!delValid()) { msg.textContent = 'Írja be a fiókja e-mail-címét.'; return; }
     msg.textContent = 'Törlés folyamatban…'; $('#del-go').disabled = true;
     var res = null, status = 0;
     try {
@@ -809,10 +788,10 @@
       msg.textContent = 'Fiók véglegesen törölve.';
       setTimeout(signOut, 1200);
     } else if (status === 500 && res && res.dataDeleted) {
-      msg.textContent = 'Személyes adatait töröltük, de a bejelentkezési fiók törlése nem sikerült. Kérjük, próbálja újra később, vagy írjon az info@aipalyazo.hu címre.';
+      msg.textContent = 'Személyes adatait töröltük, de a bejelentkezési fiók törlése nem sikerült. Kérjük, próbálja újra később, vagy írjon az info@szrsystems.hu címre.';
     } else {
       $('#del-go').disabled = false;
-      msg.textContent = 'A fiók törlése nem sikerült, adatai nem törlődtek. Kérjük, próbálja újra, vagy írjon az info@aipalyazo.hu címre.';
+      msg.textContent = 'A fiók törlése nem sikerült, adatai nem törlődtek. Kérjük, próbálja újra, vagy írjon az info@szrsystems.hu címre.';
     }
   }
 

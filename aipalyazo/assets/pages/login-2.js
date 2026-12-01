@@ -10,7 +10,7 @@
   });
   document.getElementById('google-btn').addEventListener('click', async function () {
     try {
-      var r = await withClient(function (c) { return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname.replace(/login\.html$/, 'portal.html'), queryParams: { prompt: 'select_account' } } }); });
+      var r = await withClient(function (c) { return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname.replace(/login(\.html)?$/, 'portal.html'), queryParams: { prompt: 'select_account' } } }); });
       if (r.error) throw r.error;
     } catch (e) { show('error-msg', 'A Google-belépés nem sikerült. Kérjük, próbálja újra, vagy lépjen be e-mail-címmel.'); }
   });
@@ -19,7 +19,7 @@
     var email = document.getElementById('email').value.trim().toLowerCase();
     if (!email) { show('error-msg', 'Írja be az e-mail-címét, majd kattintson újra az „Elfelejtette a jelszavát?” linkre.'); document.getElementById('email').focus(); return; }
     try {
-      var r = await withClient(function (c) { return c.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname.replace(/login\.html$/, 'reset-password.html') }); });
+      var r = await withClient(function (c) { return c.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname.replace(/login(\.html)?$/, 'reset-password.html') }); });
       if (r.error) throw r.error;
       show('error-msg', 'Ha ezzel a címmel van fiók, elküldtük a jelszó-visszaállító levelet a(z) ' + email + ' címre.', 'ok');
     } catch (e) { show('error-msg', 'A levelet most nem sikerült elküldeni. Kérjük, próbálja újra néhány perc múlva.'); }
@@ -33,7 +33,7 @@
       var r = await withClient(function (c) { return c.auth.signInWithPassword({ email: email, password: pw }); });
       if (!r.error && r.data.session) {
         var del = await window.gp.checkDeletedAccount();
-        if (del.deleted) { await window.gp.client.auth.signOut({ scope: 'local' }); show('error-msg', 'Ez a fiók törölve lett. Új fiókhoz regisztráljon másik e-mail-címmel, vagy írjon az info@aipalyazo.hu címre.'); }
+        if (del.deleted) { await window.gp.client.auth.signOut({ scope: 'local' }); show('error-msg', 'Ez a fiók törölve lett. Új fiókhoz regisztráljon másik e-mail-címmel, vagy írjon az info@szrsystems.hu címre.'); }
         else { location.replace('portal.html'); return; }
       } else {
         var m = r.error && r.error.message || '';

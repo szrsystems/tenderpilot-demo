@@ -1,5 +1,5 @@
 // =========================================================================
-// AIpályázó — Supabase client (browser, public)
+// Pályázati Értesítő — Supabase client (browser, public)
 // =========================================================================
 // The anon key embedded here is SAFE to publish. RLS policies on the
 // database enforce per-row access. NEVER paste the service_role key here.
@@ -8,22 +8,38 @@
 const SUPABASE_URL = 'https://kacnvchwfwvpkkyhyupb.supabase.co';
 const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImthY252Y2h3Znd2cGtreWh5dXBiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA1NzQwNDEsImV4cCI6MjA5NjE1MDA0MX0.ajkwWvyPP-ENAnOXmokvBQ-1PP0So-qoZg4DJmsPob0';
 
-// Load the supabase-js client from CDN — single global `supabase` object.
-// We attach our configured client as `window.gp` (AIpályázó namespace).
+// supabase-js is served from this site (lib/vendor/, the official npm build of
+// @supabase/supabase-js 2.45.0) instead of a CDN: no third party sees the
+// visitor's IP and a CDN change can no longer break sign-in (audit M1).
+const GP_SELF = (document.currentScript && document.currentScript.src) || location.href;
+const GP_LOAD_TIMEOUT_MS = 8000;
 async function ensureSupabase() {
     if (window.supabase) return window.supabase;
     return new Promise((resolve, reject) => {
         const s = document.createElement('script');
-        s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.min.js';
-        // Subresource Integrity: pin the exact byte content of the CDN file so a
-        // compromised/altered CDN response can't inject code. Hash is for the
-        // pinned @2.45.0 UMD build — recompute if the version above changes.
-        s.integrity = 'sha384-NNePyabYRaJyedI6EQAY7SV5Z8/0sQkuQ5WVfhKm0H+j0KSugkI2ZMNzw/QtzAWz';
-        s.crossOrigin = 'anonymous';
-        s.onload = () => resolve(window.supabase);
-        s.onerror = () => reject(new Error('Failed to load Supabase SDK'));
+        s.src = new URL('vendor/supabase-js-2.45.0.js', GP_SELF).href;
+        const timer = setTimeout(() => reject(new Error('Supabase SDK timeout')), GP_LOAD_TIMEOUT_MS);
+        s.onload = () => { clearTimeout(timer); window.supabase ? resolve(window.supabase) : reject(new Error('Supabase SDK missing')); };
+        s.onerror = () => { clearTimeout(timer); reject(new Error('Failed to load Supabase SDK')); };
         document.head.appendChild(s);
     });
+}
+
+// If the sign-in library cannot start, say so instead of leaving a button on
+// "Belépés…" for ever: re-enable busy buttons and show one plain message.
+function gpShowUnavailable() {
+    try {
+        document.querySelectorAll('button[disabled]').forEach((b) => {
+            b.disabled = false;
+            if (/…$/.test(b.textContent)) b.textContent = b.getAttribute('data-label') || b.textContent.replace(/…$/, '');
+        });
+        if (document.getElementById('gp-unavailable')) return;
+        const n = document.createElement('p');
+        n.id = 'gp-unavailable'; n.className = 'notice warn'; n.setAttribute('role', 'alert');
+        n.textContent = 'A belépés most nem érhető el. Frissítse az oldalt, vagy próbálja meg később.';
+        const main = document.querySelector('main') || document.body;
+        main.insertBefore(n, main.firstChild);
+    } catch (e) {}
 }
 
 // Sign-out guard — if the URL has ?signed_out=1, NUKE every possible auth
@@ -60,7 +76,9 @@ if (_signedOutFlag) {
 
 // Initialise the client and expose helpers on window.gp.
 (async function init() {
-    const supa = await ensureSupabase();
+    let supa;
+    try { supa = await ensureSupabase(); }
+    catch (e) { window.gpUnavailable = true; window.dispatchEvent(new CustomEvent('gp-failed')); gpShowUnavailable(); document.addEventListener('click', (ev) => { if (ev.target.closest && ev.target.closest('button')) setTimeout(gpShowUnavailable, 50); }, true); return; }
     const client = supa.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
         auth: {
             persistSession: true,
@@ -80,7 +98,7 @@ if (_signedOutFlag) {
     }
 
     // Helper: get tier of current user. Returns 'anonymous' | 'pro'.
-    // AIpályázó is fully free: every signed-in user has full ('pro') access.
+    // Pályázati Értesítő is fully free: every signed-in user has full ('pro') access.
     // (The old paid 'basic' vs 'pro' split + Paddle billing was removed.)
     async function getTier() {
         const { data: { user } } = await client.auth.getUser();

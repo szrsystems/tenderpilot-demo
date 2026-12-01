@@ -1,5 +1,5 @@
 // =========================================================================
-// AIpályázó — instant-alerts Edge Function (opt-in, daily)
+// Pályázati Értesítő — instant-alerts Edge Function (opt-in, daily)
 // =========================================================================
 // Called by the daily GitHub job right after the feed is rebuilt, with the
 // new feed and its change list in the body (no race with site deploys):
@@ -24,10 +24,10 @@ const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
 const SERVICE_ROLE = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 const RESEND_API_KEY = Deno.env.get('RESEND_API_KEY') ?? '';
 const CRON_SECRET = Deno.env.get('CRON_SECRET') ?? '';
-const PORTAL = 'https://aipalyazo.hu/aipalyazo/portal.html';
-const UNSUB_PAGE = 'https://aipalyazo.hu/aipalyazo/leiratkozas.html';
+const PORTAL = 'https://palyazati-ertesito.hu/portal.html';
+const UNSUB_PAGE = 'https://palyazati-ertesito.hu/leiratkozas.html';
 const UNSUB_API = `${SUPABASE_URL}/functions/v1/unsubscribe`;
-const FROM = 'AIpályázó <noreply@aipalyazo.hu>';
+const FROM = 'Pályázati Értesítő <noreply@palyazati-ertesito.hu>';
 const MIN_SCORE = 75; // = the portal's "Érdemes pályázni" verdict — instant mails must be strong fits only
 
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] as string));

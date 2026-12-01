@@ -4,22 +4,24 @@ import { assert, assertEquals, assertMatch, assertStringIncludes, memMailer, mem
 import { verifyStatusToken } from '../_shared/lead-token.ts';
 
 const GRANT = { id: 'pg-GINOP_PLUSZ-1.2.3-24', title: 'Hivatalos cím <b>', code: 'GINOP_PLUSZ-1.2.3-24', deadline: '2026-12-31', url: 'https://palyazat.gov.hu/x' };
-const ENV = { LEAD_NOTIFY_TO: 'op@aipalyazo.hu, dft@example.hu', LEAD_STATUS_SECRET: 'sekret', LEAD_SALT: 'salt', RESEND_API_KEY: 're_x' };
+const ENV = { LEAD_NOTIFY_TO: 'op@aipalyazo.hu, dft@example.hu', LEAD_STATUS_SECRET: 'sekret', LEAD_SALT: 'salt', RESEND_API_KEY: 're_x', TURNSTILE_SECRET: 'ts' };
+// Turnstile always answers "passed" unless a test passes its own fetch.
+const passCaptcha = (async () => new Response(JSON.stringify({ success: true, hostname: 'palyazati-ertesito.hu' }), { status: 200 })) as typeof fetch;
 
 const body = (o: Record<string, unknown> = {}) => ({
   grantId: GRANT.id, grantTitle: 'Kliens cím', name: 'Kiss Anna', email: 'Anna@Example.com', phone: '+36 30 123 4567',
-  company: 'Anna Kft.', message: 'Érdekel <script>alert(1)</script>', consent: true,
+  company: 'Anna Kft.', message: 'Érdekel <script>alert(1)</script>', consent: true, turnstileToken: 'tok',
   match: { score: 82, verdict: 'APPLY', checks: [{ key: 'size', status: 'ok', reason: 'Pályázhat kisvállalkozásként.', label: 'Cégméret' }, { key: 'region', status: 'fail', reason: 'Nem jogosult' }, { key: 'basics', status: 'unknown', reason: 'Ellenőrizendő' }], profile: { company: 'Anna Kft.', employees: '10-49', site_region: 'Észak-Alföld', teaor: '6201', years_operating: '3-5', evil: 'x' } },
   ...o,
 });
 const req = (o: unknown, headers: Record<string, string> = {}) => new Request('http://x/lead-submit', {
-  method: 'POST', headers: { 'content-type': 'application/json', origin: 'https://aipalyazo.hu', 'x-forwarded-for': '203.0.113.9, 10.0.0.1', ...headers },
+  method: 'POST', headers: { 'content-type': 'application/json', origin: 'https://palyazati-ertesito.hu', 'x-forwarded-for': '203.0.113.9, 10.0.0.1', ...headers },
   body: typeof o === 'string' ? o : JSON.stringify(o),
 });
 function setup(env: Record<string, string | undefined> = ENV, feed = staticFeed([GRANT])) {
   const store = memStore();
   const mailer = memMailer();
-  const deps = { env, store, mailer, grants: feed, getUserId: async (t: string) => (t === 'user-jwt' ? 'u-1' : null) };
+  const deps = { env, store, mailer, grants: feed, fetch: passCaptcha, getUserId: async (t: string) => (t === 'user-jwt' ? 'u-1' : null) };
   return { store, mailer, deps };
 }
 
@@ -27,7 +29,7 @@ Deno.test('stores the lead, notifies partner + requester, returns ref', async ()
   const { store, mailer, deps } = setup();
   const r = await handler(req(body(), { authorization: 'Bearer user-jwt' }), deps);
   assertEquals(r.status, 200);
-  assertEquals(r.headers.get('access-control-allow-origin'), 'https://aipalyazo.hu');
+  assertEquals(r.headers.get('access-control-allow-origin'), 'https://palyazati-ertesito.hu');
   const j = await r.json();
   assertEquals(j.ok, true);
   assertMatch(j.ref, /^L-[A-Z2-7]{6}$/);
@@ -46,7 +48,7 @@ Deno.test('stores the lead, notifies partner + requester, returns ref', async ()
   const [partner, confirm] = mailer.sent;
   assertEquals(partner.to, ['op@aipalyazo.hu', 'dft@example.hu']);
   assertEquals(partner.replyTo, 'anna@example.com');
-  assertEquals(partner.subject, `[AIpályázó lead ${j.ref}] ${GRANT.title}`);
+  assertEquals(partner.subject, `[Pályázati Értesítő lead ${j.ref}] ${GRANT.title}`);
   assertStringIncludes(partner.html, '&lt;script&gt;');
   assert(!partner.html.includes('<script>'), 'escaped');
   assertStringIncludes(partner.html, 'Hivatalos cím &lt;b&gt;');
@@ -191,7 +193,7 @@ Deno.test('rate limits: per e-mail per day, per IP per hour', async () => {
   }
 });
 
-Deno.test('turnstile: enforced only when TURNSTILE_SECRET is set, fails closed', async () => {
+Deno.test('turnstile: always enforced, fails closed; no secret → the form refuses (audit M19)', async () => {
   const calls: string[] = [];
   const fakeFetch = (ok: boolean | 'throw') => (async (_u: string | URL | Request, init?: RequestInit) => {
     calls.push(String((init?.body as URLSearchParams)?.get('response')));
@@ -210,14 +212,16 @@ Deno.test('turnstile: enforced only when TURNSTILE_SECRET is set, fails closed',
     const { deps: d2 } = setup({ ...ENV, TURNSTILE_SECRET: 'ts' });
     assertEquals((await handler(req(body({ turnstileToken: 'tok' })), { ...d2, fetch: hostFetch(h) })).status, status, h);
   }
-  const { deps } = setup();
-  assertEquals((await handler(req(body()), { ...deps, fetch: fakeFetch(false) })).status, 200, 'no secret → no captcha');
+  const { deps } = setup({ ...ENV, TURNSTILE_SECRET: undefined });
+  const r = await handler(req(body()), { ...deps, fetch: fakeFetch(true) });
+  assertEquals(r.status, 503, 'no secret → refused');
+  assertEquals(await r.json(), { error: 'not_configured' });
 });
 
 Deno.test('partner mail failure: lead kept, error recorded, not marked notified', async () => {
   const store = memStore();
   const mailer = memMailer({ failFor: (m) => m.to.includes('op@aipalyazo.hu') });
-  const r = await handler(req(body()), { env: ENV, store, mailer, grants: staticFeed([GRANT]) });
+  const r = await handler(req(body()), { env: ENV, store, mailer, grants: staticFeed([GRANT]), fetch: passCaptcha });
   assertEquals(r.status, 200);
   const row = store.rows[0];
   assertEquals(row.notified_at, null);
@@ -227,10 +231,10 @@ Deno.test('partner mail failure: lead kept, error recorded, not marked notified'
   assertEquals(mailer.sent.length, 1, 'confirmation still sent');
 });
 
-Deno.test('no LEAD_NOTIFY_TO → the lead goes to info@aipalyazo.hu', async () => {
+Deno.test('no LEAD_NOTIFY_TO → the lead goes to info@szrsystems.hu', async () => {
   const { store, mailer, deps } = setup({ ...ENV, LEAD_NOTIFY_TO: undefined });
   assertEquals((await handler(req(body()), deps)).status, 200);
-  assert(mailer.sent.some((m: any) => JSON.stringify(m.to).includes('info@aipalyazo.hu')));
+  assert(mailer.sent.some((m: any) => JSON.stringify(m.to).includes('info@szrsystems.hu')));
   assert(store.rows[0].notified_at);
 });
 
@@ -251,7 +255,7 @@ Deno.test('server errors never leak internals', async () => {
 Deno.test('CORS: unknown origin gets the default allow-origin, OPTIONS ok', async () => {
   const { deps } = setup();
   const r = await handler(new Request('http://x', { method: 'OPTIONS', headers: { origin: 'https://evil.example' } }), deps);
-  assertEquals(r.headers.get('access-control-allow-origin'), 'https://aipalyazo.hu');
+  assertEquals(r.headers.get('access-control-allow-origin'), 'https://palyazati-ertesito.hu');
 });
 
 Deno.test('campaign tags: stored on the lead and shown to the partner; junk tags dropped, never blocking', async () => {

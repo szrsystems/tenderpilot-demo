@@ -1,12 +1,14 @@
-import { handler, isOverdue, workingDaysBetween } from './index.ts';
+import { dataProblems, handler, isOverdue, workingDaysBetween } from './index.ts';
 import { assert, assertEquals, assertStringIncludes, memMailer, memStore } from '../_shared/testing.ts';
 import type { LeadRow } from '../_shared/lead-store.ts';
 
 const ENV = { CRON_SECRET: 'cron', LEAD_NOTIFY_TO: 'op@aipalyazo.hu,dft@example.hu', LEAD_STATUS_SECRET: 's', RESEND_API_KEY: 're_x' };
 const MONDAY = new Date('2026-09-28T07:10:00Z');
 const TUESDAY = new Date('2026-09-29T07:10:00Z');
+// default: healthy grant data, so the retry/weekly tests never hit the network or get an extra alert mail
+const healthyMeta = (deps: any) => async () => ({ updatedAt: (deps?.now ? deps.now() : new Date()).toISOString(), counts: { total: 400 } });
 const call = (deps: Parameters<typeof handler>[1], body: unknown = {}, secret = 'cron') =>
-  handler(new Request('http://x/lead-digest', { method: 'POST', headers: { 'x-cron-secret': secret, 'content-type': 'application/json' }, body: JSON.stringify(body) }), deps);
+  handler(new Request('http://x/lead-digest', { method: 'POST', headers: { 'x-cron-secret': secret, 'content-type': 'application/json' }, body: JSON.stringify(body) }), { fetchMeta: healthyMeta(deps), ...deps });
 
 Deno.test('working days (Budapest calendar, Mon–Fri)', () => {
   const d = (s: string) => new Date(s);
@@ -58,11 +60,11 @@ Deno.test('retries unnotified leads once each, respects attempt cap, never re-se
   assertEquals(mailer.sent.length, 1);
 });
 
-Deno.test('no LEAD_NOTIFY_TO: the digest still goes to info@aipalyazo.hu', async () => {
+Deno.test('no LEAD_NOTIFY_TO: the digest still goes to info@szrsystems.hu', async () => {
   const store = memStore([{ created_at: '2026-09-28T06:00:00Z' }]);
   const mailer = memMailer();
   await (await call({ env: { ...ENV, LEAD_NOTIFY_TO: '' }, store, mailer, now: () => MONDAY, purge: async () => 0 })).json();
-  assert(mailer.sent.every((m: any) => JSON.stringify(m.to).includes('info@aipalyazo.hu')));
+  assert(mailer.sent.every((m: any) => JSON.stringify(m.to).includes('info@szrsystems.hu')));
 });
 
 Deno.test('Monday weekly summary: recent leads + flagged overdue with status links', async () => {
@@ -77,7 +79,7 @@ Deno.test('Monday weekly summary: recent leads + flagged overdue with status lin
   assertEquals(j.weekly, { sent: true, recent: 3, overdue: 1, undelivered: 1 });
   const m = mailer.sent.at(-1)!;
   assertEquals(m.to, ['op@aipalyazo.hu', 'dft@example.hu']);
-  assertEquals(m.subject, '[AIpályázó] Heti lead-összesítő — 3 új, 1 visszajelzésre vár');
+  assertEquals(m.subject, '[Pályázati Értesítő] Heti lead-összesítő — 3 új, 1 visszajelzésre vár');
   assertStringIncludes(m.html, 'Régi &lt;nyitott&gt;');
   assertStringIncludes(m.html, `lead-status.html?ref=${store.rows[0].lead_ref}&amp;s=contacted`);
   assert(!m.html.includes(`ref=${store.rows[1].lead_ref}&amp;`), 'fresh lead is not flagged');
@@ -91,4 +93,31 @@ Deno.test('weekly on demand ({weekly:true}) on a Tuesday; mail failure → 502',
   assertEquals(ok.weekly.sent, true);
   const r = await call({ env: ENV, store, mailer: memMailer({ failFor: () => true }), now: () => TUESDAY, purge: async () => 0 }, { weekly: true });
   assertEquals(r.status, 502);
+});
+
+Deno.test('data health: fresh data is ok, stale / failed sources / unreachable site alert the operator', async () => {
+  const now = new Date('2026-12-02T07:10:00Z');
+  assertEquals(dataProblems({ updatedAt: '2026-12-02T06:05:00Z', counts: { total: 400 } }, now), []);
+  assertEquals(dataProblems({ updatedAt: '2026-12-01T06:05:00Z', counts: { total: 400 } }, now), []); // 25 h: one refresh ago
+  assertEquals(dataProblems({ updatedAt: '2026-11-30T06:05:00Z', counts: { total: 400 } }, now).length, 1);
+  assertEquals(dataProblems({ updatedAt: '2026-12-02T06:05:00Z', apiFailed: true, counts: { total: 400 } }, now).length, 1);
+  assertEquals(dataProblems({}, now).length, 1);
+
+  const healthy = memMailer();
+  const r1 = await (await call({ env: ENV, store: memStore(), mailer: healthy, purge: async () => 0, now: () => TUESDAY, fetchMeta: async () => ({ updatedAt: TUESDAY.toISOString(), counts: { total: 400 } }) })).json();
+  assertEquals(r1.health, 'ok');
+  assert(!healthy.sent.some((m: any) => /FIGYELEM/.test(m.subject)));
+
+  const stale = memMailer();
+  const r2 = await (await call({ env: { ...ENV, OPS_ALERT_TO: 'me@example.hu' }, store: memStore(), mailer: stale, purge: async () => 0, now: () => TUESDAY, fetchMeta: async () => ({ updatedAt: '2026-09-26T06:00:00Z', counts: { total: 400 } }) })).json();
+  assertEquals(r2.health.length, 1);
+  const alert = stale.sent.find((m: any) => /FIGYELEM/.test(m.subject));
+  assert(alert);
+  assertStringIncludes(JSON.stringify(alert.to), 'me@example.hu');
+  assert(!JSON.stringify(alert.to).includes('dft@example.hu')); // the partner never gets ops alerts
+
+  const down = memMailer();
+  const r3 = await (await call({ env: ENV, store: memStore(), mailer: down, purge: async () => 0, now: () => TUESDAY, fetchMeta: async () => { throw new Error('HTTP 522'); } })).json();
+  assertStringIncludes(r3.health[0], 'nem érhető el');
+  assertStringIncludes(JSON.stringify(down.sent.find((m: any) => /FIGYELEM/.test(m.subject)).to), 'info@szrsystems.hu');
 });

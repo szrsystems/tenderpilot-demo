@@ -1,5 +1,5 @@
 /* =========================================================================
- * AIpályázó — grant ↔ company matching (shared by the portal and the
+ * Pályázati Értesítő — grant ↔ company matching (shared by the portal and the
  * weekly-digest e-mail; the copy in supabase/functions/_shared/match.js must
  * stay byte-identical — a test enforces it).
  *
@@ -63,7 +63,9 @@
   // Employee-count options of the profile form. '100+' is the old top option
   // (before 101–249 / 250+ existed): it can be a medium or a large company,
   // so its size tier is unknown.
-  var EMP_RANGE = { '1': [1, 1], '1-5': [2, 5], '6-10': [6, 10], '11-25': [11, 25], '26-50': [26, 50], '51-100': [51, 100], '101-249': [101, 249], '250+': [250, Infinity], '100+': [100, Infinity] };
+  // Stored values keep their old names; the labels say 6–9, 10–25, 26–49 and
+  // 50–100 fő so the EU size edges (10 and 50) fall correctly (audit M17).
+  var EMP_RANGE = { '1': [1, 1], '1-5': [2, 5], '6-10': [6, 9], '11-25': [10, 25], '26-50': [26, 49], '51-100': [50, 100], '101-249': [101, 249], '250+': [250, Infinity], '100+': [100, Infinity] };
   function sizeTier(emp) {
     if (['1', '1-5', '6-10'].indexOf(emp) >= 0) return 'micro';
     if (['11-25', '26-50'].indexOf(emp) >= 0) return 'small';
@@ -258,7 +260,8 @@
     // Linked / partner enterprises: the SME size is counted for the whole group.
     if (ok && exact) return r('ok', 'Pályázhat ' + TIER_LABEL[tier] + 'ként (' + p._tierBasis + ').');
     if (ok && p && p.group_member === 'igen' && !nagy) return r('unknown', 'Cégcsoport tagjaként a KKV-méretet a kapcsolt és partnervállalkozásokkal együtt kell számolni — ellenőrizze.');
-    return ok ? r('ok', 'Pályázhat ' + TIER_LABEL[tier] + 'ként.') : r('fail', TIER_LABEL[tier] + ' nem szerepel a jogosultak között.');
+    // Without the detailed sheet the size comes from headcount alone: say so.
+    return ok ? r('ok', 'Pályázhat ' + TIER_LABEL[tier] + 'ként (létszám alapján, becslés).') : r('fail', TIER_LABEL[tier] + ' nem szerepel a jogosultak között (létszám alapján).');
   }
 
   function checkRegion(g, p) {
