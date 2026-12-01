@@ -57,7 +57,7 @@
       - (m.group === 'consortium' && tier !== 'large' && tier !== 'mid' ? 10 : 0) + m.score;
   }
   // Profile employee-count option → label ('100+' is the old top option: ask to refine it).
-  var EMP_LABEL = { '1': '1 fő (csak a tulajdonos)', '1-5': '2–5 fő', '6-10': '6–10 fő', '11-25': '11–25 fő', '26-50': '26–50 fő', '51-100': '51–100 fő', '101-249': '101–249 fő', '250+': '250 fő felett', '100+': '100 fő felett — kérjük, pontosítsa' };
+  var EMP_LABEL = { '1': '1 fő (csak a tulajdonos)', '1-5': '2–5 fő', '6-10': '6–9 fő', '11-25': '10–25 fő', '26-50': '26–49 fő', '51-100': '50–100 fő', '101-249': '101–249 fő', '250+': '250 fő felett', '100+': '100 fő felett — kérjük, pontosítsa' };
   function empLabel(v) { return v ? (EMP_LABEL[v] || v) : ''; }
   function byId(id) { for (var i = 0; i < S.feed.length; i++) if (S.feed[i].id === id) return S.feed[i]; return null; }
   function publicUrl(g) { return S.slugs[g.id] ? 'palyazat/' + encodeURIComponent(S.slugs[g.id]) + '.html' : ''; }
@@ -521,7 +521,7 @@
     h += '<section class="card"><h2>Cégprofil</h2>' + (hasProfile() ? '<table class="facts">' + [['Cégnév', p.company], ['Tevékenység', (p.industries || []).map(function (c) { return industryLabel(c); }).join(', ')], ['Létszám', empLabel(p.employees)], ['Régió', p.site_region], ['TEÁOR', p.teaor], ['Lezárt üzleti évek', p.years_operating]].map(function (r) { return '<tr><th>' + r[0] + '</th><td>' + esc(r[1] || '—') + '</td></tr>'; }).join('') + '</table>' : '<p class="muted">Még nincs cégprofil.</p>') + '<p style="margin-top:var(--s4);display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-primary" href="onboarding.html">' + (hasProfile() ? 'Profil szerkesztése' : 'Cégprofil megadása') + '</a>' + (hasProfile() ? '<a class="btn btn-ghost" href="adatlap.html">Részletes adatlap' + (window.AIPElig ? ' (' + AIPElig.completeness(p.elig || {}).pct + '%)' : '') + '</a>' : '') + '</p></section>';
     if (S.user) {
       h += '<section class="card"><h2>Értesítések</h2><p class="muted small">A leveleket ide küldjük: <b>' + esc(S.user.email) + '</b></p>' +
-        '<label class="toggle"><input type="checkbox" id="n-weekly"><span><b>Heti összefoglaló</b><span>Új, Önnek illő felhívások és közelgő határidők.</span></span></label>' +
+        '<label class="toggle"><input type="checkbox" id="n-weekly"><span><b>Heti összefoglaló</b><span>Hetente egyszer az új, Önnek illő felhívások.</span></span></label>' +
         '<div class="field" style="margin:4px 0 8px 34px;max-width:240px"><label for="n-freq" class="visually-hidden">Gyakoriság</label><select id="n-freq"><option value="heti">Hetente</option><option value="kétheti">Kéthetente</option><option value="havi">Havonta</option></select></div>' +
         '<label class="toggle"><input type="checkbox" id="n-instant"><span><b>Azonnali értesítés</b><span>Ha új, jól illeszkedő felhívás jelenik meg, vagy egy mentett felhívás keretének 80%-a elfogyott. Legfeljebb napi egy levél.</span></span></label>' +
         '<p class="small" id="n-msg" role="status" style="min-height:1.5em;margin:8px 0 0"></p></section>';
@@ -772,32 +772,26 @@
     if (DEL.step === 1) return '<h2>Biztosan törölni szeretné?</h2><p>A törléssel véglegesen elveszik:</p><ul class="del-list"><li>a cégprofilja és a jogosultsági beállítások,</li><li>az összes mentett felhívás és naptár-link,</li><li>a heti összefoglaló és az azonnali értesítések,</li><li>a konzultációs kérései személyes adatai (anonimizáljuk).</li></ul>' +
       '<div class="notice info" style="margin:var(--s4) 0">Csak a leveleket kapcsolná ki? Ezt az <b>Értesítések</b> résznél egy kattintással megteheti, a fiók törlése nélkül.</div>' +
       '<div class="row"><button class="btn btn-ghost" type="button" data-act="del-cancel">Mégsem</button><button class="btn btn-ghost" type="button" data-act="del-2" style="color:var(--danger);border-color:var(--danger)">Tovább a törléshez</button></div>';
-    return '<h2>Végleges törlés megerősítése</h2><p class="muted">Ez nem visszavonható. A folytatáshoz töltse ki mindhárom mezőt.</p>' +
-      '<div class="field"><label for="del-reason">Miért törli a fiókját?</label><select id="del-reason"><option value="">Válasszon…</option><option>Nem találtam megfelelő pályázatot</option><option>Túl sok e-mailt kaptam</option><option>Más szolgáltatást használok</option><option>Adatvédelmi okból</option><option>Egyéb</option></select></div>' +
-      '<div class="field"><label for="del-email">Írja be a fiókja e-mail-címét' + (email ? ' (' + esc(email) + ')' : '') + '</label><input id="del-email" type="email" autocomplete="off"></div>' +
-      '<div class="field"><label for="del-word">Írja be nagybetűvel: <b>TÖRLÉS</b></label><input id="del-word" type="text" autocomplete="off" autocapitalize="characters"></div>' +
-      '<label class="check" style="margin-bottom:var(--s4)"><input type="checkbox" id="del-ok"><span>Megértettem, hogy a fiókom és az adataim véglegesen törlődnek, és ez nem vonható vissza.</span></label>' +
+    // One typed confirmation is enough (audit M8): no countdown, no extra word, reason optional.
+    return '<h2>Végleges törlés megerősítése</h2><p class="muted">Ez nem visszavonható. A folytatáshoz írja be a fiókja e-mail-címét.</p>' +
+      '<div class="field"><label for="del-email">A fiókja e-mail-címe' + (email ? ' (' + esc(email) + ')' : '') + '</label><input id="del-email" type="email" autocomplete="off"></div>' +
+      '<div class="field"><label for="del-reason">Miért törli a fiókját? <span class="muted">(nem kötelező)</span></label><select id="del-reason"><option value="">Válasszon…</option><option>Nem találtam megfelelő pályázatot</option><option>Túl sok e-mailt kaptam</option><option>Más szolgáltatást használok</option><option>Adatvédelmi okból</option><option>Egyéb</option></select></div>' +
       '<div class="row"><button class="btn btn-ghost" type="button" data-act="del-cancel">Mégsem</button><button class="btn btn-danger" type="button" data-act="delete-account" id="del-go" disabled>Fiók végleges törlése</button></div><p class="small" id="del-msg" role="alert" style="margin-top:8px"></p>';
   }
   function delRender() { var c = $('#del-card'); if (c) c.innerHTML = delCard(); if (DEL.step === 2) delWire(); }
   function delValid() {
     var email = ((S.user && S.user.email) || '').toLowerCase();
-    return $('#del-reason').value && $('#del-email').value.trim().toLowerCase() === email && $('#del-word').value.trim() === 'TÖRLÉS' && $('#del-ok').checked;
+    return !!email && $('#del-email').value.trim().toLowerCase() === email;
   }
   function delWire() {
-    var go = $('#del-go'), wait = 0;
-    var check = function () {
-      clearInterval(DEL.timer);
-      if (!delValid()) { go.disabled = true; go.textContent = 'Fiók végleges törlése'; return; }
-      wait = 10; go.disabled = true; go.textContent = 'Várjon ' + wait + ' mp…';
-      DEL.timer = setInterval(function () { wait--; if (!delValid()) return check(); if (wait <= 0) { clearInterval(DEL.timer); go.disabled = false; go.textContent = 'Fiók végleges törlése'; } else go.textContent = 'Várjon ' + wait + ' mp…'; }, 1000);
-    };
-    ['#del-reason', '#del-email', '#del-word', '#del-ok'].forEach(function (sel) { $(sel).addEventListener('input', check); $(sel).addEventListener('change', check); });
+    var go = $('#del-go');
+    var check = function () { go.disabled = !delValid(); };
+    $('#del-email').addEventListener('input', check);
+    $('#del-email').addEventListener('change', check);
   }
   async function deleteAccount() {
     var msg = $('#del-msg');
-    if (!delValid()) { msg.textContent = 'Töltse ki mindhárom mezőt.'; return; }
-    if (!confirm('Utolsó lépés: a fiókja és minden adata most véglegesen törlődik. Folytatja?')) return;
+    if (!delValid()) { msg.textContent = 'Írja be a fiókja e-mail-címét.'; return; }
     msg.textContent = 'Törlés folyamatban…'; $('#del-go').disabled = true;
     var res = null, status = 0;
     try {

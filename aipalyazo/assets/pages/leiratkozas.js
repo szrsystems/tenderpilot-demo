@@ -18,7 +18,8 @@
         m.textContent = text || '';
         m.className = 'msg' + (text ? ' show ' + kind : '');
     }
-    async function send(action, btn) {
+    async function send(action, btn, k) {
+        if (k) kind = k;
         btn.disabled = true; msg('');
         try {
             var r = await fetch(API, {
@@ -27,8 +28,8 @@
                 body: JSON.stringify({ t: token, action: action, kind: kind })
             });
             if (!r.ok) throw new Error('HTTP ' + r.status);
-            if (action === 'off') { show('step-done'); }
-            else { msg(kind === 'instant' ? 'Az azonnali értesítések újra bekapcsolva.' : 'Újra feliratkozott a heti összefoglalóra.', 'ok'); $('btn-on').classList.add('hidden'); }
+            if (action === 'off') { if (kind === 'all') $('done-text').textContent = 'Minden e-mailt kikapcsoltunk. A portál Beállítások menüjében bármikor újra bekapcsolhatja őket.'; show('step-done'); }
+            else { msg(kind === 'instant' ? 'Az azonnali értesítések újra bekapcsolva.' : kind === 'all' ? 'Az e-mailes értesítések újra bekapcsolva.' : 'Újra feliratkozott a heti összefoglalóra.', 'ok'); $('btn-on').classList.add('hidden'); }
         } catch (e) {
             msg('A művelet nem sikerült. Kérjük, próbálja újra, vagy írjon az info@aipalyazo.hu címre.', 'err');
         } finally {
@@ -46,5 +47,6 @@
     // Keep the token out of the address bar / history once read.
     try { history.replaceState(null, '', location.pathname); } catch (e) {}
     $('btn-off').addEventListener('click', function () { send('off', this); });
+    var all = $('btn-all'); if (all) all.addEventListener('click', function () { send('off', this, 'all'); });
     $('btn-on').addEventListener('click', function () { send('on', this); });
 })();

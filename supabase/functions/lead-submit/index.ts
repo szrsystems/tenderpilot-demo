@@ -39,7 +39,10 @@ import { type Mailer, notifyOperator, parseRecipients, PARTNER_NAME_DEFAULT, req
 // each lead sends 2 e-mails. Global caps are configurable without a deploy:
 // LEAD_GLOBAL_HOURLY_CAP, LEAD_GLOBAL_DAILY_CAP (Supabase secrets).
 // perIp1h is generous because offices and mobile networks share one IP.
-export const LIMITS = { perEmail24h: 5, perIp1h: 30, global1h: 600, global24h: 5000 };
+// Lowered 2026-12 (audit M19): the confirmation goes to whatever address is typed,
+// so the caps bound how much mail a stranger could trigger. A real campaign day
+// can raise the global caps with LEAD_GLOBAL_HOURLY_CAP / LEAD_GLOBAL_DAILY_CAP.
+export const LIMITS = { perEmail24h: 3, perIp1h: 10, global1h: 60, global24h: 300 };
 const CAP_MAX = 100000;
 function capFrom(raw: string | undefined, fallback: number): number {
   const n = parseInt(raw ?? '', 10);
@@ -202,8 +205,10 @@ export async function handler(req: Request, deps: Deps = {}): Promise<Response> 
   }
 
   const ip = clientIp(req);
+  // The CAPTCHA is always required (audit M19): without its secret the form refuses.
   const turnstileSecret = env('TURNSTILE_SECRET');
-  if (turnstileSecret && !(await verifyTurnstile(turnstileSecret, v.turnstileToken, ip, doFetch))) {
+  if (!turnstileSecret) { console.error('[lead-submit] TURNSTILE_SECRET missing — refusing'); return reply({ error: 'not_configured' }, 503); }
+  if (!(await verifyTurnstile(turnstileSecret, v.turnstileToken, ip, doFetch))) {
     return reply({ error: 'captcha_failed' }, 403);
   }
 

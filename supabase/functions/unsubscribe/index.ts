@@ -59,7 +59,8 @@ Deno.serve(async (req) => {
   const url = new URL(req.url);
   let token = url.searchParams.get('t') ?? '';
   let action: 'off' | 'on' = 'off';
-  let kind: 'weekly' | 'instant' = url.searchParams.get('kind') === 'instant' ? 'instant' : 'weekly';
+  const qk = url.searchParams.get('kind');
+  let kind: 'weekly' | 'instant' | 'all' = qk === 'instant' ? 'instant' : qk === 'all' ? 'all' : 'weekly';
   const ctype = req.headers.get('content-type') ?? '';
   if (ctype.includes('application/json')) {
     try {
@@ -67,22 +68,24 @@ Deno.serve(async (req) => {
       if (typeof body?.t === 'string') token = body.t;
       if (body?.action === 'on') action = 'on';
       if (body?.kind === 'instant') kind = 'instant';
+      if (body?.kind === 'all') kind = 'all';
     } catch { /* fall through with query token */ }
   }
   token = token.trim();
   if (!UUID_RE.test(token)) return json(origin, { error: 'invalid_token' }, 400);
 
   const admin = createClient(SUPABASE_URL, SERVICE_ROLE);
+  // Each link changes only what it names (audit M12); "all" switches off every e-mail.
   const patch = kind === 'instant'
     ? { instant_enabled: action === 'on' }
-    : action === 'on'
-      ? { weekly_enabled: true }
-      : { weekly_enabled: false, urgent_enabled: false };
+    : kind === 'all'
+      ? (action === 'on' ? { weekly_enabled: true, instant_enabled: true } : { weekly_enabled: false, instant_enabled: false, urgent_enabled: false })
+      : { weekly_enabled: action === 'on' };
   const { error } = await admin
     .from('notif_prefs')
     .update(patch)
     .eq('unsubscribe_token', token);
   if (error) return json(origin, { error: 'update_failed' }, 500);
   // Same answer whether or not the token exists: don't reveal valid tokens.
-  return json(origin, kind === 'instant' ? { ok: true, kind, instant_enabled: action === 'on' } : { ok: true, kind, weekly_enabled: action === 'on' });
+  return json(origin, kind === 'instant' ? { ok: true, kind, instant_enabled: action === 'on' } : kind === 'all' ? { ok: true, kind, weekly_enabled: action === 'on', instant_enabled: action === 'on' } : { ok: true, kind, weekly_enabled: action === 'on' });
 });

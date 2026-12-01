@@ -29,8 +29,8 @@
   --ink: #17202a;          /* 15.9:1 */
   --ink-2: #4b5563;        /* 7.6:1 */
   --ink-3: #5b6572;        /* 5.9:1 */
-  --brand: #12844a;        /* 4.75:1 on white; white text on it 4.75:1 */
-  --brand-strong: #0e6d3c;
+  --brand: #0e7640;        /* 5.7:1 on white, ≥5:1 on every tint; white text on it 5.7:1 (audit M6) */
+  --brand-strong: #0b5e33;
   --brand-tint: #e9f6ee;
   --brand-soft: #f3faf6;
   --on-brand: #ffffff;
@@ -404,7 +404,7 @@ select { max-width: 100%; }
 .catpills button { min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line-strong); background: #fff; color: var(--ink); font: 600 14px/1 var(--sans); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
 .catpills button .n { font-weight: 600; font-size: 12px; background: var(--surface-2); color: var(--ink-3); padding: 3px 7px; border-radius: 999px; }
 .catpills button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
-.catpills button[aria-pressed="true"] .n { background: rgba(255,255,255,.22); color: #fff; }
+.catpills button[aria-pressed="true"] .n { background: rgba(0,0,0,.22); color: #fff; }
 @media (max-width: 700px) {
   .bigsearch .chips, .catpills { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; margin-left: -4px; margin-right: -4px; padding: 2px 4px 4px; }
   .bigsearch .chips::-webkit-scrollbar, .catpills::-webkit-scrollbar { display: none; }
@@ -424,10 +424,10 @@ select { max-width: 100%; }
 .bigsearch input:focus { outline: 3px solid rgba(255,255,255,.55); outline-offset: 2px; border-color: #fff; }
 .bigsearch .btn-primary, .bigsearch .btn { background: #0b5a31; color: #fff; box-shadow: none; }
 .bigsearch .btn:hover { background: #084726; color: #fff; }
-.bigsearch .chips button, .bigsearch .filters button { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.45); color: #fff; }
-.bigsearch .chips button:hover, .bigsearch .filters button:hover { background: rgba(255,255,255,.26); }
+.bigsearch .chips button, .bigsearch .filters button { background: rgba(0,0,0,.14); border: 1px solid rgba(255,255,255,.55); color: #fff; }
+.bigsearch .chips button:hover, .bigsearch .filters button:hover { background: rgba(0,0,0,.26); }
 .bigsearch .filters button[aria-pressed="true"] { background: #fff; color: var(--brand-strong); border-color: #fff; }
-.bigsearch .hint { color: rgba(255,255,255,.85); }
+.bigsearch .hint { color: #fff; }
 
 /* Pályázatíró partner (DFT-Hungária) */
 .partner-strip { display: flex; align-items: center; gap: 14px; margin-top: var(--s5); padding: 14px 18px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface, #fff); color: var(--ink); text-decoration: none; max-width: 640px; line-height: 1.4; text-align: left; margin-left: auto; margin-right: auto; }
@@ -445,3 +445,5 @@ select { max-width: 100%; }
 /* stale-data notice + expired cards (site.js, audit C3) */
 .stale-note{margin:12px auto;max-width:1100px;padding:10px 14px;border:1px solid #f0c36d;background:#fff8e6;color:#5c3d00;border-radius:8px;font-size:14px}
 .gcard.expired{opacity:.55}
+
+.list-more{display:block;margin:16px auto 0}
