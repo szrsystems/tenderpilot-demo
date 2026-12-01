@@ -1,0 +1,27 @@
+# Supabase CLI settings for this project. Keeps the JWT check per function, so a
+# plain "supabase functions deploy" cannot switch on JWT checks for the public
+# endpoints (unsubscribe/lead-status links, calendar feed, cron calls).
+project_id = "kacnvchwfwvpkkyhyupb"
+
+[functions.calendar]
+verify_jwt = false
+[functions.lead-digest]
+verify_jwt = false
+[functions.lead-submit]
+verify_jwt = false
+[functions.lead-notify]
+verify_jwt = false
+[functions.weekly-digest]
+verify_jwt = false
+[functions.instant-alerts]
+verify_jwt = false
+[functions.unsubscribe]
+verify_jwt = false
+[functions.lead-status]
+verify_jwt = false
+[functions.admin-leads]
+verify_jwt = true
+[functions.company-lookup]
+verify_jwt = true
+[functions.delete-user]
+verify_jwt = true
