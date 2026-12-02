@@ -1,30 +1,34 @@
 {
- "updatedAt": "2026-11-30T18:07:16.285Z",
+ "updatedAt": "2026-12-02T16:12:41.181Z",
  "sourcesOk": true,
  "apiFailed": false,
  "euApiFailed": false,
  "sources": {
   "palyazatApi": {
    "ok": true,
-   "items": 16,
-   "lastOk": "2026-11-30T18:07:16.285Z"
+   "items": 17,
+   "lastOk": "2026-12-02T16:12:41.181Z"
   },
   "euApi": {
    "ok": true,
-   "items": 269,
-   "lastOk": "2026-11-30T18:07:16.285Z"
+   "items": 264,
+   "lastOk": "2026-12-02T16:12:41.181Z"
   }
  },
  "counts": {
-  "total": 411,
-  "api": 16,
-  "verified": 127,
-  "euAuto": 268,
-  "hazai": 57,
-  "eu": 354,
-  "excluded": 0
+  "total": 402,
+  "api": 17,
+  "verified": 121,
+  "euAuto": 264,
+  "hazai": 58,
+  "eu": 344,
+  "excluded": 19
  },
  "needsReview": [
+  {
+   "code": "MAHOP_PLUSZ-2.4.1-26",
+   "title": "Termelői szervezetek létrehozásának támogatása"
+  },
   {
    "code": "GINOP_PLUSZ-2.1.3-24",
    "title": "KKV-k innovációs képességének támogatása"
@@ -38,7 +42,6 @@
   "v-ginop-plusz-4-1-1-23",
   "v-ginop-plusz-3-1-1-23",
   "v-vallalkozova-valast-elosegito-tamogatas",
-  "v-horizon-eic-2026-accelerator-01",
   "v-eurostars-3-call-12",
   "v-euipo-sme-fund-2026",
   "v-eureka-xecs-call6",
@@ -52,9 +55,10 @@
   "v-2024-1-2-1-he-partnerseg",
   "v-mfb-pvrk-forgoeszkoz-hitelprogram",
   "v-top-plusz-3-1-1-21",
-  "v-innowwide-call5-2026",
+  "v-tff-5-1-5-2026-kth-start-kiegeszito",
   "a-kap-rd40-2-26",
-  "a-kap-rd41-4-26"
+  "a-kap-rd41-4-26",
+  "a-canada-call-for-projects-number-8"
  ],
  "droppedVerified": [
   {
@@ -78,6 +82,10 @@
    "why": "lejárt"
   },
   {
+   "id": "v-horizon-neb-2026-01-regen-01",
+   "why": "lejárt"
+  },
+  {
    "id": "v-trunsport-oc1",
    "why": "lejárt"
   },
@@ -98,6 +106,18 @@
    "why": "lejárt"
   },
   {
+   "id": "v-horizon-cl5-2026-11-d3-05",
+   "why": "lejárt"
+  },
+  {
+   "id": "v-horizon-cl5-2026-11-d3-14",
+   "why": "lejárt"
+  },
+  {
+   "id": "v-horizon-cl5-2026-11-d3-23",
+   "why": "lejárt"
+  },
+  {
    "id": "v-eit-rib-hu-2027",
    "why": "lejárt"
   },
@@ -106,11 +126,7 @@
    "why": "lejárt"
   },
   {
-   "id": "v-eitrm-kava14-ris",
-   "why": "lejárt"
-  },
-  {
-   "id": "v-eitfood-poc-cofin-2026",
+   "id": "v-eitrm-kava14-upscaling",
    "why": "lejárt"
   },
   {
@@ -179,6 +195,14 @@
   },
   {
    "id": "v-eitum-umx-2026",
+   "why": "lejárt"
+  },
+  {
+   "id": "v-innowwide-call5-2026",
+   "why": "lejárt"
+  },
+  {
+   "id": "v-eic-wip-2027",
    "why": "lejárt"
   },
   {
@@ -274,8 +298,12 @@
    "why": "monitor: closed: EU portál: nincs jövőbeli határidő"
   },
   {
-   "id": "v-eitrm-kava14-upscaling",
-   "why": "monitor: closed: az oldal szerint: „This call is CLOSED”"
+   "id": "v-eitrm-kava14-ris",
+   "why": "monitor: closed: az oldal szerint: „Final Submission Date: Friday 16 October 2026, 13.00 CET”"
+  },
+  {
+   "id": "v-eitfood-poc-cofin-2026",
+   "why": "monitor: closed: az oldal szerint: „Closed”"
   },
   {
    "id": "v-marc-impact-hu-2026",
@@ -292,60 +320,60 @@
    "why": "Pénzügyi eszköz keret alapkezelőnek."
   },
   {
-   "code": "IKOP_PLUSZ-2.2.0-23",
-   "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
+   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
+   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
   },
   {
-   "code": "IKOP_PLUSZ-2.1.0-23",
-   "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
+   "code": "IKOP_PLUSZ-2.2.0-23",
+   "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
   },
   {
    "code": "IKOP_PLUSZ-1.1.0-23",
    "why": "Közösségi közlekedés, kijelölt kedvezményezett (BKK)."
   },
   {
-   "code": "IKOP_PLUSZ-1.2.0-23",
-   "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
-  },
-  {
-   "code": "DIMOP_PLUSZ-1.2.3/A1-24",
-   "why": "Alapkezelői technikai felhívás."
-  },
-  {
-   "code": "DIMOP_PLUSZ-1.2.3/B2-24",
-   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret), vállalkozás nem pályázhat."
+   "code": "DIMOP_PLUSZ-1.2.3/AB-1-24",
+   "why": "Alapkezelői/bank költségtérítés."
   },
   {
    "code": "DIMOP_PLUSZ-1.2.3/A2-24",
    "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/AB-1-24",
-   "why": "Alapkezelői/bank költségtérítés."
+   "code": "DIMOP_PLUSZ-1.2.3/B2-24",
+   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret), vállalkozás nem pályázhat."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
-   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
+   "code": "IKOP_PLUSZ-1.2.0-23",
+   "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
   },
   {
-   "code": "GINOP_PLUSZ-2.5.4-25",
-   "why": "Alapkezelői költségtérítés."
+   "code": "IKOP_PLUSZ-2.1.0-23",
+   "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
+  },
+  {
+   "code": "DIMOP_PLUSZ-1.2.3/A1-24",
+   "why": "Alapkezelői technikai felhívás."
   },
   {
    "code": "DIMOP_PLUSZ-5.1.4-2-26",
    "why": "Alapkezelői kezelési költségtérítés."
   },
   {
+   "code": "GINOP_PLUSZ-2.5.4-25",
+   "why": "Alapkezelői költségtérítés."
+  },
+  {
    "code": "GINOP_PLUSZ-1.4.6-24",
    "why": "Hitelkeret alapkezelőnek (Budapest)."
   },
   {
-   "code": "KEHOP_PLUSZ-3.1.11-25",
-   "why": "Kármentesítés, nagy közszféra-projektek; keret lekötve."
-  },
-  {
    "code": "GINOP_PLUSZ-1.4.7-24",
    "why": "Alapkezelői/közvetítői költségtérítés."
+  },
+  {
+   "code": "KEHOP_PLUSZ-3.1.11-25",
+   "why": "Kármentesítés, nagy közszféra-projektek; keret lekötve."
   },
   {
    "code": "KEHOP_PLUSZ-3.1.12-25",
@@ -358,15 +386,180 @@
   {
    "code": "2025-3.1.1-ED",
    "why": "Egyedi döntésű NKFI kérelem, nem nyílt felhívás."
-  },
-  {
-   "code": "EFOP_PLUSZ-TEF-3.1.3/TEF-25",
-   "why": "Csak közintézmények, egyházak, nonprofitok; 2026-09-25-én zár."
   }
  ],
- "changes": [],
- "offlineRebuild": {
-  "at": "2026-12-01",
-  "apiDataFrom": "2026-11-30T18:07:16.285Z"
- }
+ "changes": [
+  {
+   "id": "pg-MAHOP_PLUSZ-2.4.1-26",
+   "type": "new",
+   "title": "Termelői szervezetek létrehozásának támogatása"
+  },
+  {
+   "id": "pg-GINOP_PLUSZ-2.1.3-24",
+   "type": "szabad-keret",
+   "from": 7465492583,
+   "to": 7299600086,
+   "title": "KKV-k innovációs képességének támogatása"
+  },
+  {
+   "id": "eu-cs-46813062",
+   "type": "new",
+   "title": "Specialised Education Programmes in Key Capacity Areas — kaszkád (FSTP) nyílt felhívás"
+  },
+  {
+   "id": "eu-LIFE-2027-CET-ENERCOMFACILITY",
+   "type": "new",
+   "title": "European Energy Communities Facility"
+  },
+  {
+   "id": "eu-cs-44087099",
+   "type": "new",
+   "title": "European Partnership on Innovative SMEs — kaszkád (FSTP) nyílt felhívás"
+  },
+  {
+   "id": "eu-HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+   "type": "new",
+   "title": "Design Ecosystem and Enabling Quantum Design Tools Innovation"
+  },
+  {
+   "id": "eu-HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+   "type": "new",
+   "title": "Quantum Chips: Enabling Technologies"
+  },
+  {
+   "id": "eu-HORIZON-JU-EUROHPC-2026-AIFSW-15",
+   "type": "new",
+   "title": "Development of the Artificial Intelligence Factories software stack"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2027-04-Two-Stage-D2-07",
+   "type": "new",
+   "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2027-03-D5-18",
+   "type": "new",
+   "title": "Enhanced electric operation and battery durability (ZEWT Partnership)"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2027-03-D5-03",
+   "type": "new",
+   "title": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2027-07-D3-16",
+   "type": "new",
+   "title": "Industrial processes and equipment for innovative, reliable and scalable tandem technologies (EUPI-PV Partnership)"
+  },
+  {
+   "id": "eu-HORIZON-NEB-2027-01-REGEN-04",
+   "type": "new",
+   "title": "Enabling environments for a sustainable and circular construction sector"
+  },
+  {
+   "id": "v-horizon-neb-2026-01-regen-01",
+   "type": "removed",
+   "title": "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings (Megfizethető hőkomfort-megoldások épületekben – NEB)"
+  },
+  {
+   "id": "v-horizon-cl5-2026-11-d3-05",
+   "type": "removed",
+   "title": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from sustainable regional value chains (IA) (Szilárd bioüzemanyag-ellátás és nagy hatásfokú kapcsolt energiatermelés demonstrációja)"
+  },
+  {
+   "id": "v-horizon-cl5-2026-11-d3-14",
+   "type": "removed",
+   "title": "Improved system design for innovative PV applications (IA) (Innovatív napelemes alkalmazások rendszertervezése)"
+  },
+  {
+   "id": "v-horizon-cl5-2026-11-d3-23",
+   "type": "removed",
+   "title": "Data sharing to support the training and development of AI foundation models in the energy sector (IA) (Adatmegosztás energetikai MI-alapmodellek fejlesztéséhez)"
+  },
+  {
+   "id": "v-innowwide-call5-2026",
+   "type": "removed",
+   "title": "Innowwide 5. felhívás – piaci megvalósíthatósági projektek EU-n kívüli piacokra (Autumn 2026)"
+  },
+  {
+   "id": "v-eic-wip-2027",
+   "type": "removed",
+   "title": "2027 European Prize for Women Innovators (Európai díj női innovátoroknak 2027 – női alapítók díja)"
+  },
+  {
+   "id": "eu-HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
+   "type": "removed",
+   "title": "Női vezetői kategória"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2026-11-D3-04",
+   "type": "removed",
+   "title": "Megújuló üzemanyag technológiák kockázatcsökkentése közös közbeszerzéssel"
+  },
+  {
+   "id": "eu-HORIZON-CL5-2026-11-D3-06",
+   "type": "removed",
+   "title": "Mély üledékes és aljzatrészek erőforrás-felmérése"
+  },
+  {
+   "id": "eu-CREA-MEDIA-2027-DEVSLATE",
+   "type": "removed",
+   "title": "Európai csomagfejlesztés"
+  },
+  {
+   "id": "eu-DIGITAL-JU-CHIPS-2026-AI-GFP",
+   "type": "removed",
+   "title": "AI számítási értékelési és kiépítési platform az EU infrastruktúrához"
+  },
+  {
+   "id": "eu-DIGITAL-JU-CHIPS-2026-AI1-SG",
+   "type": "removed",
+   "title": "AI chip demonstrátorok az EU számítási infrastruktúrához"
+  },
+  {
+   "id": "eu-HORIZON-NEB-2026-01-REGEN-03",
+   "type": "removed",
+   "title": "Innovatív megoldások a függőleges terek fenntartható használatára"
+  },
+  {
+   "id": "eu-HORIZON-NEB-2026-01-PARTICIPATION-01",
+   "type": "removed",
+   "title": "Oltalom a hajléktalanság ellen lakásalapú megközelítéssel"
+  },
+  {
+   "id": "eu-HORIZON-NEB-2026-01-PARTICIPATION-02",
+   "type": "removed",
+   "title": "Innovatív megközelítések a szomszédságok térbeli tervezéséhez"
+  },
+  {
+   "id": "eu-HORIZON-NEB-2026-01-PARTICIPATION-03",
+   "type": "removed",
+   "title": "A lakosok szomszédsági tapasztalatainak megértése az egészségért"
+  },
+  {
+   "id": "eu-HORIZON-NEB-2026-01-BUSINESS-02",
+   "type": "removed",
+   "title": "Tőkepiaci dinamika megértése a New European Bauhaus projektekért"
+  },
+  {
+   "id": "eu-HORIZON-NEB-2026-01-BUSINESS-01",
+   "type": "removed",
+   "title": "A hajléktalanság strukturális kezelése szociális infrastruktúrával"
+  },
+  {
+   "id": "eu-HORIZON-NEB-2026-01-BUSINESS-03",
+   "type": "removed",
+   "title": "Üresen álló vagy alulhasznosított terek újrafelhasználása"
+  },
+  {
+   "id": "eu-HORIZON-NEB-2026-01-REGEN-02",
+   "type": "removed",
+   "title": "Fenntartható karbantartási és javítási intézkedések meglévő épületekhez"
+  },
+  {
+   "id": "eu-HORIZON-EIC-2026-PRIZE-WIP-RisingInnovators",
+   "type": "removed",
+   "title": "Feltörekvő Innovátorok kategória"
+  }
+ ]
 }

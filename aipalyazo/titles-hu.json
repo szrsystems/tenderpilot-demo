@@ -23,50 +23,6 @@
   "en": "Continuous Professional Development (CPD) Courses on Creative Entrepreneurship",
   "hu": "Képzések a kreatív vállalkozásról"
  },
- "eu-DIGITAL-JU-CHIPS-2026-AI-GFP": {
-  "en": "AI compute evaluation and deployment platform for EU infrastructure",
-  "hu": "AI számítási értékelési és kiépítési platform az EU infrastruktúrához"
- },
- "eu-DIGITAL-JU-CHIPS-2026-AI1-SG": {
-  "en": "AI chip demonstrators for EU compute infrastructure",
-  "hu": "AI chip demonstrátorok az EU számítási infrastruktúrához"
- },
- "eu-HORIZON-NEB-2026-01-REGEN-03": {
-  "en": "Innovative solutions for the sustainable and beautiful use of vertical space",
-  "hu": "Innovatív megoldások a függőleges terek fenntartható használatára"
- },
- "eu-HORIZON-NEB-2026-01-PARTICIPATION-01": {
-  "en": "Addressing homelessness through housing-led approaches aligned with the New European Bauhaus",
-  "hu": "Oltalom a hajléktalanság ellen lakásalapú megközelítéssel"
- },
- "eu-HORIZON-NEB-2026-01-PARTICIPATION-02": {
-  "en": "Innovative approaches for the spatial design of neighbourhoods",
-  "hu": "Innovatív megközelítések a szomszédságok térbeli tervezéséhez"
- },
- "eu-HORIZON-NEB-2026-01-PARTICIPATION-03": {
-  "en": "Understanding inhabitant’s experiences of neighbourhoods to support their health and well-being",
-  "hu": "A lakosok szomszédsági tapasztalatainak megértése az egészségért"
- },
- "eu-HORIZON-NEB-2026-01-BUSINESS-02": {
-  "en": "Understanding capital market dynamics for increased investment in New European Bauhaus projects in neighbourhoods",
-  "hu": "Tőkepiaci dinamika megértése a New European Bauhaus projektekért"
- },
- "eu-HORIZON-NEB-2026-01-BUSINESS-01": {
-  "en": "Structurally addressing homelessness through coordinated social infrastructure and services in neighbourhoods",
-  "hu": "A hajléktalanság strukturális kezelése szociális infrastruktúrával"
- },
- "eu-HORIZON-NEB-2026-01-BUSINESS-03": {
-  "en": "Approaches to reuse vacant, obsolete or underutilised spaces",
-  "hu": "Üresen álló vagy alulhasznosított terek újrafelhasználása"
- },
- "eu-HORIZON-NEB-2026-01-REGEN-02": {
-  "en": "Advancing sustainable maintenance and repair measures for existing buildings",
-  "hu": "Fenntartható karbantartási és javítási intézkedések meglévő épületekhez"
- },
- "eu-HORIZON-EIC-2026-PRIZE-WIP-RisingInnovators": {
-  "en": "Rising Innovators category",
-  "hu": "Feltörekvő Innovátorok kategória"
- },
  "eu-DIGITAL-JU-CHIPS-2026-SG-JAPAN": {
   "en": "International collaboration EU and Japan on semiconductors",
   "hu": "EU és Japán nemzetközi együttműködés félvezetőkről"
@@ -839,14 +795,6 @@
   "en": "Space critical equipment for EU non-dependence",
   "hu": "Kritikus űripari berendezések az EU függetlenségéért"
  },
- "eu-CREA-MEDIA-2027-DEVSLATE": {
-  "en": "European slate development",
-  "hu": "Európai csomagfejlesztés"
- },
- "eu-HORIZON-CL5-2026-11-D3-06": {
-  "en": "Resource assessment for deep sedimentary and basement reservoirs",
-  "hu": "Mély üledékes és aljzatrészek erőforrás-felmérése"
- },
  "eu-HORIZON-CL6-2027-02-CLIMATE-04": {
   "en": "Unlocking a safe operating space for Antarctica and the Southern Ocean",
   "hu": "Az Antarktisz és a Déli-óceán biztonságos működési tere"
@@ -883,10 +831,6 @@
   "en": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
   "hu": "Vízerőművi technológiák demonstrációja és korszerűsítése"
  },
- "eu-HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP": {
-  "en": "Women Leadership Category",
-  "hu": "Női vezetői kategória"
- },
  "eu-HORIZON-CL5-2027-03-D5-17": {
   "en": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
   "hu": "Vízi közlekedés környezeti hatásának csökkentése (ZEWT)"
@@ -898,10 +842,6 @@
  "eu-HORIZON-CL6-2027-01-ZEROPOLLUTION-03": {
   "en": "Improve the capacity to monitor and reduce air pollution from agriculture",
   "hu": "Mezőgazdasági légszennyezés monitoringja és csökkentése"
- },
- "eu-HORIZON-CL5-2026-11-D3-04": {
-  "en": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains",
-  "hu": "Megújuló üzemanyag technológiák kockázatcsökkentése közös közbeszerzéssel"
  },
  "eu-HORIZON-CL5-2027-03-D5-16": {
   "en": "Autonomous vessels in short sea shipping and inland waterways",
@@ -930,5 +870,41 @@
  "eu-HORIZON-CL6-2027-01-BIODIV-07": {
   "en": "Health of ecosystems and wild species, predictions and impacts on human health, in the face of existing and emerging stressors, from a One Health approach",
   "hu": "Ökoszisztémák és vadon élő fajok egészsége az Egészségünk egy van szemléletben"
+ },
+ "eu-LIFE-2027-CET-ENERCOMFACILITY": {
+  "en": "European Energy Communities Facility",
+  "hu": "Európai Energiaközösségek Alap"
+ },
+ "eu-HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA": {
+  "en": "Design Ecosystem and Enabling Quantum Design Tools Innovation",
+  "hu": "Kvantumtervezési ökoszisztéma és eszközök fejlesztése"
+ },
+ "eu-HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA": {
+  "en": "Quantum Chips: Enabling Technologies",
+  "hu": "Kvantumchipek: Alapműveleti technológiák"
+ },
+ "eu-HORIZON-JU-EUROHPC-2026-AIFSW-15": {
+  "en": "Development of the Artificial Intelligence Factories software stack",
+  "hu": "Mesterséges Intelligencia Gyárak szoftverrendszere"
+ },
+ "eu-HORIZON-CL5-2027-04-Two-Stage-D2-07": {
+  "en": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
+  "hu": "Új generációs akkumulátor-koncepciók és fejlett anyagok"
+ },
+ "eu-HORIZON-CL5-2027-03-D5-18": {
+  "en": "Enhanced electric operation and battery durability (ZEWT Partnership)",
+  "hu": "Fokozott elektromos működés és akkumulátor-tartósság"
+ },
+ "eu-HORIZON-CL5-2027-03-D5-03": {
+  "en": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)",
+  "hu": "Adatvezérelt körforgásos gazdaság az e-mobilitásért"
+ },
+ "eu-HORIZON-CL5-2027-07-D3-16": {
+  "en": "Industrial processes and equipment for innovative, reliable and scalable tandem technologies (EUPI-PV Partnership)",
+  "hu": "Ipari folyamatok és berendezések tandem technológiákhoz"
+ },
+ "eu-HORIZON-NEB-2027-01-REGEN-04": {
+  "en": "Enabling environments for a sustainable and circular construction sector",
+  "hu": "Fenntartható és körforgásos építőipari környezet"
  }
 }

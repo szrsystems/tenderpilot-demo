@@ -250,6 +250,11 @@
    "date": "2026-11-26",
    "type": "new",
    "title": "European slate development"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Európai csomagfejlesztés"
   }
  ],
  "eu-CREA-MEDIA-2027-DEVVGIM": [
@@ -465,6 +470,11 @@
    "date": "2026-10-17",
    "type": "new",
    "title": "AI compute evaluation and deployment platform for EU infrastructure"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "AI számítási értékelési és kiépítési platform az EU infrastruktúrához"
   }
  ],
  "eu-DIGITAL-JU-CHIPS-2026-AI1-SG": [
@@ -478,6 +488,11 @@
    "type": "deadline",
    "from": "2026-10-27",
    "to": "2026-12-01"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "AI chip demonstrátorok az EU számítási infrastruktúrához"
   }
  ],
  "eu-DIGITAL-JU-CHIPS-2026-SG-JAPAN": [
@@ -1865,6 +1880,11 @@
    "date": "2026-11-30",
    "type": "new",
    "title": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Megújuló üzemanyag technológiák kockázatcsökkentése közös közbeszerzéssel"
   }
  ],
  "eu-HORIZON-CL5-2026-11-D3-05": [
@@ -1899,6 +1919,11 @@
    "date": "2026-11-26",
    "type": "new",
    "title": "Resource assessment for deep sedimentary and basement reservoirs"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Mély üledékes és aljzatrészek erőforrás-felmérése"
   }
  ],
  "eu-HORIZON-CL5-2026-11-D3-14": [
@@ -2023,6 +2048,11 @@
    "date": "2026-11-30",
    "type": "removed",
    "title": "Adatvezérelt körforgásos gazdaság az e-mobilitáshoz"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)"
   }
  ],
  "eu-HORIZON-CL5-2027-03-D5-04": [
@@ -2134,6 +2164,11 @@
    "date": "2026-11-30",
    "type": "removed",
    "title": "Fokozott elektromos működés és akkumulátor-tartósság (ZEWT)"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "Enhanced electric operation and battery durability (ZEWT Partnership)"
   }
  ],
  "eu-HORIZON-CL5-2027-03-D5-20": [
@@ -2163,6 +2198,11 @@
    "date": "2026-11-30",
    "type": "removed",
    "title": "Új generációs akkumulátor-koncepciók és fejlett anyagok"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)"
   }
  ],
  "eu-HORIZON-CL5-2027-04-Two-Stage-D5-09": [
@@ -2255,6 +2295,11 @@
    "date": "2026-11-29",
    "type": "removed",
    "title": "Ipari folyamatok és berendezések innovatív és skálázható tandem technológiákhoz"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "Industrial processes and equipment for innovative, reliable and scalable tandem technologies (EUPI-PV Partnership)"
   }
  ],
  "eu-HORIZON-CL5-2027-07-D3-17": [
@@ -3077,6 +3122,11 @@
    "date": "2026-10-16",
    "type": "new",
    "title": "Rising Innovators category"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Feltörekvő Innovátorok kategória"
   }
  ],
  "eu-HORIZON-EIC-2027-ACCELERATOR-01": [
@@ -3232,6 +3282,11 @@
    "date": "2026-11-29",
    "type": "new",
    "title": "Women Leadership Category"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Női vezetői kategória"
   }
  ],
  "eu-HORIZON-EUSPA-2023-SPACE-01-46": [
@@ -3537,6 +3592,27 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "EU-wide network of pilot plants and testing facilities, improving SMEs and start-ups' access to scale-up"
+  }
+ ],
+ "eu-HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA": [
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "Design Ecosystem and Enabling Quantum Design Tools Innovation"
+  }
+ ],
+ "eu-HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA": [
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "Quantum Chips: Enabling Technologies"
+  }
+ ],
+ "eu-HORIZON-JU-EUROHPC-2026-AIFSW-15": [
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "Development of the Artificial Intelligence Factories software stack"
   }
  ],
  "eu-HORIZON-JU-EUROHPC-2026-NAPT-11-01": [
@@ -4005,6 +4081,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Structurally addressing homelessness through coordinated social infrastructure and services in neighbourhoods"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "A hajléktalanság strukturális kezelése szociális infrastruktúrával"
   }
  ],
  "eu-HORIZON-NEB-2026-01-BUSINESS-02": [
@@ -4012,6 +4093,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Understanding capital market dynamics for increased investment in New European Bauhaus projects in neighbourhoods"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Tőkepiaci dinamika megértése a New European Bauhaus projektekért"
   }
  ],
  "eu-HORIZON-NEB-2026-01-BUSINESS-03": [
@@ -4029,6 +4115,11 @@
    "date": "2026-10-16",
    "type": "new",
    "title": "Approaches to reuse vacant, obsolete or underutilised spaces"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Üresen álló vagy alulhasznosított terek újrafelhasználása"
   }
  ],
  "eu-HORIZON-NEB-2026-01-PARTICIPATION-01": [
@@ -4036,6 +4127,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Addressing homelessness through housing-led approaches aligned with the New European Bauhaus"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Oltalom a hajléktalanság ellen lakásalapú megközelítéssel"
   }
  ],
  "eu-HORIZON-NEB-2026-01-PARTICIPATION-02": [
@@ -4053,6 +4149,11 @@
    "date": "2026-10-16",
    "type": "new",
    "title": "Innovative approaches for the spatial design of neighbourhoods"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Innovatív megközelítések a szomszédságok térbeli tervezéséhez"
   }
  ],
  "eu-HORIZON-NEB-2026-01-PARTICIPATION-03": [
@@ -4080,6 +4181,11 @@
    "date": "2026-10-14",
    "type": "new",
    "title": "Understanding inhabitant’s experiences of neighbourhoods to support their health and well-being"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "A lakosok szomszédsági tapasztalatainak megértése az egészségért"
   }
  ],
  "eu-HORIZON-NEB-2026-01-REGEN-01": [
@@ -4094,6 +4200,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Advancing sustainable maintenance and repair measures for existing buildings"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Fenntartható karbantartási és javítási intézkedések meglévő épületekhez"
   }
  ],
  "eu-HORIZON-NEB-2026-01-REGEN-03": [
@@ -4101,6 +4212,11 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Innovative solutions for the sustainable and beautiful use of vertical space"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Innovatív megoldások a függőleges terek fenntartható használatára"
   }
  ],
  "eu-HORIZON-NEB-2027-01-BUSINESS-01": [
@@ -4181,6 +4297,11 @@
    "date": "2026-11-29",
    "type": "removed",
    "title": "Támogató környezetek egy fenntartható és körforgásos építőiparért"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "Enabling environments for a sustainable and circular construction sector"
   }
  ],
  "eu-HORIZON-NEB-2027-02-NEB-SOIL-01": [
@@ -4272,6 +4393,13 @@
    "title": "Support for information measures relating to the common agricultural policy (IMCAP)"
   }
  ],
+ "eu-LIFE-2027-CET-ENERCOMFACILITY": [
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "European Energy Communities Facility"
+  }
+ ],
  "eu-SMP-COSME-2024-CLUSTER-01": [
   {
    "date": "2026-10-08",
@@ -4304,6 +4432,13 @@
    "date": "2026-11-18",
    "type": "new",
    "title": "European partnership fostering a European Research Area (ERA) for health research — kaszkád (FSTP) nyílt felhívás"
+  }
+ ],
+ "eu-cs-44087099": [
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "European Partnership on Innovative SMEs — kaszkád (FSTP) nyílt felhívás"
   }
  ],
  "eu-cs-44092120": [
@@ -4479,6 +4614,11 @@
   {
    "date": "2026-12-01",
    "type": "removed",
+   "title": "Specialised Education Programmes in Key Capacity Areas — kaszkád (FSTP) nyílt felhívás"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new",
    "title": "Specialised Education Programmes in Key Capacity Areas — kaszkád (FSTP) nyílt felhívás"
   }
  ],
@@ -4687,6 +4827,12 @@
    "date": "2026-11-18",
    "type": "new",
    "title": "KKV-k innovációs képességének támogatása"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "szabad-keret",
+   "from": 7465492583,
+   "to": 7299600086
   }
  ],
  "pg-KEHOP_PLUSZ-4.2.3-25": [
@@ -4735,6 +4881,13 @@
    "type": "szabad-keret",
    "from": 450702055,
    "to": 0
+  }
+ ],
+ "pg-MAHOP_PLUSZ-2.4.1-26": [
+  {
+   "date": "2026-12-02",
+   "type": "new",
+   "title": "Termelői szervezetek létrehozásának támogatása"
   }
  ],
  "v-2024-1-2-1-he-partnerseg": [
@@ -4941,6 +5094,13 @@
    "date": "2026-11-18",
    "type": "removed",
    "title": "Driving Urban Transitions (DUT) Call 2026 (Városi átmenet partnerség – 2026-os közös felhívás)"
+  }
+ ],
+ "v-eic-wip-2027": [
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "2027 European Prize for Women Innovators (Európai díj női innovátoroknak 2027 – női alapítók díja)"
   }
  ],
  "v-eit-ai-entrepreneurs-lab-2026": [
@@ -5173,6 +5333,10 @@
    "date": "2026-12-01",
    "type": "removed",
    "title": "Agrárélelmiszer-startupok pilot projektjeinek társfinanszírozása"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "page"
   }
  ],
  "v-eitrm-kava14-ris": [
@@ -5183,6 +5347,10 @@
   },
   {
    "date": "2026-11-30",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-02",
    "type": "page"
   }
  ],
@@ -5769,6 +5937,11 @@
    "date": "2026-10-09",
    "type": "removed",
    "title": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from sustainable regional value chains (IA) (Szilárd bioüzemanyag-ellátás és nagy hatásfokú kapcsolt energiatermelés demonst"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from sustainable regional value chains (IA) (Szilárd bioüzemanyag-ellátás és nagy hatásfokú kapcsolt energiatermelés demonst"
   }
  ],
  "v-horizon-cl5-2026-11-d3-14": [
@@ -5776,11 +5949,21 @@
    "date": "2026-10-09",
    "type": "removed",
    "title": "Improved system design for innovative PV applications (IA) (Innovatív napelemes alkalmazások rendszertervezése)"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Improved system design for innovative PV applications (IA) (Innovatív napelemes alkalmazások rendszertervezése)"
   }
  ],
  "v-horizon-cl5-2026-11-d3-23": [
   {
    "date": "2026-10-09",
+   "type": "removed",
+   "title": "Data sharing to support the training and development of AI foundation models in the energy sector (IA) (Adatmegosztás energetikai MI-alapmodellek fejlesztéséhez)"
+  },
+  {
+   "date": "2026-12-02",
    "type": "removed",
    "title": "Data sharing to support the training and development of AI foundation models in the energy sector (IA) (Adatmegosztás energetikai MI-alapmodellek fejlesztéséhez)"
   }
@@ -6023,6 +6206,10 @@
   {
    "date": "2026-11-30",
    "type": "page"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "page"
   }
  ],
  "v-horizon-eic-2026-pathfinderchallenges-01-01": [
@@ -6226,6 +6413,11 @@
    "date": "2026-10-09",
    "type": "removed",
    "title": "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings (Megfizethető hőkomfort-megoldások épületekben – NEB)"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings (Megfizethető hőkomfort-megoldások épületekben – NEB)"
   }
  ],
  "v-horizon-widera-2027-01-widening-01": [
@@ -6274,6 +6466,13 @@
    "date": "2026-11-18",
    "type": "removed",
    "title": "Interregional Innovation Investments Strand 2a (Interregionális innovációs beruházások – 2a ág, kevésbé fejlett régiók)"
+  }
+ ],
+ "v-innowwide-call5-2026": [
+  {
+   "date": "2026-12-02",
+   "type": "removed",
+   "title": "Innowwide 5. felhívás – piaci megvalósíthatósági projektek EU-n kívüli piacokra (Autumn 2026)"
   }
  ],
  "v-interreg-huhr-b-light-2-call1": [
@@ -6396,6 +6595,10 @@
  "v-kth-start-beruhazasi-kolcson": [
   {
    "date": "2026-11-20",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-02",
    "type": "page"
   }
  ],
@@ -6547,6 +6750,10 @@
   },
   {
    "date": "2026-11-30",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-02",
    "type": "page"
   }
  ],
@@ -6807,6 +7014,10 @@
   },
   {
    "date": "2026-11-20",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-02",
    "type": "page"
   }
  ],

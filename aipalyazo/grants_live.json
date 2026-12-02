@@ -31,7 +31,7 @@
    "kisvállalkozás",
    "vállalkozás"
   ],
-  "modified": "2026-11-30T18:05:36.311Z",
+  "modified": "2026-12-02T16:10:34.640Z",
   "live": true,
   "scope": "hazai",
   "note": "Kockázati tőke deep-tech, hardveres innovációs KKV-knak; alapkezelőn keresztül.",
@@ -86,7 +86,7 @@
    "Mikrovállalkozás",
    "kisvállalkozás"
   ],
-  "modified": "2026-11-30T18:05:38.387Z",
+  "modified": "2026-12-02T16:11:37.319Z",
   "live": true,
   "scope": "hazai",
   "note": "Kockázati tőke digitális (IKT) startupoknak kiválasztott alapkezelőkön keresztül; Budapest és Pest nem.",
@@ -132,7 +132,7 @@
    "Mikrovállalkozás",
    "kisvállalkozás"
   ],
-  "modified": "2026-11-30T18:05:38.588Z",
+  "modified": "2026-12-02T16:11:37.498Z",
   "live": true,
   "scope": "hazai",
   "note": "Kockázati tőke a Hiventures-en keresztül korai fázisú, innovatív vállalkozásoknak; nem vissza nem térítendő támogatás.",
@@ -149,6 +149,44 @@
    "https://forrascenter.hu/pj-palyazatok/ginop-plusz-2-5-1-25-korai-fazisu-kutatas-fejlesztesi-kockazati-tokeprogram/",
    "https://www.portfolio.hu/gazdasag/20260319/vege-a-startupok-forrashianyanak-uj-17-milliard-forintos-korai-fazisu-tokeprogramot-indit-a-hiventures-824692"
   ],
+  "factors": {
+   "size": 92,
+   "industry": 85,
+   "location": 95,
+   "preference": 85
+  }
+ },
+ {
+  "id": "pg-MAHOP_PLUSZ-2.4.1-26",
+  "code": "MAHOP_PLUSZ-2.4.1-26",
+  "title": "Termelői szervezetek létrehozásának támogatása",
+  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
+  "cat": "Mezőgazdaság",
+  "type": "grant",
+  "amount": "8 M Ft – 94 M Ft",
+  "keret": 94400000,
+  "deadline": "2029-10-31",
+  "days": 0,
+  "score": 0,
+  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=MAHOP_PLUSZ&code=MAHOP_PLUSZ-2.4.1-26",
+  "source": "palyazat.gov.hu",
+  "status": "Aktív",
+  "requested": 0,
+  "remaining": 94400000,
+  "regions": [],
+  "sizeClasses": [
+   "középvállalkozás",
+   "egyéb vállalkozás",
+   "Mikrovállalkozás",
+   "kisvállalkozás",
+   "vállalkozás"
+  ],
+  "rate": "75% támogatási intenzitás",
+  "modified": "2026-12-02T16:10:33.266Z",
+  "live": true,
+  "scope": "hazai",
+  "needsReview": true,
+  "regionNote": "Régiós és jogosultsági feltételek: lásd a hivatalos felhívást.",
   "factors": {
    "size": 92,
    "industry": 85,
@@ -183,7 +221,7 @@
    "kisvállalkozás"
   ],
   "rate": "0% kamat, max. 50% vissza nem térítendő",
-  "modified": "2026-11-30T18:05:37.737Z",
+  "modified": "2026-12-02T16:10:35.473Z",
   "live": true,
   "scope": "hazai",
   "counties": [
@@ -234,7 +272,7 @@
   "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=MAHOP_PLUSZ&code=MAHOP_PLUSZ-2.5.1-25",
   "source": "palyazat.gov.hu",
   "status": "Aktív",
-  "requested": 2069436338,
+  "requested": 2209170928,
   "remaining": 0,
   "regions": [],
   "sizeClasses": [
@@ -245,7 +283,7 @@
    "vállalkozás"
   ],
   "rate": "50% támogatási intenzitás",
-  "modified": "2026-11-30T18:05:39.530Z",
+  "modified": "2026-12-02T16:11:36.176Z",
   "live": true,
   "scope": "hazai",
   "note": "Működő halfeldolgozó üzemmel rendelkező mikro-, kis- és középvállalkozások.",
@@ -296,7 +334,7 @@
    "vállalkozás"
   ],
   "rate": "60% támogatási intenzitás",
-  "modified": "2026-11-30T18:05:39.309Z",
+  "modified": "2026-12-02T16:11:35.946Z",
   "live": true,
   "scope": "hazai",
   "note": "Akvakultúra-vállalkozások beruházásai.",
@@ -355,7 +393,7 @@
    "vállalkozás"
   ],
   "rate": "0% fix kamat",
-  "modified": "2026-11-30T18:05:39.156Z",
+  "modified": "2026-12-02T16:10:35.099Z",
   "live": true,
   "scope": "hazai",
   "note": "MGFÜ-regisztráció, min. 5 fő, 3 lezárt év és 100 M Ft árbevétel szükséges.",
@@ -407,7 +445,7 @@
    "mikrovállalkozás természetes személy"
   ],
   "rate": "0% fix kamat",
-  "modified": "2026-11-30T18:05:43.342Z",
+  "modified": "2026-12-02T16:11:40.394Z",
   "live": true,
   "scope": "hazai",
   "note": "Mikro-, kis- és középvállalkozások digitalizációja; MFB Pontokon igényelhető.",
@@ -428,6 +466,53 @@
   ],
   "factors": {
    "size": 92,
+   "industry": 85,
+   "location": 95,
+   "preference": 85
+  }
+ },
+ {
+  "id": "pg-DIMOP_PLUSZ-1.2.3/B-24",
+  "code": "DIMOP_PLUSZ-1.2.3/B-24",
+  "title": "Kis- és középvállalkozások digitalizációjának támogatása hitelprogram keretében",
+  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
+  "cat": "Digitális átalakulás",
+  "type": "loan",
+  "amount": "20–200 M Ft",
+  "keret": 6950000000,
+  "deadline": "2027-06-30",
+  "days": 0,
+  "score": 0,
+  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=DIMOP_PLUSZ&code=DIMOP_PLUSZ-1.2.3%2FB-24",
+  "source": "palyazat.gov.hu",
+  "status": "Aktív",
+  "requested": 0,
+  "remaining": 6950000000,
+  "regions": [],
+  "sizeClasses": [
+   "középvállalkozás",
+   "kisvállalkozás"
+  ],
+  "rate": "0% fix kamat",
+  "modified": "2026-12-02T16:11:40.486Z",
+  "live": true,
+  "scope": "hazai",
+  "note": "Kis- és középvállalkozásoknak (mikro nem); min. 2 lezárt üzleti év, kettős könyvvitel.",
+  "verifiedAt": "2026-09-24",
+  "confidence": "high",
+  "requires": {
+   "bank_loan": true
+  },
+  "requiresEvidence": {
+   "bank_loan": "A hitelprogram az MFB Pontokon (kereskedelmi bankfiókokban) igényelhető."
+  },
+  "sources": [
+   "https://mfb.hu/vallalkozasok/mukodo/hitel/dimop-plusz--123b-24-kis--es-kozepvallalkozasok-digitalizaciojanak-tamogatasa-hitelprogram-t227-p227",
+   "https://palyaz.hu/kkv-k-digitalizaciojanak-tamogatasa-hitelprogram-dimop-b/",
+   "https://palyazatfigyelo.com/mikro--kis-es-kozepvallalkozasok-digitalizaciojanak-tamogatasa-hitelprogram-kereteben--dimop-plusz-1-2-3-b-24"
+  ],
+  "factors": {
+   "size": 82,
    "industry": 85,
    "location": 95,
    "preference": 85
@@ -467,7 +552,7 @@
    "vállalkozás"
   ],
   "rate": "0% fix kamat",
-  "modified": "2026-11-30T18:05:43.299Z",
+  "modified": "2026-12-02T16:11:41.023Z",
   "live": true,
   "scope": "hazai",
   "note": "Csak az „A” beruházási konstrukció nyitott; a „B” forgóeszköz-konstrukciót 2026-01-15-én felfüggesztették.",
@@ -488,53 +573,6 @@
    "size": 92,
    "industry": 85,
    "location": 78,
-   "preference": 85
-  }
- },
- {
-  "id": "pg-DIMOP_PLUSZ-1.2.3/B-24",
-  "code": "DIMOP_PLUSZ-1.2.3/B-24",
-  "title": "Kis- és középvállalkozások digitalizációjának támogatása hitelprogram keretében",
-  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
-  "cat": "Digitális átalakulás",
-  "type": "loan",
-  "amount": "20–200 M Ft",
-  "keret": 6950000000,
-  "deadline": "2027-06-30",
-  "days": 0,
-  "score": 0,
-  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=DIMOP_PLUSZ&code=DIMOP_PLUSZ-1.2.3%2FB-24",
-  "source": "palyazat.gov.hu",
-  "status": "Aktív",
-  "requested": 0,
-  "remaining": 6950000000,
-  "regions": [],
-  "sizeClasses": [
-   "középvállalkozás",
-   "kisvállalkozás"
-  ],
-  "rate": "0% fix kamat",
-  "modified": "2026-11-30T18:05:43.452Z",
-  "live": true,
-  "scope": "hazai",
-  "note": "Kis- és középvállalkozásoknak (mikro nem); min. 2 lezárt üzleti év, kettős könyvvitel.",
-  "verifiedAt": "2026-09-24",
-  "confidence": "high",
-  "requires": {
-   "bank_loan": true
-  },
-  "requiresEvidence": {
-   "bank_loan": "A hitelprogram az MFB Pontokon (kereskedelmi bankfiókokban) igényelhető."
-  },
-  "sources": [
-   "https://mfb.hu/vallalkozasok/mukodo/hitel/dimop-plusz--123b-24-kis--es-kozepvallalkozasok-digitalizaciojanak-tamogatasa-hitelprogram-t227-p227",
-   "https://palyaz.hu/kkv-k-digitalizaciojanak-tamogatasa-hitelprogram-dimop-b/",
-   "https://palyazatfigyelo.com/mikro--kis-es-kozepvallalkozasok-digitalizaciojanak-tamogatasa-hitelprogram-kereteben--dimop-plusz-1-2-3-b-24"
-  ],
-  "factors": {
-   "size": 82,
-   "industry": 85,
-   "location": 95,
    "preference": 85
   }
  },
@@ -566,7 +604,7 @@
    "vállalkozás"
   ],
   "rate": "0% fix kamat",
-  "modified": "2026-11-30T18:05:42.847Z",
+  "modified": "2026-12-02T16:11:41.788Z",
   "live": true,
   "scope": "hazai",
   "note": "A beruházás helyszíne csak Budapest lehet; induló vállalkozásnak max. 25 M Ft.",
@@ -614,7 +652,7 @@
    "kisvállalkozás"
   ],
   "rate": "85% támogatási intenzitás",
-  "modified": "2026-11-30T18:05:38.113Z",
+  "modified": "2026-12-02T16:11:35.698Z",
   "live": true,
   "scope": "hazai",
   "note": "Csak minősített klasztermenedzsment szervezetek pályázhatnak (GINOP Plusz-1.1.5-24 minősítéssel).",
@@ -671,7 +709,7 @@
    "kisvállalkozás"
   ],
   "rate": "0% fix kamat",
-  "modified": "2026-11-30T18:05:39.578Z",
+  "modified": "2026-12-02T16:11:36.241Z",
   "live": true,
   "scope": "hazai",
   "note": "Legalább 30% primerenergia-megtakarítás szükséges; MFB Pontokon igényelhető.",
@@ -712,19 +750,69 @@
   "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=GINOP_PLUSZ&code=GINOP_PLUSZ-2.1.3-24",
   "source": "palyazat.gov.hu",
   "status": "Aktív",
-  "requested": 67534507417,
-  "remaining": 7465492583,
+  "requested": 67700399914,
+  "remaining": 7299600086,
   "regions": [],
   "sizeClasses": [
    "Mikrovállalkozás",
    "kisvállalkozás"
   ],
   "rate": "70% támogatási intenzitás",
-  "modified": "2026-11-30T18:05:43.290Z",
+  "modified": "2026-12-02T16:11:41.042Z",
   "live": true,
   "scope": "hazai",
   "needsReview": true,
   "regionNote": "Régiós és jogosultsági feltételek: lásd a hivatalos felhívást.",
+  "factors": {
+   "size": 92,
+   "industry": 85,
+   "location": 95,
+   "preference": 85
+  }
+ },
+ {
+  "id": "pg-2025-1.1.1-BAY_VOUCHER",
+  "code": "2025-1.1.1-BAY_VOUCHER",
+  "title": "KKV-k számára nyújtandó K+F+I szolgáltatások",
+  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
+  "cat": "Kutatás-fejlesztés",
+  "type": "in-kind",
+  "amount": "50–100 M Ft értékű K+F+I szolgáltatás",
+  "keret": 1538461539,
+  "deadline": "2026-12-02",
+  "days": 0,
+  "score": 0,
+  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=2025&code=2025-1.1.1-BAY_VOUCHER",
+  "source": "palyazat.gov.hu",
+  "status": "Aktív",
+  "requested": 1372992420,
+  "remaining": 165469119,
+  "regions": [],
+  "sizeClasses": [
+   "középvállalkozás",
+   "egyéb vállalkozás",
+   "Mikrovállalkozás",
+   "kisvállalkozás",
+   "vállalkozás"
+  ],
+  "rate": "75% támogatási intenzitás",
+  "modified": "2026-12-02T16:10:37.493Z",
+  "live": true,
+  "scope": "hazai",
+  "note": "Nem pénzbeli: a Bay Zoltán K+F szolgáltatását kapja 75%-os intenzitással; a keretből kevés maradt.",
+  "verifiedAt": "2026-09-24",
+  "confidence": "high",
+  "requires": {
+   "rnd_project": true
+  },
+  "requiresEvidence": {
+   "rnd_project": "Nem pénzbeli: a Bay Zoltán K+F szolgáltatását kapja 75%-os intenzitással; a keretből kevés maradt."
+  },
+  "sources": [
+   "https://www.bayzoltan.hu/bay-voucher/",
+   "https://www.bayzoltan.hu/2026/02/12/ujra-megnyilt-a-kkv-k-szamara-nyujtando-kfi-szolgaltatasok-cimu-2025-1-1-1-bay_voucher-kodszamu-felhivas/",
+   "https://www.bayzoltan.hu/2026/06/02/2025-1-1-1-bay_voucher-tamogatasi-kerelmekre-vonatkozoan-megszuletett-a-dontes/"
+  ],
   "factors": {
    "size": 92,
    "industry": 85,
@@ -757,7 +845,7 @@
    "kisvállalkozás"
   ],
   "rate": "100% támogatási intenzitás",
-  "modified": "2026-11-30T18:05:39.825Z",
+  "modified": "2026-12-02T16:11:36.538Z",
   "live": true,
   "scope": "hazai",
   "note": "Halgazdálkodási joggal rendelkezők pályázhatnak (szűk kör).",
@@ -780,56 +868,6 @@
    "preference": 85
   },
   "budgetExhausted": true
- },
- {
-  "id": "pg-2025-1.1.1-BAY_VOUCHER",
-  "code": "2025-1.1.1-BAY_VOUCHER",
-  "title": "KKV-k számára nyújtandó K+F+I szolgáltatások",
-  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
-  "cat": "Kutatás-fejlesztés",
-  "type": "in-kind",
-  "amount": "50–100 M Ft értékű K+F+I szolgáltatás",
-  "keret": 1538461539,
-  "deadline": "2026-12-02",
-  "days": 0,
-  "score": 0,
-  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=2025&code=2025-1.1.1-BAY_VOUCHER",
-  "source": "palyazat.gov.hu",
-  "status": "Aktív",
-  "requested": 1372992420,
-  "remaining": 165469119,
-  "regions": [],
-  "sizeClasses": [
-   "középvállalkozás",
-   "egyéb vállalkozás",
-   "Mikrovállalkozás",
-   "kisvállalkozás",
-   "vállalkozás"
-  ],
-  "rate": "75% támogatási intenzitás",
-  "modified": "2026-11-30T18:05:39.838Z",
-  "live": true,
-  "scope": "hazai",
-  "note": "Nem pénzbeli: a Bay Zoltán K+F szolgáltatását kapja 75%-os intenzitással; a keretből kevés maradt.",
-  "verifiedAt": "2026-09-24",
-  "confidence": "high",
-  "requires": {
-   "rnd_project": true
-  },
-  "requiresEvidence": {
-   "rnd_project": "Nem pénzbeli: a Bay Zoltán K+F szolgáltatását kapja 75%-os intenzitással; a keretből kevés maradt."
-  },
-  "sources": [
-   "https://www.bayzoltan.hu/bay-voucher/",
-   "https://www.bayzoltan.hu/2026/02/12/ujra-megnyilt-a-kkv-k-szamara-nyujtando-kfi-szolgaltatasok-cimu-2025-1-1-1-bay_voucher-kodszamu-felhivas/",
-   "https://www.bayzoltan.hu/2026/06/02/2025-1-1-1-bay_voucher-tamogatasi-kerelmekre-vonatkozoan-megszuletett-a-dontes/"
-  ],
-  "factors": {
-   "size": 92,
-   "industry": 85,
-   "location": 95,
-   "preference": 85
-  }
  },
  {
   "id": "v-mfb-zold-lendulet-hitelprogram",
@@ -995,7 +1033,7 @@
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik.",
    "min_closed_years": "rendelkezik egy – 150 millió Ft felett két* – teljes lezárt éves működési múlttal"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1043,7 +1081,7 @@
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik.",
    "min_closed_years": "rendelkezik egy – 150 millió Ft feletti hitelösszeg igénylése esetén két – teljes lezárt éves működési múlttal."
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1093,7 +1131,7 @@
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik.",
    "min_closed_years": "rendelkezik egy – 150 millió Ft felett két* – teljes lezárt éves működési múlttal"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1141,7 +1179,7 @@
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik.",
    "min_closed_years": "rendelkezik legalább egy teljes lezárt éves működési múlttal"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1185,7 +1223,7 @@
   "requiresEvidence": {
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik."
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1232,7 +1270,7 @@
    "bank_loan": "Széchenyi Kártya Program: a lízinget a KAVOSZ ügyintézőnél, a partner lízingtársaságon keresztül lehet igényelni.",
    "min_closed_years": "rendelkezik legalább egy teljes lezárt éves működési múlttal"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1277,7 +1315,7 @@
   "requiresEvidence": {
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik."
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1323,10 +1361,10 @@
   },
   "requiresEvidence": {
    "tourism_ntak": "NTAK-regisztrált turisztikai vállalkozások és egyéni vállalkozók beruházásai max. 5 éves futamidővel, fedezet nélkül.",
-   "min_closed_years": "kétéven belül alapított vállalkozás nem igényelhet KTH START Kölcsönt.",
+   "min_closed_years": "2025 tavaszán indított vállalkozás igényelhet KTH START Kölcsönt? Nem, kétéven belül alapított vállalkozás nem igényelhet KTH START Kölcsönt.",
    "positive_equity": "Csak nyereségesen működő vállalkozások jogosultak hitel igénylésére?"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1372,10 +1410,10 @@
   },
   "requiresEvidence": {
    "tourism_ntak": "NTAK-regisztrált turisztikai vállalkozások és egyéni vállalkozók forgóeszköz-finanszírozása max. 3 éves futamidővel, fedezet nélkül.",
-   "min_closed_years": "kétéven belül alapított vállalkozás nem igényelhet KTH START Kölcsönt.",
+   "min_closed_years": "2025 tavaszán indított vállalkozás igényelhet KTH START Kölcsönt? Nem, kétéven belül alapított vállalkozás nem igényelhet KTH START Kölcsönt.",
    "positive_equity": "Csak nyereségesen működő vállalkozások jogosultak hitel igénylésére?"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1601,7 +1639,7 @@
    "farmer": "Elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat; 3. szakasz 2026.11.05–12.16.",
    "applicant_only": "Elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat."
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1643,7 +1681,7 @@
   "verifiedAt": "2026-09-24",
   "confidence": "high",
   "scope": "hazai",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1694,7 +1732,7 @@
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik.",
    "min_closed_years": "rendelkezik legalább egy (25 millió forint felett két) lezárt teljes naptári évre vonatkozó működési múlttal, ill."
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1708,7 +1746,7 @@
  {
   "id": "v-horizon-eic-2026-accelerator-01",
   "code": "HORIZON-EIC-2026-ACCELERATOR-01",
-  "title": "EIC Accelerator 2026 – Open & Challenges (EIC Accelerator: mélytech startupok/KKV-k skálázása)",
+  "title": "EIC Accelerator: mélytech startupok/KKV-k skálázása",
   "issuer": "Horizon Europe – EIC",
   "cat": "Kutatás-fejlesztés",
   "type": "grant+equity",
@@ -1739,21 +1777,22 @@
    "deeptech": "EIC Accelerator: mélytech startupok/KKV-k skálázása",
    "rnd_project": "EIC Accelerator: innovációs projekt (TRL 5/6 → 9) és skálázás támogatása."
   },
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
-  "stale": true,
   "factors": {
    "size": 75,
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "EIC Accelerator 2026 – Open & Challenges"
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-49",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-49",
-  "title": "'Proof of market' to improve valorisation and commercialisation of Horizon generated R&I results (Piacigazolás korábbi Horizon-eredmények hasznosítására)",
+  "title": "Piacigazolás korábbi Horizon-eredmények hasznosítására",
   "issuer": "Horizon Europe",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -1782,7 +1821,7 @@
    "consortium": "Kis konzorcium (spin-off, startup, KKV)",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1791,12 +1830,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "'Proof of market' to improve valorisation and commercialisation of Horizon generated R&I results"
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-08",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-08",
-  "title": "Textile circularity through advanced processing and manufacturing technologies (Textilkörforgás fejlett gyártástechnológiákkal)",
+  "title": "Textilkörforgás fejlett gyártástechnológiákkal",
   "issuer": "Horizon Europe",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -1825,7 +1865,7 @@
    "consortium": "Konzorciumos IA",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1834,12 +1874,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Textile circularity through advanced processing and manufacturing technologies"
  },
  {
   "id": "v-horizon-cl4-2027-04-digital-emerging-04",
   "code": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-04",
-  "title": "Apply AI: Challenge-Driven AI Innovation Booster in Apply AI prioritised sectors (Kihívásalapú MI-innovációs gyorsító)",
+  "title": "Kihívásalapú MI-innovációs gyorsító",
   "issuer": "Horizon Europe",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -1868,7 +1909,7 @@
    "consortium": "Konzorcium pályázik, de a keret nagy része kaszkádban megy KKV-k vagy KKV-vezette kis csapatok felé.",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1877,12 +1918,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Apply AI: Challenge-Driven AI Innovation Booster in Apply AI prioritised sectors"
  },
  {
   "id": "v-horizon-cl4-2027-04-digital-emerging-05",
   "code": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
-  "title": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption (MI-alapú ipari robotika bevezetése)",
+  "title": "MI-alapú ipari robotika bevezetése",
   "issuer": "Horizon Europe",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -1911,7 +1953,7 @@
    "consortium": "Nagy konzorciumos IA",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1920,12 +1962,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption"
  },
  {
   "id": "v-horizon-cl5-2027-05-d4-05",
   "code": "HORIZON-CL5-2027-05-D4-05",
-  "title": "On-site robotic and automated techniques for building renovation and new construction (Robotizált építés és felújítás)",
+  "title": "Robotizált építés és felújítás",
   "issuer": "Horizon Europe",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -1954,7 +1997,7 @@
    "consortium": "Konzorcium szükséges",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1963,12 +2006,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "On-site robotic and automated techniques for building renovation and new construction"
  },
  {
   "id": "v-horizon-cl6-2027-02-farm2fork-05",
   "code": "HORIZON-CL6-2027-02-FARM2FORK-05",
-  "title": "Enhancing farmer's profitability and resilience through innovations for diversified crops and value chains (Gazdák jövedelmezősége diverzifikált növénykultúrákkal)",
+  "title": "Gazdák jövedelmezősége diverzifikált növénykultúrákkal",
   "issuer": "Horizon Europe",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -1997,7 +2041,7 @@
    "consortium": "Multi-actor konzorcium",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2006,12 +2050,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Enhancing farmer's profitability and resilience through innovations for diversified crops and value chains"
  },
  {
   "id": "v-horizon-cl6-2027-02-communities-02",
   "code": "HORIZON-CL6-2027-02-COMMUNITIES-02",
-  "title": "Empowering local urban food systems entrepreneurship and innovation (Helyi városi élelmiszer-vállalkozások támogatása)",
+  "title": "Helyi városi élelmiszer-vállalkozások támogatása",
   "issuer": "Horizon Europe",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -2040,7 +2085,7 @@
    "consortium": "Konzorcium",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2049,55 +2094,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
- },
- {
-  "id": "v-horizon-neb-2026-01-regen-01",
-  "code": "HORIZON-NEB-2026-01-REGEN-01",
-  "title": "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings (Megfizethető hőkomfort-megoldások épületekben – NEB)",
-  "issuer": "Horizon Europe",
-  "cat": "Energiahatékonyság",
-  "type": "grant",
-  "amount": "~€4M",
-  "rate": null,
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "sizeClasses": [],
-  "regions": [],
-  "note": "Konzorciumos innovációs akció; építőipari/energetikai KKV-k partnerként reálisak.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-regen-01",
-  "source": "ec.europa.eu",
-  "sources": [
-   "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-neb-2026-01-regen-01.json"
-  ],
-  "verifiedAt": "2026-09-24",
-  "confidence": "high",
-  "scope": "eu",
-  "singleApplicant": false,
-  "requires": {
-   "consortium": true,
-   "rnd_project": true
   },
-  "requiresEvidence": {
-   "consortium": "Konzorciumos innovációs akció",
-   "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
-  },
-  "lastChecked": "2026-11-30",
-  "live": false,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  }
+  "titleOriginal": "Empowering local urban food systems entrepreneurship and innovation"
  },
  {
   "id": "v-eurostars-3-call-12",
   "code": "EUROSTARS-3-CALL-12",
-  "title": "Eurostars Call 12 (Eurostars 12. felhívás – KKV-vezette nemzetközi K+F)",
+  "title": "Eurostars 12. felhívás – KKV-vezette nemzetközi K+F",
   "issuer": "Horizon Europe – Eurostars-3 partnership (Eureka)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2135,12 +2138,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Eurostars Call 12"
  },
  {
   "id": "v-horizon-eie-womentecheu-2",
   "code": "HORIZON-EIE-WOMENTECHEU-2",
-  "title": "Women TechEU 2 – EIC (Női alapítású mélytech startupok támogatása)",
+  "title": "Női alapítású mélytech startupok támogatása",
   "issuer": "Horizon Europe – EIC (FSTP)",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -2173,7 +2177,7 @@
   "altUrls": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
   ],
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2182,12 +2186,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "Women TechEU 2 – EIC"
  },
  {
   "id": "v-digital-eccc-2027-deploy-cyber-11-ai4sme",
   "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
-  "title": "Strengthening cybersecurity capacities of European SMEs with cybersecure AI-powered solutions (KKV-k kiberbiztonsága MI-alapú megoldásokkal)",
+  "title": "KKV-k kiberbiztonsága MI-alapú megoldásokkal",
   "issuer": "Digital Europe (ECCC)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2215,7 +2220,7 @@
   "requiresEvidence": {
    "consortium": "SME Support Action konzorciumoknak (KKV-knál 75% intenzitás)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2224,12 +2229,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Strengthening cybersecurity capacities of European SMEs with cybersecure AI-powered solutions"
  },
  {
   "id": "v-ngi-restack",
   "code": null,
-  "title": "NLnet Restack – Open Internet Stack fund (Nyílt internetes technológiai verem – NGI)",
+  "title": "Nyílt internetes technológiai verem – NGI",
   "issuer": "Horizon Europe – NGI cascade (FSTP)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2254,7 +2260,7 @@
   "altUrls": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400841"
   ],
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2263,12 +2269,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "NLnet Restack – Open Internet Stack fund"
  },
  {
   "id": "v-ngi-codesupply",
   "code": null,
-  "title": "NLnet CodeSupply – software supply chain security (Szoftver-ellátási lánc biztonsága)",
+  "title": "Szoftver-ellátási lánc biztonsága",
   "issuer": "Horizon Europe – NGI cascade (FSTP)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2290,7 +2297,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2299,12 +2306,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "NLnet CodeSupply – software supply chain security"
  },
  {
   "id": "v-nostradamus-oc1",
   "code": "NOSTRADAMUS-OC1",
-  "title": "NOSTRADAMUS Open Call #1 – Digital Solutions for Sustainable Agriculture (Digitális megoldások a fenntartható mezőgazdaságért)",
+  "title": "Digitális megoldások a fenntartható mezőgazdaságért",
   "issuer": "Horizon Europe cascade (FSTP)",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -2329,7 +2337,7 @@
   "altUrls": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45657640"
   ],
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2338,12 +2346,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "NOSTRADAMUS Open Call #1 – Digital Solutions for Sustainable Agriculture"
  },
  {
   "id": "v-euipo-sme-fund-2026",
   "code": "EUIPO-SME-FUND-2026",
-  "title": "SME Fund 2026 – Ideas Powered for Business (KKV Alap 2026 – szellemitulajdon-védelmi utalványok)",
+  "title": "KKV Alap 2026 – szellemitulajdon-védelmi utalványok",
   "issuer": "Single Market Programme (EUIPO)",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -2374,12 +2383,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "SME Fund 2026 – Ideas Powered for Business"
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-22",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-22",
-  "title": "Innovative advanced materials and new production processes – reducing dependencies on Critical and Strategic Raw Materials (IA) (Innovatív anyagok és gyártási eljárások a kritikus nyersanyagfüggőség csökkentésére)",
+  "title": "Innovatív anyagok és gyártási eljárások a kritikus nyersanyagfüggőség csökkentésére",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2408,7 +2418,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2417,12 +2427,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Innovative advanced materials and new production processes – reducing dependencies on Critical and Strategic Raw Materials (IA)"
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-02",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-02",
-  "title": "Advanced manufacturing for key products (IA) (Fejlett gyártás kulcstermékekhez – Made in Europe)",
+  "title": "Fejlett gyártás kulcstermékekhez – Made in Europe",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2451,7 +2462,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2460,12 +2471,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Advanced manufacturing for key products (IA)"
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-16",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-16",
-  "title": "Technologies for innovative processing of raw materials (IA) (Nyersanyag-feldolgozási innovatív technológiák)",
+  "title": "Nyersanyag-feldolgozási innovatív technológiák",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2494,7 +2506,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2503,12 +2515,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Technologies for innovative processing of raw materials (IA)"
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-61",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-61",
-  "title": "Fast Track to Research and Innovation for breakthroughs in industrial technologies (Gyorsított K+F+I ipari technológiai áttörésekhez)",
+  "title": "Gyorsított K+F+I ipari technológiai áttörésekhez",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2537,7 +2550,7 @@
    "consortium": "Kis nemzetközi konzorcium (max. 6 résztvevő",
    "rnd_project": "Horizon Europe – Cluster 4: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2546,12 +2559,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Fast Track to Research and Innovation for breakthroughs in industrial technologies"
  },
  {
   "id": "v-horizon-cl4-2027-01-mat-prod-62",
   "code": "HORIZON-CL4-2027-01-MAT-PROD-62",
-  "title": "Fast Track to Innovation for breakthroughs in the Chemical Industry Action Plan (Gyorsított innováció a vegyipari akcióterv áttöréseihez)",
+  "title": "Gyorsított innováció a vegyipari akcióterv áttöréseihez",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2580,7 +2594,7 @@
    "consortium": "Kis nemzetközi konzorcium (max. 6 résztvevő",
    "rnd_project": "Horizon Europe – Cluster 4: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2589,12 +2603,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Fast Track to Innovation for breakthroughs in the Chemical Industry Action Plan"
  },
  {
   "id": "v-horizon-cl4-2027-02-mat-prod-32-two-stage",
   "code": "HORIZON-CL4-2027-02-MAT-PROD-32-two-stage",
-  "title": "Efficient energy input from renewable sources and energy management in the process industries (IA, two-stage) (Megújuló energia és energiamenedzsment a feldolgozóiparban – kétfordulós)",
+  "title": "Megújuló energia és energiamenedzsment a feldolgozóiparban – kétfordulós",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -2623,7 +2638,7 @@
    "consortium": "nemzetközi konzorcium (min. 3 ország), feldolgozóipari vállalatok vezetésével",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2632,12 +2647,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Efficient energy input from renewable sources and energy management in the process industries (IA, two-stage)"
  },
  {
   "id": "v-horizon-cl4-2027-04-data-08",
   "code": "HORIZON-CL4-2027-04-DATA-08",
-  "title": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA) (Telco edge-felhő keresleti oldali pilot demonstrátorok)",
+  "title": "Telco edge-felhő keresleti oldali pilot demonstrátorok",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2666,7 +2682,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2675,12 +2691,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA)"
  },
  {
   "id": "v-horizon-cl4-2027-04-data-09",
   "code": "HORIZON-CL4-2027-04-DATA-09",
-  "title": "Energy efficiency and sustainability of AI data processing in Data Centres (IA) (MI-adatfeldolgozás energiahatékonysága adatközpontokban)",
+  "title": "MI-adatfeldolgozás energiahatékonysága adatközpontokban",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2709,7 +2726,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2718,12 +2735,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Energy efficiency and sustainability of AI data processing in Data Centres (IA)"
  },
  {
   "id": "v-horizon-cl4-2027-04-digital-emerging-06",
   "code": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-06",
-  "title": "International cooperation in AI (IA) (Nemzetközi együttműködés a mesterséges intelligenciában)",
+  "title": "Nemzetközi együttműködés a mesterséges intelligenciában",
   "issuer": "Horizon Europe – Cluster 4",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -2752,7 +2770,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2761,12 +2779,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "International cooperation in AI (IA)"
  },
  {
   "id": "v-horizon-cl4-2027-space-03-12",
   "code": "HORIZON-CL4-2027-SPACE-03-12",
-  "title": "Digital solutions for autonomy for space transportation systems, design and simulation tools (IA) (Digitális megoldások űrszállítási rendszerek autonómiájához)",
+  "title": "Digitális megoldások űrszállítási rendszerek autonómiájához",
   "issuer": "Horizon Europe – Cluster 4 (Space)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2795,7 +2814,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 4 (Space): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2804,12 +2823,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Digital solutions for autonomy for space transportation systems, design and simulation tools (IA)"
  },
  {
   "id": "v-horizon-cl4-2027-space-03-34",
   "code": "HORIZON-CL4-2027-SPACE-03-34",
-  "title": "Preparing demonstration missions for collaborative Earth Observation and Satellite telecommunication (IA) (Földmegfigyelési és műholdas távközlési demonstrációs missziók előkészítése)",
+  "title": "Földmegfigyelési és műholdas távközlési demonstrációs missziók előkészítése",
   "issuer": "Horizon Europe – Cluster 4 (Space)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -2838,7 +2858,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 4 (Space): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2847,141 +2867,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
- },
- {
-  "id": "v-horizon-cl5-2026-11-d3-05",
-  "code": "HORIZON-CL5-2026-11-D3-05",
-  "title": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from sustainable regional value chains (IA) (Szilárd bioüzemanyag-ellátás és nagy hatásfokú kapcsolt energiatermelés demonstrációja)",
-  "issuer": "Horizon Europe – Cluster 5",
-  "cat": "Energiahatékonyság",
-  "type": "grant",
-  "amount": "~€6.75M / projekt",
-  "rate": null,
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "sizeClasses": [],
-  "regions": [],
-  "note": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból); KKV partnerként részt vehet.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-05",
-  "source": "ec.europa.eu",
-  "sources": [
-   "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-cl5-2026-11-d3-05.json"
-  ],
-  "verifiedAt": "2026-09-24",
-  "confidence": "high",
-  "scope": "eu",
-  "singleApplicant": false,
-  "requires": {
-   "consortium": true,
-   "rnd_project": true
   },
-  "requiresEvidence": {
-   "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
-   "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
-  },
-  "lastChecked": "2026-11-30",
-  "live": false,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  }
- },
- {
-  "id": "v-horizon-cl5-2026-11-d3-14",
-  "code": "HORIZON-CL5-2026-11-D3-14",
-  "title": "Improved system design for innovative PV applications (IA) (Innovatív napelemes alkalmazások rendszertervezése)",
-  "issuer": "Horizon Europe – Cluster 5",
-  "cat": "Energiahatékonyság",
-  "type": "grant",
-  "amount": "~€7.5M / projekt",
-  "rate": null,
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "sizeClasses": [],
-  "regions": [],
-  "note": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból); KKV partnerként részt vehet.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-14",
-  "source": "ec.europa.eu",
-  "sources": [
-   "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-cl5-2026-11-d3-14.json"
-  ],
-  "verifiedAt": "2026-09-24",
-  "confidence": "high",
-  "scope": "eu",
-  "singleApplicant": false,
-  "requires": {
-   "consortium": true,
-   "rnd_project": true
-  },
-  "requiresEvidence": {
-   "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
-   "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
-  },
-  "lastChecked": "2026-11-30",
-  "live": false,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  }
- },
- {
-  "id": "v-horizon-cl5-2026-11-d3-23",
-  "code": "HORIZON-CL5-2026-11-D3-23",
-  "title": "Data sharing to support the training and development of AI foundation models in the energy sector (IA) (Adatmegosztás energetikai MI-alapmodellek fejlesztéséhez)",
-  "issuer": "Horizon Europe – Cluster 5",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "~€10M / projekt",
-  "rate": null,
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "sizeClasses": [],
-  "regions": [],
-  "note": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból); KKV partnerként részt vehet.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-23",
-  "source": "ec.europa.eu",
-  "sources": [
-   "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-cl5-2026-11-d3-23.json"
-  ],
-  "verifiedAt": "2026-09-24",
-  "confidence": "high",
-  "scope": "eu",
-  "singleApplicant": false,
-  "requires": {
-   "consortium": true,
-   "rnd_project": true
-  },
-  "requiresEvidence": {
-   "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
-   "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
-  },
-  "lastChecked": "2026-11-30",
-  "live": false,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  }
+  "titleOriginal": "Preparing demonstration missions for collaborative Earth Observation and Satellite telecommunication (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-02-d2-05",
   "code": "HORIZON-CL5-2027-02-D2-05",
-  "title": "Improvement of Adaptability, Flexibility and Efficiency of Existing Battery Recycling Processes (IA) (Akkumulátor-újrahasznosítási eljárások hatékonyságának javítása)",
+  "title": "Akkumulátor-újrahasznosítási eljárások hatékonyságának javítása",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3010,7 +2902,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3019,12 +2911,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Improvement of Adaptability, Flexibility and Efficiency of Existing Battery Recycling Processes (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-02-d2-06",
   "code": "HORIZON-CL5-2027-02-D2-06",
-  "title": "Sustainable and Competitive Cell Production Techniques for Lithium-ion and Sodium-ion Batteries (IA) (Fenntartható Li-ion és Na-ion cellagyártási technikák)",
+  "title": "Fenntartható Li-ion és Na-ion cellagyártási technikák",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -3053,7 +2946,7 @@
    "consortium": "Nagy ipari konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3062,12 +2955,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Sustainable and Competitive Cell Production Techniques for Lithium-ion and Sodium-ion Batteries (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-02-d3-07",
   "code": "HORIZON-CL5-2027-02-D3-07",
-  "title": "Concentrated solar thermal systems for decarbonising industrial processes (IA) (Koncentrált napenergia ipari folyamatok dekarbonizációjára)",
+  "title": "Koncentrált napenergia ipari folyamatok dekarbonizációjára",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3096,7 +2990,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3105,12 +2999,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Concentrated solar thermal systems for decarbonising industrial processes (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-02-d3-15",
   "code": "HORIZON-CL5-2027-02-D3-15",
-  "title": "Production technologies for solar photovoltaics beyond the state-of-the-art (IA) (Élvonalbeli napelemgyártási technológiák)",
+  "title": "Élvonalbeli napelemgyártási technológiák",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3139,7 +3034,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3148,12 +3043,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Production technologies for solar photovoltaics beyond the state-of-the-art (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-02-d3-24",
   "code": "HORIZON-CL5-2027-02-D3-24",
-  "title": "Large scale operational validation and upscaling of (Generative) AI tools powering a next generation digital energy system (IA) (Generatív MI-eszközök nagyléptékű validálása az energiarendszerben)",
+  "title": "Generatív MI-eszközök nagyléptékű validálása az energiarendszerben",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -3182,7 +3078,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3191,12 +3087,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Large scale operational validation and upscaling of (Generative) AI tools powering a next generation digital energy system (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-02-d3-30",
   "code": "HORIZON-CL5-2027-02-D3-30",
-  "title": "Advancements in Direct Air Capture (IA) (Közvetlen légköri szén-dioxid-leválasztás fejlesztése)",
+  "title": "Közvetlen légköri szén-dioxid-leválasztás fejlesztése",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3225,7 +3122,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3234,12 +3131,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Advancements in Direct Air Capture (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-03-d5-04",
   "code": "HORIZON-CL5-2027-03-D5-04",
-  "title": "Demonstration of zero emission coaches and buses in long distance operations (IA) (Zéró emissziós távolsági buszok demonstrációja)",
+  "title": "Zéró emissziós távolsági buszok demonstrációja",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -3268,7 +3166,7 @@
    "consortium": "Nagy ipari konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3277,12 +3175,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Demonstration of zero emission coaches and buses in long distance operations (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-03-d5-05",
   "code": "HORIZON-CL5-2027-03-D5-05",
-  "title": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (IA) (MCS-kompatibilis moduláris hajtáslánc nehézgépjárművekhez)",
+  "title": "MCS-kompatibilis moduláris hajtáslánc nehézgépjárművekhez",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -3311,7 +3210,7 @@
    "consortium": "Nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3320,12 +3219,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-05-d2-08",
   "code": "HORIZON-CL5-2027-05-D2-08",
-  "title": "Demonstration for Long-duration Battery Energy Storage Systems (IA) (Hosszú időtartamú akkumulátoros energiatárolás demonstrációja)",
+  "title": "Hosszú időtartamú akkumulátoros energiatárolás demonstrációja",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3354,7 +3254,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3363,12 +3263,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Demonstration for Long-duration Battery Energy Storage Systems (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-05-d4-06",
   "code": "HORIZON-CL5-2027-05-D4-06",
-  "title": "Thermal energy optimisation and waste heat recovery of high energy demand IT rooms in buildings or small edge data centres (IA) (Szerverterem/edge adatközpont hulladékhő-hasznosítás)",
+  "title": "Szerverterem/edge adatközpont hulladékhő-hasznosítás",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3397,7 +3298,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3406,12 +3307,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Thermal energy optimisation and waste heat recovery of high energy demand IT rooms in buildings or small edge data centres (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-05-d4-09",
   "code": "HORIZON-CL5-2027-05-D4-09",
-  "title": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power (IA) (Ipari hulladékhő villamos/mechanikai energiává alakítása)",
+  "title": "Ipari hulladékhő villamos/mechanikai energiává alakítása",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3440,7 +3342,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3449,12 +3351,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-07-d3-17",
   "code": "HORIZON-CL5-2027-07-D3-17",
-  "title": "PV based electrification of the economy: PV systems supporting industrial electrification and electricity market participation (IA) (Napelemes rendszerek ipari villamosításhoz és piaci részvételhez)",
+  "title": "Napelemes rendszerek ipari villamosításhoz és piaci részvételhez",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3483,7 +3386,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3492,12 +3395,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "PV based electrification of the economy: PV systems supporting industrial electrification and electricity market participation (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-07-d3-26",
   "code": "HORIZON-CL5-2027-07-D3-26",
-  "title": "Advanced Distribution Management Systems for more efficient and flexible distribution grids (IA) (Fejlett elosztóhálózat-irányítási rendszerek)",
+  "title": "Fejlett elosztóhálózat-irányítási rendszerek",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3526,7 +3430,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3535,12 +3439,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Advanced Distribution Management Systems for more efficient and flexible distribution grids (IA)"
  },
  {
   "id": "v-horizon-cl5-2027-07-d3-27",
   "code": "HORIZON-CL5-2027-07-D3-27",
-  "title": "Integrated Approaches for Retrofitting Infrastructures with Innovative Energy Storage Technologies (IA) (Infrastruktúrák utólagos felszerelése innovatív energiatárolással)",
+  "title": "Infrastruktúrák utólagos felszerelése innovatív energiatárolással",
   "issuer": "Horizon Europe – Cluster 5",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -3569,7 +3474,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3578,12 +3483,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Integrated Approaches for Retrofitting Infrastructures with Innovative Energy Storage Technologies (IA)"
  },
  {
   "id": "v-horizon-cl6-2027-01-circbio-01",
   "code": "HORIZON-CL6-2027-01-CIRCBIO-01",
-  "title": "Enhancing ecodesign and circularity of consumer electronics (IA) (Fogyasztói elektronika ökodizájnja és körforgásossága)",
+  "title": "Fogyasztói elektronika ökodizájnja és körforgásossága",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3612,7 +3518,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3621,12 +3527,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Enhancing ecodesign and circularity of consumer electronics (IA)"
  },
  {
   "id": "v-horizon-cl6-2027-01-circbio-02",
   "code": "HORIZON-CL6-2027-01-CIRCBIO-02",
-  "title": "Enhancing ecodesign and circularity of construction products (IA) (Építőipari termékek ökodizájnja és körforgásossága)",
+  "title": "Építőipari termékek ökodizájnja és körforgásossága",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3655,7 +3562,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3664,12 +3571,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Enhancing ecodesign and circularity of construction products (IA)"
  },
  {
   "id": "v-horizon-cl6-2027-01-circbio-07",
   "code": "HORIZON-CL6-2027-01-CIRCBIO-07",
-  "title": "Improving biomass flows for a sustainable and circular bioeconomy (IA) (Biomassza-áramok javítása a körforgásos biogazdaságban)",
+  "title": "Biomassza-áramok javítása a körforgásos biogazdaságban",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -3698,7 +3606,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3707,12 +3615,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Improving biomass flows for a sustainable and circular bioeconomy (IA)"
  },
  {
   "id": "v-horizon-cl6-2027-01-circbio-08",
   "code": "HORIZON-CL6-2027-01-CIRCBIO-08",
-  "title": "Biotechnology application for CCU (IA) (Biotechnológia a szén-dioxid-hasznosításban)",
+  "title": "Biotechnológia a szén-dioxid-hasznosításban",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3741,7 +3650,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3750,12 +3659,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Biotechnology application for CCU (IA)"
  },
  {
   "id": "v-horizon-cl6-2027-01-circbio-09",
   "code": "HORIZON-CL6-2027-01-CIRCBIO-09",
-  "title": "Increasing the circularity of bio-based sector: upcycling and recycling for higher value (IA) (Bioalapú szektor körforgásossága: upcycling és újrahasznosítás)",
+  "title": "Bioalapú szektor körforgásossága: upcycling és újrahasznosítás",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3784,7 +3694,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3793,12 +3703,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Increasing the circularity of bio-based sector: upcycling and recycling for higher value (IA)"
  },
  {
   "id": "v-horizon-cl6-2027-01-biodiv-03",
   "code": "HORIZON-CL6-2027-01-BIODIV-03",
-  "title": "Technical innovation to protect ecosystems and to scale up their restoration (IA) (Műszaki innováció az ökoszisztémák védelmére és helyreállítására)",
+  "title": "Műszaki innováció az ökoszisztémák védelmére és helyreállítására",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -3827,7 +3738,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3836,12 +3747,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Technical innovation to protect ecosystems and to scale up their restoration (IA)"
  },
  {
   "id": "v-horizon-cl6-2027-02-farm2fork-02",
   "code": "HORIZON-CL6-2027-02-FARM2FORK-02",
-  "title": "Increasing mitigation of GHG emissions and feed efficiency through feed additives (IA) (Takarmány-adalékok az üvegházgáz-kibocsátás csökkentésére)",
+  "title": "Takarmány-adalékok az üvegházgáz-kibocsátás csökkentésére",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -3870,7 +3782,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3879,12 +3791,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Increasing mitigation of GHG emissions and feed efficiency through feed additives (IA)"
  },
  {
   "id": "v-horizon-cl6-2027-02-farm2fork-06",
   "code": "HORIZON-CL6-2027-02-FARM2FORK-06",
-  "title": "Unleashing the potential of sustainable small-scale aquatic food production and recreational fisheries (IA) (Fenntartható kisléptékű akvakultúra és horgászturizmus)",
+  "title": "Fenntartható kisléptékű akvakultúra és horgászturizmus",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -3913,7 +3826,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3922,12 +3835,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Unleashing the potential of sustainable small-scale aquatic food production and recreational fisheries (IA)"
  },
  {
   "id": "v-horizon-cl6-2027-02-farm2fork-07",
   "code": "HORIZON-CL6-2027-02-FARM2FORK-07",
-  "title": "Towards commercialization of food systems microbiome solutions (IA) (Élelmiszer-rendszerek mikrobiom-megoldásainak piacra vitele)",
+  "title": "Élelmiszer-rendszerek mikrobiom-megoldásainak piacra vitele",
   "issuer": "Horizon Europe – Cluster 6",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -3956,7 +3870,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3965,12 +3879,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Towards commercialization of food systems microbiome solutions (IA)"
  },
  {
   "id": "v-horizon-hlth-2027-02-ind-02-two-stage",
   "code": "HORIZON-HLTH-2027-02-IND-02-two-stage",
-  "title": "Portable and versatile Point-of-care diagnostics (IA, two-stage) (Hordozható, sokoldalú helyszíni diagnosztika – kétfordulós)",
+  "title": "Hordozható, sokoldalú helyszíni diagnosztika – kétfordulós",
   "issuer": "Horizon Europe – Cluster 1 (Health)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4000,7 +3915,7 @@
    "consortium": "nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 1 (Health): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4009,12 +3924,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Portable and versatile Point-of-care diagnostics (IA, two-stage)"
  },
  {
   "id": "v-horizon-hlth-2027-01-ind-01",
   "code": "HORIZON-HLTH-2027-01-IND-01",
-  "title": "Development of cell-free protein synthesis platforms for discovery and/or production of biologicals (RIA) (Sejtmentes fehérjeszintézis-platformok biológiai gyógyszerekhez)",
+  "title": "Sejtmentes fehérjeszintézis-platformok biológiai gyógyszerekhez",
   "issuer": "Horizon Europe – Cluster 1 (Health)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4044,7 +3960,7 @@
    "consortium": "Nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 1 (Health): kutatási-innovációs projekt (RIA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4053,12 +3969,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Development of cell-free protein synthesis platforms for discovery and/or production of biologicals (RIA)"
  },
  {
   "id": "v-horizon-hlth-2027-01-disease-08",
   "code": "HORIZON-HLTH-2027-01-DISEASE-08",
-  "title": "Development of innovative antimicrobials against pathogens resistant to antimicrobials (RIA) (Innovatív antimikrobiális szerek rezisztens kórokozók ellen)",
+  "title": "Innovatív antimikrobiális szerek rezisztens kórokozók ellen",
   "issuer": "Horizon Europe – Cluster 1 (Health)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4088,7 +4005,7 @@
    "consortium": "Nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 1 (Health): kutatási-innovációs projekt (RIA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4097,12 +4014,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Development of innovative antimicrobials against pathogens resistant to antimicrobials (RIA)"
  },
  {
   "id": "v-horizon-hlth-2027-03-tool-04",
   "code": "HORIZON-HLTH-2027-03-TOOL-04",
-  "title": "Virtual Human Twins for integrated clinical decision support in prevention and diagnosis (RIA) (Virtuális emberi ikrek klinikai döntéstámogatáshoz)",
+  "title": "Virtuális emberi ikrek klinikai döntéstámogatáshoz",
   "issuer": "Horizon Europe – Cluster 1 (Health)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -4132,7 +4050,7 @@
    "consortium": "Nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 1 (Health): kutatási-innovációs projekt (RIA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4141,12 +4059,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Virtual Human Twins for integrated clinical decision support in prevention and diagnosis (RIA)"
  },
  {
   "id": "v-horizon-cl3-2027-01-ssri-01",
   "code": "HORIZON-CL3-2027-01-SSRI-01",
-  "title": "Accelerating uptake through open proposals for advanced SME innovation (IA) (KKV-innováció gyorsított bevezetése a biztonsági piacon – nyitott téma)",
+  "title": "KKV-innováció gyorsított bevezetése a biztonsági piacon – nyitott téma",
   "issuer": "Horizon Europe – Cluster 3",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -4175,7 +4094,7 @@
    "consortium": "Nemzetközi konzorcium",
    "rnd_project": "Horizon Europe – Cluster 3: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4184,12 +4103,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Accelerating uptake through open proposals for advanced SME innovation (IA)"
  },
  {
   "id": "v-horizon-cl3-2027-01-drs-01",
   "code": "HORIZON-CL3-2027-01-DRS-01",
-  "title": "Advanced protective gear for CBRN-E environments and smart protective equipment for disaster responders (IA) (CBRN-E védőfelszerelések és okos védőeszközök)",
+  "title": "CBRN-E védőfelszerelések és okos védőeszközök",
   "issuer": "Horizon Europe – Cluster 3",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4218,7 +4138,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 3: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4227,12 +4147,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Advanced protective gear for CBRN-E environments and smart protective equipment for disaster responders (IA)"
  },
  {
   "id": "v-horizon-cl3-2027-01-drs-03",
   "code": "HORIZON-CL3-2027-01-DRS-03",
-  "title": "Enhancing decision support systems for disaster crises using emerging technologies (IA) (Döntéstámogató rendszerek katasztrófahelyzetekre)",
+  "title": "Döntéstámogató rendszerek katasztrófahelyzetekre",
   "issuer": "Horizon Europe – Cluster 3",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -4261,7 +4182,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 3: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4270,12 +4191,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Enhancing decision support systems for disaster crises using emerging technologies (IA)"
  },
  {
   "id": "v-horizon-cl3-2027-01-infra-01",
   "code": "HORIZON-CL3-2027-01-INFRA-01",
-  "title": "Enhancing physical protection of critical infrastructures (IA) (Kritikus infrastruktúrák fizikai védelme)",
+  "title": "Kritikus infrastruktúrák fizikai védelme",
   "issuer": "Horizon Europe – Cluster 3",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4304,7 +4226,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 3: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4313,12 +4235,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Enhancing physical protection of critical infrastructures (IA)"
  },
  {
   "id": "v-horizon-miss-2027-04-cit-01",
   "code": "HORIZON-MISS-2027-04-CIT-01",
-  "title": "Innovative microgrids for improved energy system integration and efficiency in urban contexts (IA) (Innovatív városi mikrohálózatok)",
+  "title": "Innovatív városi mikrohálózatok",
   "issuer": "Horizon Europe – Missions (Cities)",
   "cat": "Energiahatékonyság",
   "type": "grant",
@@ -4347,7 +4270,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Missions (Cities): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4356,12 +4279,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Innovative microgrids for improved energy system integration and efficiency in urban contexts (IA)"
  },
  {
   "id": "v-horizon-miss-2027-04-cit-ccri-04",
   "code": "HORIZON-MISS-2027-04-CIT-CCRI-04",
-  "title": "Advancing circular logistics solutions in cities (IA) (Körforgásos városi logisztikai megoldások)",
+  "title": "Körforgásos városi logisztikai megoldások",
   "issuer": "Horizon Europe – Missions (Cities)",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -4390,7 +4314,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Missions (Cities): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4399,12 +4323,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Advancing circular logistics solutions in cities (IA)"
  },
  {
   "id": "v-horizon-miss-2027-05-soil-05-two-stage",
   "code": "HORIZON-MISS-2027-05-SOIL-05-two-stage",
-  "title": "Innovative biotechnologies to restore soil health and improve agricultural competitiveness (IA, two-stage) (Innovatív biotechnológiák a talajegészségért – kétfordulós)",
+  "title": "Innovatív biotechnológiák a talajegészségért – kétfordulós",
   "issuer": "Horizon Europe – Missions (Soil)",
   "cat": "Mezőgazdaság",
   "type": "grant",
@@ -4433,7 +4358,7 @@
    "consortium": "nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Missions (Soil): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4442,12 +4367,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Innovative biotechnologies to restore soil health and improve agricultural competitiveness (IA, two-stage)"
  },
  {
   "id": "v-horizon-miss-2027-07-clima-cit-ccri-02",
   "code": "HORIZON-MISS-2027-07-CLIMA-CIT-CCRI-02",
-  "title": "Deploying innovative wastewater management, treatment and valorisation solutions in cities and regions (IA) (Innovatív szennyvízkezelési és -hasznosítási megoldások)",
+  "title": "Innovatív szennyvízkezelési és -hasznosítási megoldások",
   "issuer": "Horizon Europe – Missions (Climate/Cities)",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -4476,7 +4402,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Missions (Climate/Cities): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4485,12 +4411,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Deploying innovative wastewater management, treatment and valorisation solutions in cities and regions (IA)"
  },
  {
   "id": "v-horizon-miss-2027-03-ocean-04",
   "code": "HORIZON-MISS-2027-03-OCEAN-04",
-  "title": "Towards community-driven business models: coastal and freshwaters sustainable tourism (IA) (Közösségi üzleti modellek a tengerparti és édesvízi fenntartható turizmusban)",
+  "title": "Közösségi üzleti modellek a tengerparti és édesvízi fenntartható turizmusban",
   "issuer": "Horizon Europe – Missions (Ocean & Waters)",
   "cat": "Turizmus",
   "type": "grant",
@@ -4519,7 +4446,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Missions (Ocean & Waters): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4528,12 +4455,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Towards community-driven business models: coastal and freshwaters sustainable tourism (IA)"
  },
  {
   "id": "v-horizon-widera-2027-01-widening-01",
   "code": "HORIZON-WIDERA-2027-01-WIDENING-01",
-  "title": "EIC Pre-accelerator – Widening (EIC Pre-akcelerátor a felzárkózó országok startupjainak)",
+  "title": "EIC Pre-akcelerátor a felzárkózó országok startupjainak",
   "issuer": "Horizon Europe – Widening",
   "cat": "KKV fejlesztés",
   "type": "grant",
@@ -4560,7 +4488,7 @@
   "requiresEvidence": {
    "deeptech": "EIC Pre-accelerator: mélytech (deep-tech) startupok/KKV-k felkészítése az EIC Acceleratorra felzárkózó országokban."
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4569,12 +4497,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "EIC Pre-accelerator – Widening"
  },
  {
   "id": "v-horizon-widera-2027-04-widening-01",
   "code": "HORIZON-WIDERA-2027-04-WIDENING-01",
-  "title": "Excellence Hubs (Kiválósági innovációs központok)",
+  "title": "Kiválósági innovációs központok",
   "issuer": "Horizon Europe – Widening",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4603,7 +4532,7 @@
    "consortium": "vállalkozások partnerként részt vehetnek.",
    "rnd_project": "Horizon Europe – Widening: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4612,12 +4541,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Excellence Hubs"
  },
  {
   "id": "v-digital-eccc-2027-deploy-cyber-11-dualuse",
   "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-DUALUSE",
-  "title": "Dual-use technologies (Kettős felhasználású kiberbiztonsági technológiák)",
+  "title": "Kettős felhasználású kiberbiztonsági technológiák",
   "issuer": "Digital Europe (DIGITAL-ECCC)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -4644,7 +4574,7 @@
   "requiresEvidence": {
    "consortium": "EU/EGT-ben bejegyzett jogi személyek (konzorcium)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4653,12 +4583,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Dual-use technologies"
  },
  {
   "id": "v-digital-eccc-2027-deploy-cyber-11-euleg",
   "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-EULEG",
-  "title": "Strengthening EU cybersecurity capacities and capabilities in line with legislative requirements (Kiberbiztonsági képességek erősítése az uniós jogszabályi követelményekhez – pl. NIS2, CRA)",
+  "title": "Kiberbiztonsági képességek erősítése az uniós jogszabályi követelményekhez – pl. NIS2, CRA",
   "issuer": "Digital Europe (DIGITAL-ECCC)",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -4685,7 +4616,7 @@
   "requiresEvidence": {
    "consortium": "EU/EGT-ben bejegyzett jogi személyek (konzorcium)"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4694,12 +4625,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Strengthening EU cybersecurity capacities and capabilities in line with legislative requirements"
  },
  {
   "id": "v-eitum-fsts-2026-c4",
   "code": "EITUM-FSTS-2026-C4",
-  "title": "Financial Support to Startups Open Call 2026 – 4th cut-off (Városi mobilitási startupok befektetési támogatása – 4. forduló)",
+  "title": "Városi mobilitási startupok befektetési támogatása – 4. forduló",
   "issuer": "EIT Urban Mobility",
   "cat": "KKV fejlesztés",
   "type": "equity",
@@ -4722,7 +4654,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4731,12 +4663,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "Financial Support to Startups Open Call 2026 – 4th cut-off"
  },
  {
   "id": "v-eitum-founder-catalyst",
   "code": null,
-  "title": "Techstars x EIT Urban Mobility Founder Catalyst (Pre-akcelerációs program mobilitási startupoknak)",
+  "title": "Pre-akcelerációs program mobilitási startupoknak",
   "issuer": "EIT Urban Mobility",
   "cat": "KKV fejlesztés",
   "type": "grant+equity",
@@ -4758,7 +4691,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4767,12 +4700,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "Techstars x EIT Urban Mobility Founder Catalyst"
  },
  {
   "id": "v-eitum-sioc-2027-01",
   "code": "EITUM-SIOC-2027-01",
-  "title": "Strategic Innovation Open Call – cut-off 28 Jan 2027 (Stratégiai innovációs felhívás városi mobilitásra)",
+  "title": "Stratégiai innovációs felhívás városi mobilitásra",
   "issuer": "EIT Urban Mobility",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4801,7 +4735,7 @@
    "consortium": "Legalább 2 független szervezet 2 különböző EU/HE-társult országból",
    "rnd_project": "EIT Urban Mobility: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4810,12 +4744,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Strategic Innovation Open Call – cut-off 28 Jan 2027"
  },
  {
   "id": "v-eurohpc-aif-playground-fastlane",
   "code": null,
-  "title": "Playground & Fast Lane Access to AI Factories (Gyors GPU-hozzáférés MI-startupoknak és KKV-knak)",
+  "title": "Gyors GPU-hozzáférés MI-startupoknak és KKV-knak",
   "issuer": "EuroHPC JU (Digital Europe/Horizon)",
   "cat": "Digitális átalakulás",
   "type": "in-kind",
@@ -4838,7 +4773,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4847,12 +4782,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "Playground & Fast Lane Access to AI Factories"
  },
  {
   "id": "v-eurohpc-quantum-pilot",
   "code": null,
-  "title": "EuroHPC Quantum Computers – Pilot Access Call (Ingyenes hozzáférés az EuroHPC kvantumszámítógépekhez)",
+  "title": "Ingyenes hozzáférés az EuroHPC kvantumszámítógépekhez",
   "issuer": "EuroHPC JU",
   "cat": "Kutatás-fejlesztés",
   "type": "in-kind",
@@ -4873,7 +4809,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4882,12 +4818,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "EuroHPC Quantum Computers – Pilot Access Call"
  },
  {
   "id": "v-tef-health-oc2",
   "code": "TEF-HEALTH-OC2",
-  "title": "TEF-Health OpenCall #2 – discounted AI & robotics validation services (Kedvezményes MI/robotika-validálási szolgáltatások egészségügyi KKV-knak)",
+  "title": "Kedvezményes MI/robotika-validálási szolgáltatások egészségügyi KKV-knak",
   "issuer": "EU kaszkád (Digital Europe – TEF)",
   "cat": "Digitális átalakulás",
   "type": "in-kind",
@@ -4909,7 +4846,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "requires": {
    "de_minimis": true
   },
@@ -4924,12 +4861,13 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "TEF-Health OpenCall #2 – discounted AI & robotics validation services"
  },
  {
   "id": "v-eureka-xecs-call6",
   "code": "EUREKA-XECS-CALL6",
-  "title": "Xecs Call 6 – 2026 (Eureka klaszter: elektronikai alkatrészek és rendszerek)",
+  "title": "Eureka klaszter: elektronikai alkatrészek és rendszerek",
   "issuer": "Eureka Clusters (NKFIH)",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -4967,12 +4905,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Xecs Call 6 – 2026"
  },
  {
   "id": "v-eye-rolling",
   "code": null,
-  "title": "Erasmus for Young Entrepreneurs (Erasmus fiatal vállalkozóknak – külföldi tapasztalatszerzés tapasztalt vállalkozónál)",
+  "title": "Erasmus fiatal vállalkozóknak – külföldi tapasztalatszerzés tapasztalt vállalkozónál",
   "issuer": "Erasmus Fiatal Vállalkozóknak (EU)",
   "cat": "Oktatás",
   "type": "grant",
@@ -4995,7 +4934,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5004,7 +4943,8 @@
    "industry": 85,
    "location": 95,
    "preference": 72
-  }
+  },
+  "titleOriginal": "Erasmus for Young Entrepreneurs"
  },
  {
   "id": "v-eif-investeu-unicredit-hu",
@@ -5390,7 +5330,7 @@
   "requiresEvidence": {
    "farmer": "A Kedvezményezetti Nyilvántartási Rendszerben (KNYR) regisztrált mezőgazdasági termelők fagykárt szenvedett ültetvényei cseréjére."
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5437,7 +5377,7 @@
   "requiresEvidence": {
    "forestry": "Jóváhagyott erdőtervvel rendelkező, az Evt. szerint nyilvántartott, KNYR-ben regisztrált erdőgazdálkodók."
   },
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5549,99 +5489,6 @@
   }
  },
  {
-  "id": "v-innowwide-call5-2026",
-  "code": "INNOWWIDE-CALL5-2026",
-  "title": "Innowwide 5. felhívás – piaci megvalósíthatósági projektek EU-n kívüli piacokra (Autumn 2026)",
-  "issuer": "Eureka / European Partnership on Innovative SMEs (Horizon Európa társfinanszírozás)",
-  "cat": "Export",
-  "type": "grant",
-  "amount": "fix 60 000 EUR átalány projektenként (70% előleg, 30% zárás után); keret 4,2 M EUR, ~70 projekt",
-  "rate": "max 70%",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": "2026-10-01",
-  "sizeClasses": [
-   "mikrovállalkozás",
-   "kisvállalkozás",
-   "középvállalkozás"
-  ],
-  "regions": [],
-  "note": "Innovatív, EU-tagállami (így magyar) KKV önállóan pályázik; a célországbeli (Afrika, Amerika, Ázsia, Óceánia) helyi partner alvállalkozó. 6 hónapos projekt, cégenként egy pályázat. Beadás 2026.10.01-től 12.01. 14:00 CET-ig.",
-  "url": "https://www.eurekanetwork.org/programmes-and-calls/innowwide/5th-innowwide-call-for-market-feasibility-projects-autumn-2026/",
-  "source": "eurekanetwork.org",
-  "sources": [
-   "https://www.eurekanetwork.org/programmes-and-calls/innowwide/5th-innowwide-call-for-market-feasibility-projects-autumn-2026/",
-   "https://palyazatmenedzser.hu/europai-unios-palyazat-innovativ-kkv-k-reszere-az-innovativ-megoldasaik-europan-kivuli-piaci-megvalosithatosaga-felmeresenek-tamogatasara-2/"
-  ],
-  "verifiedAt": "2026-09-24",
-  "confidence": "high",
-  "scope": "eu",
-  "singleApplicant": true,
-  "altUrls": [
-   "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44087099"
-  ],
-  "live": false,
-  "days": 0,
-  "score": 0,
-  "stale": true,
-  "factors": {
-   "size": 92,
-   "industry": 85,
-   "location": 95,
-   "preference": 72
-  }
- },
- {
-  "id": "v-eic-wip-2027",
-  "code": "HORIZON-EIC-2026-PRIZE-WIP",
-  "title": "2027 European Prize for Women Innovators (Európai díj női innovátoroknak 2027 – női alapítók díja)",
-  "issuer": "European Commission – EIC / EISMEA, with EIT",
-  "cat": "KKV fejlesztés",
-  "type": "grant",
-  "amount": "Prizes: Women Innovators EUR 100,000 / 70,000 / 50,000; Rising Innovators (under 35) EUR 50,000 / 30,000 / 20,000",
-  "rate": null,
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "sizeClasses": [
-   "mikrovállalkozás",
-   "kisvállalkozás",
-   "középvállalkozás"
-  ],
-  "regions": [],
-  "note": "Women founders or co-founders of innovative companies established in an EU Member State or a Horizon Europe associated country (Hungary eligible). Prize, not a project grant; apply via the F&T portal (3 category topics). Díj (nem pályázati támogatás): már elért innovációs eredményért.",
-  "url": "https://www.eit.europa.eu/our-activities/opportunities/2027-european-prize-women-innovators-apply-now",
-  "source": "eit.europa.eu",
-  "sources": [
-   "https://www.eit.europa.eu/our-activities/opportunities/2027-european-prize-women-innovators-apply-now",
-   "https://www.eit.europa.eu/our-activities/opportunities"
-  ],
-  "verifiedAt": "2026-09-24",
-  "confidence": "high",
-  "scope": "eu",
-  "singleApplicant": true,
-  "requires": {
-   "women_led": true
-  },
-  "requiresEvidence": {
-   "women_led": "Women founders or co-founders of innovative companies"
-  },
-  "altUrls": [
-   "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-PRIZE-WIP",
-   "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-prize-wip"
-  ],
-  "lastChecked": "2026-11-30",
-  "live": false,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 92,
-   "industry": 85,
-   "location": 95,
-   "preference": 72
-  }
- },
- {
   "id": "v-tff-5-1-5-2026-kth-start-kiegeszito",
   "code": "TFF-5.1.5.-2026",
   "title": "Kiegészítő támogatás a KTH START beruházási vagy forgóeszköz kölcsönhöz („2=3 akció”)",
@@ -5678,10 +5525,10 @@
    "tourism_ntak": "Turisztikai vállalkozások, egyéni vállalkozók, adószámos magánszemélyek, akik a Nemzeti Turisztikai Adatszolgáltató Központban (NTAK) regisztrációval rendelkez…",
    "applicant_only": "feltétel, hogy a KTH 1–2 M Ft közötti Start Kölcsönt ítéljen meg"
   },
-  "lastChecked": "2026-11-30",
   "live": false,
   "days": 0,
   "score": 0,
+  "stale": true,
   "factors": {
    "size": 92,
    "industry": 85,
@@ -5719,7 +5566,7 @@
   "verifiedAt": "2026-10-09",
   "confidence": "medium",
   "scope": "hazai",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5760,7 +5607,7 @@
   "verifiedAt": "2026-10-09",
   "confidence": "medium",
   "scope": "hazai",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5813,6 +5660,7 @@
    "legal_forms": "Kedvezményezett: mezőgazdasági őstermelő, mezőgazdasági egyéni vállalkozó, szociális szövetkezet (felhívás, 2026-08).",
    "applicant_only": "Üzemméret: 5 000–10 000 euró STÉ (felhívás, 2026-08)."
   },
+  "lastChecked": "2026-12-02",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5934,7 +5782,7 @@
  {
   "id": "a-canada-call-for-projects-number-8",
   "code": null,
-  "title": "Canada call for projects number 8",
+  "title": "8. Kanadai projekttámogatási felhívás",
   "issuer": "Eureka open calls",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -5980,12 +5828,14 @@
   "live": false,
   "days": 0,
   "score": 0,
+  "stale": true,
   "factors": {
    "size": 92,
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Canada call for projects number 8"
  },
  {
   "id": "a-kap-rd57-2-26",
@@ -6178,7 +6028,7 @@
  {
   "id": "a-innovation-validation-call-2027",
   "code": null,
-  "title": "Innovation Validation Call 2027",
+  "title": "Innováció-validációs felhívás 2027",
   "issuer": "EIT opportunities",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -6229,12 +6079,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Innovation Validation Call 2027"
  },
  {
   "id": "a-globalstars-call-with-japan-2026",
   "code": null,
-  "title": "Globalstars call with Japan 2026",
+  "title": "Globalstars felhívás Japánnal 2026",
   "issuer": "Eureka open calls",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -6285,12 +6136,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Globalstars call with Japan 2026"
  },
  {
   "id": "a-seasonal-schools-in-creative-entrepreneurship",
   "code": null,
-  "title": "Seasonal Schools in Creative Entrepreneurship",
+  "title": "Szezonális iskolák a kreatív vállalkozás területén",
   "issuer": "EIT Culture & Creativity calls",
   "cat": "Oktatás",
   "type": "grant",
@@ -6339,12 +6191,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Seasonal Schools in Creative Entrepreneurship"
  },
  {
   "id": "a-resilience-roadmaps",
   "code": null,
-  "title": "Resilience Roadmaps",
+  "title": "Reiliencia útitervek",
   "issuer": "EIT Culture & Creativity calls",
   "cat": "Kutatás-fejlesztés",
   "type": "grant",
@@ -6393,12 +6246,13 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Resilience Roadmaps"
  },
  {
   "id": "a-continuous-professional-development-cpd-courses-on-creative-",
   "code": null,
-  "title": "Continuous Professional Development (CPD) Courses on Creative Entrepreneurship",
+  "title": "Képzések a kreatív vállalkozásról",
   "issuer": "EIT Culture & Creativity calls",
   "cat": "Oktatás",
   "type": "grant",
@@ -6447,7 +6301,8 @@
    "industry": 85,
    "location": 95,
    "preference": 58
-  }
+  },
+  "titleOriginal": "Continuous Professional Development (CPD) Courses on Creative Entrepreneurship"
  },
  {
   "id": "eu-cs-46214053",
@@ -6780,131 +6635,24 @@
   }
  },
  {
-  "id": "eu-HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
-  "code": "HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
-  "title": "Női vezetői kategória",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "KKV fejlesztés",
-  "type": "grant",
-  "amount": "€20k–€50k",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Women Leadership Category"
- },
- {
-  "id": "eu-HORIZON-CL5-2026-11-D3-04",
-  "code": "HORIZON-CL5-2026-11-D3-04",
-  "title": "Megújuló üzemanyag technológiák kockázatcsökkentése közös közbeszerzéssel",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Energiahatékonyság",
-  "type": "grant",
-  "amount": "€4.5M–€40M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-04",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains"
- },
- {
-  "id": "eu-HORIZON-CL5-2026-11-D3-06",
-  "code": "HORIZON-CL5-2026-11-D3-06",
-  "title": "Mély üledékes és aljzatrészek erőforrás-felmérése",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Energiahatékonyság",
-  "type": "grant",
-  "amount": "€4.5M–€40M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2026-11-D3-06",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Resource assessment for deep sedimentary and basement reservoirs"
- },
- {
-  "id": "eu-CREA-MEDIA-2027-DEVSLATE",
-  "code": "CREA-MEDIA-2027-DEVSLATE",
-  "title": "Európai csomagfejlesztés",
-  "issuer": "Európai Bizottság — Creative Europe",
-  "cat": "Turizmus",
+  "id": "eu-cs-46813062",
+  "code": null,
+  "parentTopic": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
+  "title": "Specialised Education Programmes in Key Capacity Areas — kaszkád (FSTP) nyílt felhívás",
+  "issuer": "EU kaszkád (FSTP) felhívás",
+  "cat": "Digitális átalakulás",
   "type": "grant",
   "amount": "",
-  "deadline": "2026-12-01",
+  "deadline": "2027-01-31",
   "rolling": false,
   "windowOpen": null,
   "regions": [],
   "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-DEVSLATE",
+  "note": "Angol nyelvű EU felhívás; egyedül is pályázható.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
   "source": "ec.europa.eu",
   "scope": "eu",
-  "singleApplicant": false,
+  "singleApplicant": true,
   "auto": true,
   "live": true,
   "days": 0,
@@ -6913,411 +6661,8 @@
    "size": 75,
    "industry": 85,
    "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "European slate development"
- },
- {
-  "id": "eu-DIGITAL-JU-CHIPS-2026-AI-GFP",
-  "code": "DIGITAL-JU-CHIPS-2026-AI-GFP",
-  "title": "AI számítási értékelési és kiépítési platform az EU infrastruktúrához",
-  "issuer": "Európai Bizottság — Digital Europe",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "€50M–€70M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-JU-CHIPS-2026-AI-GFP",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "AI compute evaluation and deployment platform for EU infrastructure"
- },
- {
-  "id": "eu-DIGITAL-JU-CHIPS-2026-AI1-SG",
-  "code": "DIGITAL-JU-CHIPS-2026-AI1-SG",
-  "title": "AI chip demonstrátorok az EU számítási infrastruktúrához",
-  "issuer": "Európai Bizottság — Digital Europe",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "€500k–€1M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-JU-CHIPS-2026-AI1-SG",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "AI chip demonstrators for EU compute infrastructure"
- },
- {
-  "id": "eu-HORIZON-NEB-2026-01-REGEN-03",
-  "code": "HORIZON-NEB-2026-01-REGEN-03",
-  "title": "Innovatív megoldások a függőleges terek fenntartható használatára",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3.5M–€6.3M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-03",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Innovative solutions for the sustainable and beautiful use of vertical space"
- },
- {
-  "id": "eu-HORIZON-NEB-2026-01-PARTICIPATION-01",
-  "code": "HORIZON-NEB-2026-01-PARTICIPATION-01",
-  "title": "Oltalom a hajléktalanság ellen lakásalapú megközelítéssel",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3.5M–€6.3M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-01",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Addressing homelessness through housing-led approaches aligned with the New European Bauhaus"
- },
- {
-  "id": "eu-HORIZON-NEB-2026-01-PARTICIPATION-02",
-  "code": "HORIZON-NEB-2026-01-PARTICIPATION-02",
-  "title": "Innovatív megközelítések a szomszédságok térbeli tervezéséhez",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3.5M–€6.3M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-02",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Innovative approaches for the spatial design of neighbourhoods"
- },
- {
-  "id": "eu-HORIZON-NEB-2026-01-PARTICIPATION-03",
-  "code": "HORIZON-NEB-2026-01-PARTICIPATION-03",
-  "title": "A lakosok szomszédsági tapasztalatainak megértése az egészségért",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3.5M–€6.3M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-PARTICIPATION-03",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Understanding inhabitant’s experiences of neighbourhoods to support their health and well-being"
- },
- {
-  "id": "eu-HORIZON-NEB-2026-01-BUSINESS-02",
-  "code": "HORIZON-NEB-2026-01-BUSINESS-02",
-  "title": "Tőkepiaci dinamika megértése a New European Bauhaus projektekért",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3.5M–€6.3M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-BUSINESS-02",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Understanding capital market dynamics for increased investment in New European Bauhaus projects in neighbourhoods"
- },
- {
-  "id": "eu-HORIZON-NEB-2026-01-BUSINESS-01",
-  "code": "HORIZON-NEB-2026-01-BUSINESS-01",
-  "title": "A hajléktalanság strukturális kezelése szociális infrastruktúrával",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3.5M–€6.3M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-BUSINESS-01",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Structurally addressing homelessness through coordinated social infrastructure and services in neighbourhoods"
- },
- {
-  "id": "eu-HORIZON-NEB-2026-01-BUSINESS-03",
-  "code": "HORIZON-NEB-2026-01-BUSINESS-03",
-  "title": "Üresen álló vagy alulhasznosított terek újrafelhasználása",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3.5M–€6.3M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-BUSINESS-03",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Approaches to reuse vacant, obsolete or underutilised spaces"
- },
- {
-  "id": "eu-HORIZON-NEB-2026-01-REGEN-02",
-  "code": "HORIZON-NEB-2026-01-REGEN-02",
-  "title": "Fenntartható karbantartási és javítási intézkedések meglévő épületekhez",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3.5M–€6.3M",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2026-01-REGEN-02",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Advancing sustainable maintenance and repair measures for existing buildings"
- },
- {
-  "id": "eu-HORIZON-EIC-2026-PRIZE-WIP-RisingInnovators",
-  "code": "HORIZON-EIC-2026-PRIZE-WIP-RisingInnovators",
-  "title": "Feltörekvő Innovátorok kategória",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Kutatás-fejlesztés",
-  "type": "grant",
-  "amount": "€20k–€100k",
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-PRIZE-WIP-RisingInnovators",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Rising Innovators category"
+   "preference": 72
+  }
  },
  {
   "id": "eu-cs-48213468",
@@ -7782,114 +7127,6 @@
   }
  },
  {
-  "id": "eu-DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
-  "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
-  "title": "AI-alapú kiberbiztonságos eszközök, technológiák és szolgáltatások",
-  "issuer": "Európai Bizottság — Digital Europe",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "€1.5M–€5M",
-  "deadline": "2027-01-14",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Cybersecure tools, technologies and services relying on AI"
- },
- {
-  "id": "eu-HORIZON-NATURE-2027-01-01",
-  "code": "HORIZON-NATURE-2027-01-01",
-  "title": "A PFAS biodiverzitásra és ökoszisztémákra gyakorolt hatásai",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€4M–€6M",
-  "deadline": "2027-01-14",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-01",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Understanding the nature and the extent of the effects of PFAS on biodiversity and ecosystem services"
- },
- {
-  "id": "eu-HORIZON-NATURE-2027-01-03",
-  "code": "HORIZON-NATURE-2027-01-03",
-  "title": "Rendszerszintű megközelítések a biodiverzitás átalakításához",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€4M–€6M",
-  "deadline": "2027-01-14",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-03",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Systemic approaches to accelerate transformative change for biodiversity"
- },
- {
   "id": "eu-CREA-MEDIA-2027-INNOVBUSMOD",
   "code": "CREA-MEDIA-2027-INNOVBUSMOD",
   "title": "Innovatív eszközök és üzleti modellek",
@@ -7924,114 +7161,6 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Innovative tools and business models"
- },
- {
-  "id": "eu-HORIZON-NATURE-2027-02-05",
-  "code": "HORIZON-NATURE-2027-02-05",
-  "title": "Költséghatékony biodiverzitás-monitorozás az EU politikákhoz",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€4M–€13M",
-  "deadline": "2027-01-14",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-05",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Cost-effective biodiversity monitoring for EU policies"
- },
- {
-  "id": "eu-DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH",
-  "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH",
-  "title": "Regionális Kábel Elosztók",
-  "issuer": "Európai Bizottság — Digital Europe",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "€1.5M–€5M",
-  "deadline": "2027-01-14",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Regional Cable Hubs"
- },
- {
-  "id": "eu-HORIZON-NATURE-2027-02-04",
-  "code": "HORIZON-NATURE-2027-02-04",
-  "title": "Vadvilág-kereskedelem és invazív fajok elleni innovatív megoldások",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "€4M–€13M",
-  "deadline": "2027-01-14",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-04",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Innovative solutions to fight wildlife trafficking and to reduce invasion of invasive alien species"
  },
  {
   "id": "eu-HORIZON-NATURE-2027-02-02",
@@ -8070,20 +7199,20 @@
   "titleOriginal": "Living labs co-creating solutions for the restoration of ecosystems addressing implementation bottlenecks and improving resilience to risks"
  },
  {
-  "id": "eu-HORIZON-NATURE-2027-01-02",
-  "code": "HORIZON-NATURE-2027-01-02",
-  "title": "A tiszta és digitális iparágak biodiverzitási hatásainak megértése",
+  "id": "eu-HORIZON-NATURE-2027-02-04",
+  "code": "HORIZON-NATURE-2027-02-04",
+  "title": "Vadvilág-kereskedelem és invazív fajok elleni innovatív megoldások",
   "issuer": "Európai Bizottság — Horizon Europe",
   "cat": "Digitális átalakulás",
   "type": "grant",
-  "amount": "€4M–€6M",
+  "amount": "€4M–€13M",
   "deadline": "2027-01-14",
   "rolling": false,
   "windowOpen": null,
   "regions": [],
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-02",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-04",
   "source": "ec.europa.eu",
   "scope": "eu",
   "singleApplicant": false,
@@ -8103,7 +7232,79 @@
   "requiresEvidence": {
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
-  "titleOriginal": "Better understanding, anticipating and addressing the biodiversity benefits and impacts of the clean and digital industries"
+  "titleOriginal": "Innovative solutions to fight wildlife trafficking and to reduce invasion of invasive alien species"
+ },
+ {
+  "id": "eu-HORIZON-NATURE-2027-01-01",
+  "code": "HORIZON-NATURE-2027-01-01",
+  "title": "A PFAS biodiverzitásra és ökoszisztémákra gyakorolt hatásai",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€4M–€6M",
+  "deadline": "2027-01-14",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-01",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Understanding the nature and the extent of the effects of PFAS on biodiversity and ecosystem services"
+ },
+ {
+  "id": "eu-HORIZON-NATURE-2027-02-01",
+  "code": "HORIZON-NATURE-2027-02-01",
+  "title": "A gerinctelenek biodiverzitásának csökkenési okai",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Mezőgazdaság",
+  "type": "grant",
+  "amount": "€4M–€13M",
+  "deadline": "2027-01-14",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-01",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Assessing direct and indirect drivers of biodiversity decline of invertebrates"
  },
  {
   "id": "eu-DIGITAL-ECCC-2027-DEPLOY-CYBER-11-COORDPREP",
@@ -8142,20 +7343,20 @@
   "titleOriginal": "Coordinated preparedness testing and other preparedness actions"
  },
  {
-  "id": "eu-HORIZON-NATURE-2027-02-01",
-  "code": "HORIZON-NATURE-2027-02-01",
-  "title": "A gerinctelenek biodiverzitásának csökkenési okai",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Mezőgazdaság",
+  "id": "eu-DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
+  "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
+  "title": "AI-alapú kiberbiztonságos eszközök, technológiák és szolgáltatások",
+  "issuer": "Európai Bizottság — Digital Europe",
+  "cat": "Digitális átalakulás",
   "type": "grant",
-  "amount": "€4M–€13M",
+  "amount": "€1.5M–€5M",
   "deadline": "2027-01-14",
   "rolling": false,
   "windowOpen": null,
   "regions": [],
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-01",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
   "source": "ec.europa.eu",
   "scope": "eu",
   "singleApplicant": false,
@@ -8175,7 +7376,151 @@
   "requiresEvidence": {
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
-  "titleOriginal": "Assessing direct and indirect drivers of biodiversity decline of invertebrates"
+  "titleOriginal": "Cybersecure tools, technologies and services relying on AI"
+ },
+ {
+  "id": "eu-HORIZON-NATURE-2027-02-05",
+  "code": "HORIZON-NATURE-2027-02-05",
+  "title": "Költséghatékony biodiverzitás-monitorozás az EU politikákhoz",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€4M–€13M",
+  "deadline": "2027-01-14",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-05",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Cost-effective biodiversity monitoring for EU policies"
+ },
+ {
+  "id": "eu-HORIZON-NATURE-2027-01-02",
+  "code": "HORIZON-NATURE-2027-01-02",
+  "title": "A tiszta és digitális iparágak biodiverzitási hatásainak megértése",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Digitális átalakulás",
+  "type": "grant",
+  "amount": "€4M–€6M",
+  "deadline": "2027-01-14",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-02",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Better understanding, anticipating and addressing the biodiversity benefits and impacts of the clean and digital industries"
+ },
+ {
+  "id": "eu-DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH",
+  "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH",
+  "title": "Regionális Kábel Elosztók",
+  "issuer": "Európai Bizottság — Digital Europe",
+  "cat": "Digitális átalakulás",
+  "type": "grant",
+  "amount": "€1.5M–€5M",
+  "deadline": "2027-01-14",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Regional Cable Hubs"
+ },
+ {
+  "id": "eu-HORIZON-NATURE-2027-01-03",
+  "code": "HORIZON-NATURE-2027-01-03",
+  "title": "Rendszerszintű megközelítések a biodiverzitás átalakításához",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€4M–€6M",
+  "deadline": "2027-01-14",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-01-03",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Systemic approaches to accelerate transformative change for biodiversity"
  },
  {
   "id": "eu-cs-43971674",
@@ -9390,78 +8735,6 @@
   "titleOriginal": "Valorising Horizon project results via innovation ecosystems"
  },
  {
-  "id": "eu-HORIZON-BRIDGING-2027-01-09",
-  "code": "HORIZON-BRIDGING-2027-01-09",
-  "title": "EU AI Média Platform – moduláris közérdekű infrastruktúra hírekhez",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "€10M–€15M",
-  "deadline": "2027-02-16",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-09",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "EU AI Media Platform – modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI"
- },
- {
-  "id": "eu-HORIZON-BRIDGING-2027-01-10",
-  "code": "HORIZON-BRIDGING-2027-01-10",
-  "title": "Autonóm járművek ambíciói városokban (IA) - AI alkalmazása",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "€10M–€15M",
-  "deadline": "2027-02-16",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-10",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Autonomous Drive Ambition Cities (IA) - Apply AI"
- },
- {
   "id": "eu-HORIZON-NATURE-2027-04-01",
   "code": "HORIZON-NATURE-2027-04-01",
   "title": "Erősebb Globális Óceánmegfigyelő Rendszer Európa stratégiai autonómiájáért",
@@ -9568,6 +8841,78 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Large-Scale piloting of next-generation AI-driven digital platforms for a more affordable, secure and sustainable European energy system (IA) - Apply AI"
+ },
+ {
+  "id": "eu-HORIZON-BRIDGING-2027-01-10",
+  "code": "HORIZON-BRIDGING-2027-01-10",
+  "title": "Autonóm járművek ambíciói városokban (IA) - AI alkalmazása",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Digitális átalakulás",
+  "type": "grant",
+  "amount": "€10M–€15M",
+  "deadline": "2027-02-16",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-10",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Autonomous Drive Ambition Cities (IA) - Apply AI"
+ },
+ {
+  "id": "eu-HORIZON-BRIDGING-2027-01-09",
+  "code": "HORIZON-BRIDGING-2027-01-09",
+  "title": "EU AI Média Platform – moduláris közérdekű infrastruktúra hírekhez",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Digitális átalakulás",
+  "type": "grant",
+  "amount": "€10M–€15M",
+  "deadline": "2027-02-16",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-01-09",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "EU AI Media Platform – modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI"
  },
  {
   "id": "eu-HORIZON-HLTH-2027-01-DISEASE-07",
@@ -10104,6 +9449,42 @@
   "titleOriginal": "European co-development"
  },
  {
+  "id": "eu-LIFE-2027-CET-ENERCOMFACILITY",
+  "code": "LIFE-2027-CET-ENERCOMFACILITY",
+  "title": "Európai Energiaközösségek Alap",
+  "issuer": "Európai Bizottság — LIFE",
+  "cat": "Energiahatékonyság",
+  "type": "grant",
+  "amount": "",
+  "deadline": "2027-03-02",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2027-CET-ENERCOMFACILITY",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "European Energy Communities Facility"
+ },
+ {
   "id": "eu-HORIZON-BRIDGING-2027-05-01",
   "code": "HORIZON-BRIDGING-2027-05-01",
   "title": "Készségek az innovatív KKV-k számára",
@@ -10113,7 +9494,7 @@
   "amount": "max €30M",
   "deadline": "2027-03-03",
   "rolling": false,
-  "windowOpen": "2026-12-01",
+  "windowOpen": null,
   "regions": [],
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
@@ -10174,6 +9555,42 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Better understanding and attribution of land and ocean carbon sources and sinks"
+ },
+ {
+  "id": "eu-HORIZON-CL5-2027-01-D1-07",
+  "code": "HORIZON-CL5-2027-01-D1-07",
+  "title": "Extrém időjárási események megértése és előrejelzése változó klímában",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€3M–€15M",
+  "deadline": "2027-03-04",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-07",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Advancing understanding, modelling and prediction of extreme events in a changing climate"
  },
  {
   "id": "eu-HORIZON-CL5-2027-01-D1-09",
@@ -10284,42 +9701,6 @@
   "titleOriginal": "Understanding and avoiding maladaptation to climate change"
  },
  {
-  "id": "eu-HORIZON-CL5-2027-01-D1-07",
-  "code": "HORIZON-CL5-2027-01-D1-07",
-  "title": "Extrém időjárási események megértése és előrejelzése változó klímában",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3M–€15M",
-  "deadline": "2027-03-04",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-07",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Advancing understanding, modelling and prediction of extreme events in a changing climate"
- },
- {
   "id": "eu-HORIZON-CL5-2027-01-D1-13",
   "code": "HORIZON-CL5-2027-01-D1-13",
   "title": "Következő generációs forgatókönyvek a klíma- és fenntarthatósági átmenethez",
@@ -10354,6 +9735,36 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Next generation scenarios for informing climate and sustainability transitions"
+ },
+ {
+  "id": "eu-cs-44087099",
+  "code": null,
+  "parentTopic": "HORIZON-EIE-2021-INNOVSMES-01-01",
+  "title": "European Partnership on Innovative SMEs — kaszkád (FSTP) nyílt felhívás",
+  "issuer": "EU kaszkád (FSTP) felhívás",
+  "cat": "KKV fejlesztés",
+  "type": "grant",
+  "amount": "",
+  "deadline": "2027-03-04",
+  "rolling": false,
+  "windowOpen": "2026-12-17",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; egyedül is pályázható.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44087099",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": true,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 72
+  }
  },
  {
   "id": "eu-HORIZON-WIDERA-2027-05-ERA-05",
@@ -10392,42 +9803,6 @@
   "titleOriginal": "Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system"
  },
  {
-  "id": "eu-DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
-  "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
-  "title": "Határokon átívelő kiberbiztonsági központok",
-  "issuer": "Európai Bizottság — Digital Europe",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "",
-  "deadline": "2027-03-16",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Cross-border Cyber Hubs"
- },
- {
   "id": "eu-DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH",
   "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH",
   "title": "Nemzeti Kiberbiztonsági Központok",
@@ -10462,6 +9837,42 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "National Cyber Hubs"
+ },
+ {
+  "id": "eu-DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
+  "code": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
+  "title": "Határokon átívelő kiberbiztonsági központok",
+  "issuer": "Európai Bizottság — Digital Europe",
+  "cat": "Digitális átalakulás",
+  "type": "grant",
+  "amount": "",
+  "deadline": "2027-03-16",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Cross-border Cyber Hubs"
  },
  {
   "id": "eu-HORIZON-CL4-2027-05-DIGITAL-EMERGING-03",
@@ -10500,9 +9911,9 @@
   "titleOriginal": "Advanced integrated photonic devices for extended features and ultra-low power consumption (RIA) (Photonics Partnership)"
  },
  {
-  "id": "eu-HORIZON-CL4-2027-04-HUMAN-01",
-  "code": "HORIZON-CL4-2027-04-HUMAN-01",
-  "title": "Fejlett és innovatív hardverkomponensek a Virtuális Világokhoz",
+  "id": "eu-HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
+  "code": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
+  "title": "EU Frontier AI Kezdeményezés: Biztonságos és hatékony AI megoldások",
   "issuer": "Európai Bizottság — Horizon Europe",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -10513,7 +9924,7 @@
   "regions": [],
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-HUMAN-01",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
   "source": "ec.europa.eu",
   "scope": "eu",
   "singleApplicant": false,
@@ -10533,7 +9944,7 @@
   "requiresEvidence": {
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
-  "titleOriginal": "Advanced and Innovative hardware components for Virtual Worlds (RIA) (Virtual Worlds Partnership)"
+  "titleOriginal": "EU Frontier AI Initiative: Developing frontier AI solutions that are safe and computationally efficient within Apply AI (RIA)"
  },
  {
   "id": "eu-HORIZON-CL4-2027-04-DATA-03",
@@ -10572,9 +9983,9 @@
   "titleOriginal": "New approaches for decentralized, federated and sustainable AI data processing (RIA)"
  },
  {
-  "id": "eu-HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
-  "code": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
-  "title": "EU Frontier AI Kezdeményezés: Biztonságos és hatékony AI megoldások",
+  "id": "eu-HORIZON-CL4-2027-04-HUMAN-01",
+  "code": "HORIZON-CL4-2027-04-HUMAN-01",
+  "title": "Fejlett és innovatív hardverkomponensek a Virtuális Világokhoz",
   "issuer": "Európai Bizottság — Horizon Europe",
   "cat": "Digitális átalakulás",
   "type": "grant",
@@ -10585,7 +9996,7 @@
   "regions": [],
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-04-HUMAN-01",
   "source": "ec.europa.eu",
   "scope": "eu",
   "singleApplicant": false,
@@ -10605,7 +10016,7 @@
   "requiresEvidence": {
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
-  "titleOriginal": "EU Frontier AI Initiative: Developing frontier AI solutions that are safe and computationally efficient within Apply AI (RIA)"
+  "titleOriginal": "Advanced and Innovative hardware components for Virtual Worlds (RIA) (Virtual Worlds Partnership)"
  },
  {
   "id": "eu-HORIZON-CL5-2027-02-D3-10",
@@ -10680,20 +10091,20 @@
   "titleOriginal": "Innovative technologies and solutions to improve wave and tidal energy systems"
  },
  {
-  "id": "eu-HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
-  "code": "HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
-  "title": "Víz-tápanyag-energia nexus optimalizálása az afrikai mezőgazdaságban",
+  "id": "eu-HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+  "code": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+  "title": "Kvantumtervezési ökoszisztéma és eszközök fejlesztése",
   "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Mezőgazdaság",
+  "cat": "Digitális átalakulás",
   "type": "grant",
-  "amount": "€5.5M–€6M",
-  "deadline": "2027-04-08",
+  "amount": "€1M–€20M",
+  "deadline": "2027-03-31",
   "rolling": false,
-  "windowOpen": "2027-02-04",
+  "windowOpen": null,
   "regions": [],
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
   "source": "ec.europa.eu",
   "scope": "eu",
   "singleApplicant": false,
@@ -10713,7 +10124,79 @@
   "requiresEvidence": {
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
-  "titleOriginal": "Optimising the water-nutrient-energy nexus for sustainable and climate smart agriculture in Africa (FNSSA)"
+  "titleOriginal": "Design Ecosystem and Enabling Quantum Design Tools Innovation"
+ },
+ {
+  "id": "eu-HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+  "code": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+  "title": "Kvantumchipek: Alapműveleti technológiák",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Digitális átalakulás",
+  "type": "grant",
+  "amount": "€1M–€10M",
+  "deadline": "2027-03-31",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Quantum Chips: Enabling Technologies"
+ },
+ {
+  "id": "eu-HORIZON-JU-EUROHPC-2026-AIFSW-15",
+  "code": "HORIZON-JU-EUROHPC-2026-AIFSW-15",
+  "title": "Mesterséges Intelligencia Gyárak szoftverrendszere",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Digitális átalakulás",
+  "type": "grant",
+  "amount": "€5M–€20M",
+  "deadline": "2027-04-06",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-AIFSW-15",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Development of the Artificial Intelligence Factories software stack"
  },
  {
   "id": "eu-HORIZON-MISS-2027-05-SOIL-03-two-stage",
@@ -10750,6 +10233,150 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Agroforestry for soil health at landscape level"
+ },
+ {
+  "id": "eu-HORIZON-CL6-2027-01-CIRCBIO-02-two-stage",
+  "code": "HORIZON-CL6-2027-01-CIRCBIO-02-two-stage",
+  "title": "Városi gyártás erősítése a körforgásos gazdaság jegyében",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€5M–€6M",
+  "deadline": "2027-04-08",
+  "rolling": false,
+  "windowOpen": "2027-02-04",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-02-two-stage",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Open topic: Using the Circular Cities and Regions Initiative to strengthen urban manufacturing in support of the Clean Industrial Deal"
+ },
+ {
+  "id": "eu-HORIZON-CL6-2027-02-FARM2FORK-01-two-stage",
+  "code": "HORIZON-CL6-2027-02-FARM2FORK-01-two-stage",
+  "title": "Növényegészségügy erősítése: fellépés a kártevők ellen",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Mezőgazdaság",
+  "type": "grant",
+  "amount": "€5.5M–€6M",
+  "deadline": "2027-04-08",
+  "rolling": false,
+  "windowOpen": "2027-02-04",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-01-two-stage",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Strengthening plant health: addressing emerging plant pest risks"
+ },
+ {
+  "id": "eu-HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
+  "code": "HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
+  "title": "Körforgásos szisztémás megoldások tesztelése városokban és régiókban",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Mezőgazdaság",
+  "type": "grant",
+  "amount": "€5M–€6M",
+  "deadline": "2027-04-08",
+  "rolling": false,
+  "windowOpen": "2027-02-04",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Deploying circular systemic solutions through living labs in cities and regions (Circular Cities and Regions Initiative topic)"
+ },
+ {
+  "id": "eu-HORIZON-MISS-2027-05-SOIL-06-two-stage",
+  "code": "HORIZON-MISS-2027-05-SOIL-06-two-stage",
+  "title": "A talajromlás hosszú távú okai és következményei",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€5.5M–€12M",
+  "deadline": "2027-04-08",
+  "rolling": false,
+  "windowOpen": "2027-02-04",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-05-SOIL-06-two-stage",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Long-term drivers and consequences of soil degradation: learning from the past to improve future soil health"
  },
  {
   "id": "eu-HORIZON-MISS-2027-05-SOIL-02-two-stage",
@@ -10860,150 +10487,6 @@
   "titleOriginal": "Participatory research on the health of communities in contact with polluted soils"
  },
  {
-  "id": "eu-HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
-  "code": "HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
-  "title": "Körforgásos szisztémás megoldások tesztelése városokban és régiókban",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Mezőgazdaság",
-  "type": "grant",
-  "amount": "€5M–€6M",
-  "deadline": "2027-04-08",
-  "rolling": false,
-  "windowOpen": "2027-02-04",
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Deploying circular systemic solutions through living labs in cities and regions (Circular Cities and Regions Initiative topic)"
- },
- {
-  "id": "eu-HORIZON-CL6-2027-02-FARM2FORK-01-two-stage",
-  "code": "HORIZON-CL6-2027-02-FARM2FORK-01-two-stage",
-  "title": "Növényegészségügy erősítése: fellépés a kártevők ellen",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Mezőgazdaság",
-  "type": "grant",
-  "amount": "€5.5M–€6M",
-  "deadline": "2027-04-08",
-  "rolling": false,
-  "windowOpen": "2027-02-04",
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-01-two-stage",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Strengthening plant health: addressing emerging plant pest risks"
- },
- {
-  "id": "eu-HORIZON-MISS-2027-05-SOIL-06-two-stage",
-  "code": "HORIZON-MISS-2027-05-SOIL-06-two-stage",
-  "title": "A talajromlás hosszú távú okai és következményei",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€5.5M–€12M",
-  "deadline": "2027-04-08",
-  "rolling": false,
-  "windowOpen": "2027-02-04",
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-05-SOIL-06-two-stage",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Long-term drivers and consequences of soil degradation: learning from the past to improve future soil health"
- },
- {
-  "id": "eu-HORIZON-CL6-2027-01-CIRCBIO-02-two-stage",
-  "code": "HORIZON-CL6-2027-01-CIRCBIO-02-two-stage",
-  "title": "Városi gyártás erősítése a körforgásos gazdaság jegyében",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€5M–€6M",
-  "deadline": "2027-04-08",
-  "rolling": false,
-  "windowOpen": "2027-02-04",
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-01-CIRCBIO-02-two-stage",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Open topic: Using the Circular Cities and Regions Initiative to strengthen urban manufacturing in support of the Clean Industrial Deal"
- },
- {
   "id": "eu-HORIZON-CL6-2027-02-CLIMATE-01-two-stage",
   "code": "HORIZON-CL6-2027-02-CLIMATE-01-two-stage",
   "title": "Innovatív megoldások az európai vízügyi reziliencia stratégiához",
@@ -11038,6 +10521,42 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Open topic: Innovative solutions for the European Water Resilience Strategy"
+ },
+ {
+  "id": "eu-HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
+  "code": "HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
+  "title": "Víz-tápanyag-energia nexus optimalizálása az afrikai mezőgazdaságban",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Mezőgazdaság",
+  "type": "grant",
+  "amount": "€5.5M–€6M",
+  "deadline": "2027-04-08",
+  "rolling": false,
+  "windowOpen": "2027-02-04",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Optimising the water-nutrient-energy nexus for sustainable and climate smart agriculture in Africa (FNSSA)"
  },
  {
   "id": "eu-CREA-MEDIA-2027-FILMDIST",
@@ -11112,20 +10631,20 @@
   "titleOriginal": "MSCA Staff Exchanges 2027"
  },
  {
-  "id": "eu-HORIZON-CL5-2027-03-D5-16",
-  "code": "HORIZON-CL5-2027-03-D5-16",
-  "title": "Autonóm hajók a parti hajózásban és a belföldi vízi utakon",
+  "id": "eu-HORIZON-CL5-2027-04-Two-Stage-D2-07",
+  "code": "HORIZON-CL5-2027-04-Two-Stage-D2-07",
+  "title": "Új generációs akkumulátor-koncepciók és fejlett anyagok",
   "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
+  "cat": "Energiahatékonyság",
   "type": "grant",
-  "amount": "€2M–€13.5M",
+  "amount": "€2.5M–€4.8M",
   "deadline": "2027-04-14",
   "rolling": false,
   "windowOpen": "2026-12-15",
   "regions": [],
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-04-Two-Stage-D2-07",
   "source": "ec.europa.eu",
   "scope": "eu",
   "singleApplicant": false,
@@ -11145,7 +10664,7 @@
   "requiresEvidence": {
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
-  "titleOriginal": "Autonomous vessels in short sea shipping and inland waterways"
+  "titleOriginal": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)"
  },
  {
   "id": "eu-HORIZON-CL5-2027-03-D5-20",
@@ -11184,11 +10703,11 @@
   "titleOriginal": "Assessing the effect of airport operations on air quality and noise in nearby communities"
  },
  {
-  "id": "eu-HORIZON-CL5-2027-03-D5-08",
-  "code": "HORIZON-CL5-2027-03-D5-08",
-  "title": "Fenntartható repülőgép-tervezés és additív gyártás a klímasemleges aviatikáért",
+  "id": "eu-HORIZON-CL5-2027-03-D5-18",
+  "code": "HORIZON-CL5-2027-03-D5-18",
+  "title": "Fokozott elektromos működés és akkumulátor-tartósság",
   "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
+  "cat": "Energiahatékonyság",
   "type": "grant",
   "amount": "€2M–€13.5M",
   "deadline": "2027-04-14",
@@ -11197,7 +10716,7 @@
   "regions": [],
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-08",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-18",
   "source": "ec.europa.eu",
   "scope": "eu",
   "singleApplicant": false,
@@ -11217,43 +10736,7 @@
   "requiresEvidence": {
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
-  "titleOriginal": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation"
- },
- {
-  "id": "eu-HORIZON-CL5-2027-03-D5-06",
-  "code": "HORIZON-CL5-2027-03-D5-06",
-  "title": "Elektromos járművek tüzének megelőzése és mérséklése zárt terekben",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "KKV fejlesztés",
-  "type": "grant",
-  "amount": "€2M–€13.5M",
-  "deadline": "2027-04-14",
-  "rolling": false,
-  "windowOpen": "2026-12-15",
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)"
+  "titleOriginal": "Enhanced electric operation and battery durability (ZEWT Partnership)"
  },
  {
   "id": "eu-HORIZON-CL5-2027-03-D5-17",
@@ -11290,6 +10773,114 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)"
+ },
+ {
+  "id": "eu-HORIZON-CL5-2027-03-D5-03",
+  "code": "HORIZON-CL5-2027-03-D5-03",
+  "title": "Adatvezérelt körforgásos gazdaság az e-mobilitásért",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Digitális átalakulás",
+  "type": "grant",
+  "amount": "€2M–€13.5M",
+  "deadline": "2027-04-14",
+  "rolling": false,
+  "windowOpen": "2026-12-15",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-03",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)"
+ },
+ {
+  "id": "eu-HORIZON-CL5-2027-03-D5-16",
+  "code": "HORIZON-CL5-2027-03-D5-16",
+  "title": "Autonóm hajók a parti hajózásban és a belföldi vízi utakon",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€2M–€13.5M",
+  "deadline": "2027-04-14",
+  "rolling": false,
+  "windowOpen": "2026-12-15",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Autonomous vessels in short sea shipping and inland waterways"
+ },
+ {
+  "id": "eu-HORIZON-CL5-2027-03-D5-08",
+  "code": "HORIZON-CL5-2027-03-D5-08",
+  "title": "Fenntartható repülőgép-tervezés és additív gyártás a klímasemleges aviatikáért",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€2M–€13.5M",
+  "deadline": "2027-04-14",
+  "rolling": false,
+  "windowOpen": "2026-12-15",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-08",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation"
  },
  {
   "id": "eu-HORIZON-CL5-2027-04-Two-Stage-D5-09",
@@ -11362,6 +10953,42 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Onboard renewable energy solutions and energy saving measures to reduce the fuel consumption of ships by at least 55% (ZEWT Partnership)"
+ },
+ {
+  "id": "eu-HORIZON-CL5-2027-03-D5-06",
+  "code": "HORIZON-CL5-2027-03-D5-06",
+  "title": "Elektromos járművek tüzének megelőzése és mérséklése zárt terekben",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "KKV fejlesztés",
+  "type": "grant",
+  "amount": "€2M–€13.5M",
+  "deadline": "2027-04-14",
+  "rolling": false,
+  "windowOpen": "2026-12-15",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)"
  },
  {
   "id": "eu-CREA-CROSS-2027-INNOVLAB",
@@ -11625,7 +11252,7 @@
   "amount": "€10M–€30M",
   "deadline": "2027-06-01",
   "rolling": false,
-  "windowOpen": "2026-12-01",
+  "windowOpen": null,
   "regions": [],
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
@@ -11904,42 +11531,6 @@
   "titleOriginal": "Testing and optimising models of co-creation of advanced research infrastructure technologies"
  },
  {
-  "id": "eu-HORIZON-BRIDGING-2027-03-04",
-  "code": "HORIZON-BRIDGING-2027-03-04",
-  "title": "Kritikus kutatási adatok és tudástárak hosszú távú rezilienciája",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "€1.5M–€8M",
-  "deadline": "2027-06-15",
-  "rolling": false,
-  "windowOpen": "2027-03-09",
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-04",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Supporting the long-term resilience and European sovereignty of critical research data and knowledge repositories and scientific services for the life sciences"
- },
- {
   "id": "eu-HORIZON-BRIDGING-2027-03-06",
   "code": "HORIZON-BRIDGING-2027-03-06",
   "title": "Kutatási infrastruktúrák elérése az ipari igények kielégítésére",
@@ -11974,6 +11565,42 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Access to research infrastructure services to enable R&I addressing industry needs in priority areas"
+ },
+ {
+  "id": "eu-HORIZON-BRIDGING-2027-03-04",
+  "code": "HORIZON-BRIDGING-2027-03-04",
+  "title": "Kritikus kutatási adatok és tudástárak hosszú távú rezilienciája",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Digitális átalakulás",
+  "type": "grant",
+  "amount": "€1.5M–€8M",
+  "deadline": "2027-06-15",
+  "rolling": false,
+  "windowOpen": "2027-03-09",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-03-04",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Supporting the long-term resilience and European sovereignty of critical research data and knowledge repositories and scientific services for the life sciences"
  },
  {
   "id": "eu-CREA-MEDIA-2027-FILMSALES",
@@ -15420,6 +15047,150 @@
   "titleOriginal": "Delivery of industrial CCUS clusters – Societal Readiness pilot"
  },
  {
+  "id": "eu-HORIZON-CL5-2027-07-D3-16",
+  "code": "HORIZON-CL5-2027-07-D3-16",
+  "title": "Ipari folyamatok és berendezések tandem technológiákhoz",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Energiahatékonyság",
+  "type": "grant",
+  "amount": "€6M–€10M",
+  "deadline": "2027-12-01",
+  "rolling": false,
+  "windowOpen": "2027-08-04",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-16",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Industrial processes and equipment for innovative, reliable and scalable tandem technologies (EUPI-PV Partnership)"
+ },
+ {
+  "id": "eu-HORIZON-NEB-2027-01-REGEN-01",
+  "code": "HORIZON-NEB-2027-01-REGEN-01",
+  "title": "Hagyományos és innovatív építőanyagok fenntartható és esztétikus épületekért",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€3.5M–€5.38M",
+  "deadline": "2027-12-01",
+  "rolling": false,
+  "windowOpen": "2027-05-05",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-REGEN-01",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Combining conventional and innovative construction materials, products and techniques for sustainable and beautiful buildings"
+ },
+ {
+  "id": "eu-HORIZON-NEB-2027-01-BUSINESS-01",
+  "code": "HORIZON-NEB-2027-01-BUSINESS-01",
+  "title": "Előre gyártott moduláris elemek tömeges testreszabása a meglévő épített környezetben",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€3.5M–€5.38M",
+  "deadline": "2027-12-01",
+  "rolling": false,
+  "windowOpen": "2027-05-05",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-01",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Mass customisation of offsite manufactured modular construction components to transform the existing built environment"
+ },
+ {
+  "id": "eu-HORIZON-NEB-2027-01-BUSINESS-03",
+  "code": "HORIZON-NEB-2027-01-BUSINESS-03",
+  "title": "Szomszédságok hosszú távú jövője az Új Európai Bauhaus szellemében",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Környezetvédelem",
+  "type": "grant",
+  "amount": "€3.5M–€5.38M",
+  "deadline": "2027-12-01",
+  "rolling": false,
+  "windowOpen": "2027-05-05",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-03",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Anticipating the long-term future of neighbourhoods in line with the New European Bauhaus"
+ },
+ {
   "id": "eu-HORIZON-NEB-2027-01-BUSINESS-02",
   "code": "HORIZON-NEB-2027-01-BUSINESS-02",
   "title": "Innovatív modellek a kollektív közösségi beruházásokhoz és tulajdonláshoz",
@@ -15490,42 +15261,6 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Intergenerational neighbourhoods and communities aligned with the New European Bauhaus"
- },
- {
-  "id": "eu-HORIZON-NEB-2027-01-REGEN-01",
-  "code": "HORIZON-NEB-2027-01-REGEN-01",
-  "title": "Hagyományos és innovatív építőanyagok fenntartható és esztétikus épületekért",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3.5M–€5.38M",
-  "deadline": "2027-12-01",
-  "rolling": false,
-  "windowOpen": "2027-05-05",
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-REGEN-01",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Combining conventional and innovative construction materials, products and techniques for sustainable and beautiful buildings"
  },
  {
   "id": "eu-HORIZON-NEB-2027-01-REGEN-02",
@@ -15636,9 +15371,9 @@
   "titleOriginal": "Novel combinations of knowledge and research methods to address social issues and advance a fair green transition of neighbourhoods"
  },
  {
-  "id": "eu-HORIZON-NEB-2027-01-BUSINESS-01",
-  "code": "HORIZON-NEB-2027-01-BUSINESS-01",
-  "title": "Előre gyártott moduláris elemek tömeges testreszabása a meglévő épített környezetben",
+  "id": "eu-HORIZON-NEB-2027-01-REGEN-04",
+  "code": "HORIZON-NEB-2027-01-REGEN-04",
+  "title": "Fenntartható és körforgásos építőipari környezet",
   "issuer": "Európai Bizottság — Horizon Europe",
   "cat": "Környezetvédelem",
   "type": "grant",
@@ -15649,7 +15384,7 @@
   "regions": [],
   "sizeClasses": [],
   "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-01",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-REGEN-04",
   "source": "ec.europa.eu",
   "scope": "eu",
   "singleApplicant": false,
@@ -15669,43 +15404,7 @@
   "requiresEvidence": {
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
-  "titleOriginal": "Mass customisation of offsite manufactured modular construction components to transform the existing built environment"
- },
- {
-  "id": "eu-HORIZON-NEB-2027-01-BUSINESS-03",
-  "code": "HORIZON-NEB-2027-01-BUSINESS-03",
-  "title": "Szomszédságok hosszú távú jövője az Új Európai Bauhaus szellemében",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Környezetvédelem",
-  "type": "grant",
-  "amount": "€3.5M–€5.38M",
-  "deadline": "2027-12-01",
-  "rolling": false,
-  "windowOpen": "2027-05-05",
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NEB-2027-01-BUSINESS-03",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Anticipating the long-term future of neighbourhoods in line with the New European Bauhaus"
+  "titleOriginal": "Enabling environments for a sustainable and circular construction sector"
  },
  {
   "id": "eu-HORIZON-EIC-2027-ACCELERATOR-01",
@@ -15768,42 +15467,6 @@
   }
  },
  {
-  "id": "eu-HORIZON-CL4-2027-SPACE-07-84",
-  "code": "HORIZON-CL4-2027-SPACE-07-84",
-  "title": "Kritikus űripari berendezések az EU függetlenségéért",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "KKV fejlesztés",
-  "type": "grant",
-  "amount": "€3M–€4M",
-  "deadline": "2028-01-20",
-  "rolling": false,
-  "windowOpen": "2027-10-07",
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-SPACE-07-84",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Space critical equipment for EU non-dependence"
- },
- {
   "id": "eu-HORIZON-CL4-2027-SPACE-07-83",
   "code": "HORIZON-CL4-2027-SPACE-07-83",
   "title": "Kritikus űripari EEE komponensek az EU függetlenségéért",
@@ -15838,5 +15501,41 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Space critical EEE components for EU non-dependence"
+ },
+ {
+  "id": "eu-HORIZON-CL4-2027-SPACE-07-84",
+  "code": "HORIZON-CL4-2027-SPACE-07-84",
+  "title": "Kritikus űripari berendezések az EU függetlenségéért",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "KKV fejlesztés",
+  "type": "grant",
+  "amount": "€3M–€4M",
+  "deadline": "2028-01-20",
+  "rolling": false,
+  "windowOpen": "2027-10-07",
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-SPACE-07-84",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Space critical equipment for EU non-dependence"
  }
 ]
