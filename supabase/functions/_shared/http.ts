@@ -9,6 +9,8 @@ export const SITE_ORIGINS = [
   // test copy of the new domain (Cloudflare Pages)
   'https://teszt.palyazati-ertesito.hu',
   'https://palyazati-ertesito.pages.dev',
+  // staging: Cloudflare Pages preview of the `staging` branch (same backend, noindex)
+  'https://staging.palyazati-ertesito.pages.dev',
 ];
 
 export type Env = (key: string) => string | undefined;

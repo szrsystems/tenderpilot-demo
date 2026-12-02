@@ -112,10 +112,10 @@
       var pct = Math.max(0, Math.min(100, Math.round(d / span * 100)));
       var c2 = d <= 14 ? 'red' : d <= 30 ? 'amber' : 'green';
       var scaleNote = win ? 'a beadási időszakból' : '90 napos skálán';
-      h += '<div class="gbar"><div class="gbar-top"><span>Beadási határidő</span><b class="' + c2 + '">' + esc(huDate(g.deadline)) + '<span class="of" data-dl="' + esc(g.deadline) + '" data-dlf="bar"> · ' + (d <= 0 ? 'ma' : d === 1 ? 'holnap' : 'még ' + d + ' nap') + '</span></b></div>' +
+      h += '<div class="gbar"><div class="gbar-top"><span>Határidő</span><b class="' + c2 + ' nw">' + esc(huDate(g.deadline)) + '<span class="of" data-dl="' + esc(g.deadline) + '" data-dlf="bar"> · ' + (d <= 0 ? 'ma' : d === 1 ? 'holnap' : 'még ' + d + ' nap') + '</span></b></div>' +
         '<div class="track" role="img" aria-label="Hátralévő idő: ' + d + ' nap (' + scaleNote + ')"><i class="' + c2 + ' ' + w(Math.max(pct, 5)) + '"></i></div></div>';
     } else {
-      h += '<div class="gbar"><div class="gbar-top"><span>Beadási határidő</span><b class="green">Nincs fix határidő<span class="of"> · folyamatos, a keret kimerüléséig</span></b></div><div class="track"><i class="soft p100"></i></div></div>';
+      h += '<div class="gbar"><div class="gbar-top"><span>Határidő</span><b class="green">Nincs fix határidő<span class="of"> · folyamatos, a keret kimerüléséig</span></b></div><div class="track"><i class="soft p100"></i></div></div>';
     }
     return '<div class="gbars' + (b || g.budgetExhausted ? '' : ' one') + '">' + h + '</div>';
   }
@@ -140,7 +140,24 @@
     return s;
   }
 
-  var api = { finKind: finKind, rateText: rateText, rateLine: rateLine, FIN_BADGE: FIN_BADGE, cardClass: cardClass, amountLabel: amountLabel, brief: brief, esc: esc, srcTag: srcTag, badges: badges, bars: bars, budget: budget, ft: ft, TYPE_HU: TYPE_HU };
+  // Card amount: short and scannable. Long source text is cut at the first bracket or
+  // clause; if what is left has no figure, the card shows no amount (the detail page has it).
+  function shortAmount(g) {
+    var a = String((g && g.amount) || '').replace(/\s+/g, ' ').trim();
+    if (!a) return '';
+    if (a.length <= 34) return a;
+    var cut = a.split(/\s\(|;|, (?=[a-zA-ZáéíóöőúüűÁÉÍÓÖŐÚÜŰ])/)[0].trim();
+    if (cut.length <= 34 && /\d/.test(cut)) return cut;
+    var m = a.match(/^(?:max\.?\s*|legfeljebb\s*|akár\s*)?€?\d[\d\s.,]*(?:\s*[–-]\s*€?\d[\d\s.,]*)?\s*(?:M|Mrd|millió|milliárd|ezer)?\s*(?:Ft|EUR|euró)?/i);
+    return m && /(Ft|EUR|euró|€)/i.test(m[0]) && m[0].trim().length <= 34 ? m[0].trim() : '';
+  }
+  function amountBlock(g, label) {
+    var t = shortAmount(g);
+    if (!t) return '';
+    var full = String(g.amount || '').trim();
+    return '<div class="gc-amt-label">' + esc(label || amountLabel(g)) + '</div><div class="gc-amt"' + (full !== t ? ' title="' + esc(full) + '"' : '') + '>' + esc(t) + '</div>';
+  }
+  var api = { shortAmount: shortAmount, amountBlock: amountBlock, finKind: finKind, rateText: rateText, rateLine: rateLine, FIN_BADGE: FIN_BADGE, cardClass: cardClass, amountLabel: amountLabel, brief: brief, esc: esc, srcTag: srcTag, badges: badges, bars: bars, budget: budget, ft: ft, TYPE_HU: TYPE_HU };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.AIPCards = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

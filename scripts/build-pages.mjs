@@ -145,7 +145,7 @@ ${noindex ? '<meta name="robots" content="noindex, follow">' : `<link rel="canon
 <link rel="icon" type="image/svg+xml" href="${up}favicon.svg">
 <link rel="alternate" type="application/rss+xml" title="Pályázati Értesítő – új pályázatok" href="${BASE}/hirek/rss.xml">
 <link rel="preload" href="${up}assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${up}assets/site.css?v=r12">
+<link rel="stylesheet" href="${up}assets/site.css?v=r13">
 <style>${PAGE_CSS}</style>
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -178,9 +178,9 @@ ${body}
     <div class="legal"><span>© 2026 Pályázati Értesítő (korábban AIpályázó) · SZR Systems Europe Kft.</span><span>Nem használunk követő sütiket.</span></div>
   </div>
 </footer>
-<script src="${up}lib/attribution.js?v=r12"></script>
-<script src="${up}assets/site.js?v=r12" defer></script>
-<script src="${up}assets/analytics.js?v=r12" defer></script>
+<script src="${up}lib/attribution.js?v=r13"></script>
+<script src="${up}assets/site.js?v=r13" defer></script>
+<script src="${up}assets/analytics.js?v=r13" defer></script>
 </body>
 </html>
 `;
@@ -426,7 +426,7 @@ const byDeadline = (a, b) => {
 function regRow(g, href, withSearch) {
   const data = withSearch ? ` data-s="${esc(`${g.title} ${g.code || ''} ${g.issuer || ''} ${g.cat || ''} ${g.note || ''} ${g.amount || ''} ${(g.regions || []).join(' ')}`.toLowerCase())}" data-scope="${g.scope === 'eu' ? 'eu' : 'hu'}" data-type="${esc(g.type || '')}"` : '';
   const today = todayHU();
-  return `<article class="gcard${Cards.cardClass(g)}"${data}><div class="gc-head">${Cards.srcTag(g)}<div class="gc-main"><a class="gc-title" href="${esc(href)}">${esc(g.title)}</a><div class="gc-sub">${esc([g.code, g.issuer].filter(Boolean).join(' · '))}</div><div class="badges">${Cards.badges(g, { today })}</div></div><div class="gc-side"><div><div class="gc-amt-label">${esc(Cards.amountLabel(g))}</div><div class="gc-amt">${esc(g.amount || '—')}</div>${Cards.rateLine(g)}</div></div></div>${Cards.bars(g, { today })}</article>`;
+  return `<article class="gcard${Cards.cardClass(g)}"${data}><div class="gc-head">${Cards.srcTag(g)}<div class="gc-main"><a class="gc-title" href="${esc(href)}">${esc(g.title)}</a><div class="gc-sub">${esc([g.code, g.issuer].filter(Boolean).join(' · '))}</div><div class="badges">${Cards.badges(g, { today })}</div></div><div class="gc-side"><div>${Cards.amountBlock(g)}${Cards.rateLine(g)}</div></div></div>${Cards.bars(g, { today })}</article>`;
 }
 
 // "2026. október 13-i" (1 → "1-jei")
@@ -498,8 +498,8 @@ export function renderIndex(open, slugs, { updatedAt, hubs = [] } = {}) {
 <p class="empty-note" id="empty" hidden>Nincs találat. Próbáljon rövidebb keresőszót.</p>
 ${hubLinks(hubs)}
 <div class="side-box narrow"><h2>Melyikre jogosult a cége?</h2><p>Négy adat alapján azonnal megmutatjuk, regisztráció nélkül.</p><a class="btn btn-primary" href="../index.html#ellenorzes">Gyors ellenőrzés</a></div>
-<script src="../lib/search.js?v=r12"></script>
-<script src="../assets/list-filter.js?v=r12" defer></script>`;
+<script src="../lib/search.js?v=r13"></script>
+<script src="../assets/list-filter.js?v=r13" defer></script>`;
   const jsonld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Nyitott pályázatok magyar vállalkozásoknak', url: `${BASE}/palyazat/index.html` };
   return shell({ title: 'Nyitott pályázatok vállalkozásoknak (hazai és EU) — naponta frissítve | Pályázati Értesítő', description: `${open.length} nyitott hazai és EU-s pályázat, hitel és tőkeprogram magyar cégeknek, naponta frissítve hivatalos forrásokból. Ingyenes illeszkedés-vizsgálat.`, canonical: `${BASE}/palyazat/index.html`, noindex: false, body, jsonld });
 }
@@ -758,7 +758,7 @@ export function prerenderHome(html, { open, slugs, today, updatedAt }) {
   let out = html;
   for (const [k, v] of Object.entries(fig)) out = out.replace(new RegExp(`(data-fig="${k}">)[^<]*(</div>)`), `$1${esc(v)}$2`);
   const items = feed.filter((g) => { const d = dleft(g.deadline); return d !== null && d <= 90 && !isConsortium(g); }).sort((a, b) => a.deadline.localeCompare(b.deadline));
-  const pick = [...items.filter((g) => g.scope !== 'eu').slice(0, 4), ...items.filter((g) => g.scope === 'eu' && g.amount).slice(0, 1)].sort((a, b) => a.deadline.localeCompare(b.deadline));
+  const pick = items.filter((g) => g.scope !== 'eu').slice(0, 3); // same rule as assets/pages/index.js
   const cards = pick.map((g) => regRow(g, slugs.get(g.id) ? `palyazat/${slugs.get(g.id)}.html` : `portal.html?grant=${encodeURIComponent(g.id)}`, false)).join('');
   out = out.replace(/(<div class="gcards" id="next-deadlines"[^>]*>)[\s\S]*?(<\/div>\s*<p style="margin-top:var\(--s5\)">)/, `$1${cards}$2`);
   // the date of the data, not of the build (audit C3)

@@ -26,11 +26,11 @@ test('window already open: normal deadline badges', () => {
 });
 test('without a window the deadline bar uses a fixed, labelled 90-day scale', () => {
   const at = (days) => C.bars({ deadline: plus(days) }, { today });
-  assert.equal(width(at(10), 'Beadási határidő'), 10);
-  assert.equal(width(at(45), 'Beadási határidő'), 50);
-  assert.equal(width(at(90), 'Beadási határidő'), 100);
-  assert.equal(width(at(400), 'Beadási határidő'), 100);
-  assert.equal(width(at(1), 'Beadási határidő'), 5); // still visible
+  assert.equal(width(at(10), 'Határidő'), 10);
+  assert.equal(width(at(45), 'Határidő'), 50);
+  assert.equal(width(at(90), 'Határidő'), 100);
+  assert.equal(width(at(400), 'Határidő'), 100);
+  assert.equal(width(at(1), 'Határidő'), 5); // still visible
   // the scale is named for screen readers only; the visible label was noise (audit M18)
   assert.match(at(45), /aria-label="[^"]*90 napos skálán/);
   assert.doesNotMatch(at(45), /<span class="of"> · 90 napos skála</);

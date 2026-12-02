@@ -34,13 +34,11 @@
     }).catch(function () { loading = null; $('[data-asof]').textContent = 'Az adatok most nem tölthetők be. Próbálja újra később.'; });
     return loading;
   }
+  // The check sits in the first screen now, so the feed loads when the visitor starts
+  // filling it in (or submits), not on every page view; the figures are pre-rendered daily.
   (function trigger() {
-    var target = document.getElementById('ellenorzes');
     $('#quick').addEventListener('focusin', load, { once: true });
-    if (target && 'IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (en) { if (en.some(function (x) { return x.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: '100px 0px' });
-      io.observe(target);
-    } else load();
+    $('#quick').addEventListener('pointerdown', load, { once: true });
   })();
 
   function figures(meta) {
@@ -109,8 +107,8 @@
     var items = FEED.filter(function (g) { var d = days(g.deadline); return d !== null && d >= 0 && d <= 90 && !(window.AIPMatch && AIPMatch.isConsortium(g)); })
       .sort(function (a, b) { return a.deadline.localeCompare(b.deadline); });
     // Domestic calls first; an EU call only if it states an amount (cascade calls without one are not useful here).
-    var pick = items.filter(function (g) { return g.scope !== 'eu'; }).slice(0, 4).concat(items.filter(function (g) { return g.scope === 'eu' && g.amount; }).slice(0, 1))
-      .sort(function (a, b) { return a.deadline.localeCompare(b.deadline); });
+    // Three domestic calls with the nearest deadline; the card names the source.
+    var pick = items.filter(function (g) { return g.scope !== 'eu'; }).slice(0, 3);
     $('#next-deadlines').innerHTML = pick.length ? pick.map(function (g) { return card(g); }).join('') : '<p class="muted" style="text-align:center">Nincs határidő a következő 90 napban.</p>';
   }
 })();

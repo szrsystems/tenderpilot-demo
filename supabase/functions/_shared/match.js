@@ -183,7 +183,7 @@
       var share = pct > 50 ? 1 : pct / 100; nLinked++;
       var lh = num(l.headcount), lr = num(l.revenue), lb = num(l.assets);
       if (lh === null || (lr === null && lb === null)) incomplete = true;
-      gh += (lh || 0) * share; gr += (lr || 0) * 1e6 * share; gb += (lb || 0) * 1e6 * share;
+      gh += (lh || 0) * share; gr += (lr || 0) * 1000 * share; gb += (lb || 0) * 1000 * share; // eFt, like the annual report
     });
     var pub = (num(e.state_ownership_pct) || 0) + (num(e.municipal_ownership_pct) || 0);
     if (num(e.state_ownership_pct) !== null || num(e.municipal_ownership_pct) !== null) q.public_owner = pub >= 25 ? 'igen' : 'nem';

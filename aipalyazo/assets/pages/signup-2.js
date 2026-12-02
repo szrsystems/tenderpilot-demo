@@ -32,6 +32,8 @@
     try {
       var r = await withClient(function (c) { return c.auth.signUp({ email: email, password: pw, options: { data: { full_name: name, company: company, phone: phone }, emailRedirectTo: location.origin + location.pathname.replace(/signup(\.html)?$/, 'confirm-email.html') } }); });
       if (r.error) throw r.error;
+      // Supabase hides existing accounts: a repeat sign-up returns a user with no identities and sends no e-mail.
+      if (r.data && r.data.user && Array.isArray(r.data.user.identities) && r.data.user.identities.length === 0) throw new Error('User already registered');
       try {
         var prev = JSON.parse(localStorage.getItem('grantpilot:profile') || '{}');
         localStorage.setItem('grantpilot:profile', JSON.stringify(Object.assign(prev, { contact_name: name, company: company || prev.company || '', email: email, phone: phone })));

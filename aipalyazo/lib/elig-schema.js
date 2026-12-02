@@ -38,7 +38,7 @@
     ] },
     { id: 'penzugy', title: 'Beszámoló adatai', lede: 'Az utolsó két lezárt üzleti év a beszámolóból (e-beszamolo.im.gov.hu), ezer forintban.', fields: [
       { id: 'fin', label: 'Pénzügyi adatok', type: 'fin', uses: true },
-      { id: 'current_headcount', label: 'Jelenlegi létszám', type: 'num', unit: 'fő', hint: 'Ha még nincs lezárt éve, ezt használjuk.' },
+      { id: 'current_headcount', label: 'Jelenlegi létszám', type: 'num', unit: 'fő', hint: 'Ha még nincs lezárt éve, ezt használjuk.', uses: true },
     ] },
     { id: 'tevekenyseg', title: 'Tevékenységek (TEÁOR’25)', lede: 'Sok hazai felhívás csak felsorolt TEÁOR-kódokra szól. 2025-től a TEÁOR’25 kódok az irányadók.', fields: [
       { id: 'all_teaor', label: 'Összes bejegyzett tevékenység', type: 'codes', ph: 'pl. 6201, 6202, 7022', hint: 'A főtevékenységet a cégprofilban adja meg. Vesszővel elválasztva.', uses: true },
@@ -50,7 +50,7 @@
       { id: 'project_city', label: 'Település', type: 'text', uses: true },
       { id: 'project_site_type', label: 'A helyszín', type: 'sel', opts: [['szekhely', 'A székhely'], ['telephely', 'Bejegyzett telephely'], ['fioktelep', 'Bejegyzett fióktelep'], ['meg_nincs', 'Még nincs bejegyezve']] },
       { id: 'project_site_reg_date', label: 'A telephely bejegyzésének dátuma', type: 'date', hint: 'Egyes felhívásoknál legalább 60 nappal a beadás előtt be kell jegyezni.', uses: true },
-      { id: 'registered_address_date', label: 'A székhely bejegyzésének dátuma', type: 'date' },
+      { id: 'registered_address_date', label: 'A székhely bejegyzésének dátuma', type: 'date', uses: true },
       { id: 'settlement_pop', label: 'A település lakosságszáma', type: 'sel', opts: [['<1000', '1000 fő alatt'], ['1000-5000', '1000–5000 fő'], ['5000-10000', '5000–10 000 fő'], ['10000-50000', '10 000–50 000 fő'], ['50000+', '50 000 fő felett']], hint: 'Pl. a Magyar Falu Program kistelepüléseknek szól.', uses: true },
       { id: 'is_szvz', label: 'Szabad vállalkozási zónában van?', type: 'sel', opts: [['igen', 'Igen'], ['nem', 'Nem'], ['nem_tudom', 'Nem tudom']], uses: true },
     ] },
@@ -74,9 +74,9 @@
     ] },
     { id: 'projekt', title: 'Tervezett fejlesztés', lede: 'Ha már tudja, mit szeretne: a projekt adataiból látszik, mekkora támogatás reális.', fields: [
       { id: 'investment_purpose', label: 'A fejlesztés célja', type: 'sel', opts: [['eszkoz', 'Eszköz- vagy gépbeszerzés'], ['ingatlan', 'Ingatlan építése / felújítása'], ['digitalis', 'Digitalizáció, szoftver'], ['energia', 'Energetika, napelem'], ['kf', 'Kutatás-fejlesztés, innováció'], ['kepzes', 'Képzés'], ['piac', 'Piacra jutás, export'], ['munkahely', 'Munkahelyteremtés'], ['egyeb', 'Egyéb']] },
-      { id: 'project_total_cost', label: 'A projekt teljes költsége', type: 'num', unit: 'M Ft', uses: true },
-      { id: 'requested_aid_amount', label: 'Igényelt támogatás', type: 'num', unit: 'M Ft', uses: true },
-      { id: 'own_contribution', label: 'Rendelkezésre álló önerő', type: 'num', unit: 'M Ft' },
+      { id: 'project_total_cost', label: 'A projekt teljes költsége', type: 'num', unit: 'millió Ft', uses: true },
+      { id: 'requested_aid_amount', label: 'Igényelt támogatás', type: 'num', unit: 'millió Ft', uses: true },
+      { id: 'own_contribution', label: 'Rendelkezésre álló önerő', type: 'num', unit: 'millió Ft' },
       { id: 'project_planned_start', label: 'Tervezett kezdés', type: 'date' },
       { id: 'investment_started', label: 'Történt már megrendelés, szerződéskötés vagy előlegfizetés?', type: 'sel', opts: NY, hint: 'A legtöbb támogatásnál a projekt nem kezdődhet meg a beadás előtt.', uses: true },
       { id: 'asset_new_or_used', label: 'Új vagy használt eszköz?', type: 'sel', opts: [['uj', 'Új'], ['hasznalt', 'Használt'], ['vegyes', 'Vegyes'], ['nincs', 'Nincs eszközbeszerzés']], uses: true },
@@ -92,11 +92,11 @@
     ['total_assets', 'Mérlegfőösszeg', 'eFt'],
     ['equity', 'Saját tőke', 'eFt'],
     ['share_capital', 'Jegyzett tőke', 'eFt'],
-    ['profit_after_tax', 'Adózott eredmény', 'eFt'],
+    ['profit_after_tax', 'Adózott eredmény', 'eFt', 'writer'],
     ['ebit', 'Üzemi (üzleti) eredmény', 'eFt'],
-    ['depreciation', 'Értékcsökkenés', 'eFt'],
+    ['depreciation', 'Értékcsökkenés', 'eFt', 'writer'],
     ['export_revenue', 'Exportárbevétel', 'eFt'],
-    ['personnel_costs', 'Személyi jellegű ráfordítások', 'eFt'],
+    ['personnel_costs', 'Személyi jellegű ráfordítások', 'eFt', 'writer'],
     ['agri_revenue', 'Ebből mezőgazdasági árbevétel', 'eFt'],
     ['avg_stat_headcount', 'Átlagos statisztikai létszám', 'fő'],
   ];
@@ -105,8 +105,8 @@
     ['rel', 'Kapcsolat', 'sel', [['tulajdonos', 'Tulajdonosunk'], ['leany', 'Mi vagyunk a tulajdonosa'], ['kozos', 'Közös tulajdonos (magánszemély) cége']]],
     ['pct', 'Részesedés, %', 'num'],
     ['headcount', 'Létszám, fő', 'num'],
-    ['revenue', 'Árbevétel, M Ft', 'num'],
-    ['assets', 'Mérlegfőösszeg, M Ft', 'num'],
+    ['revenue', 'Árbevétel, eFt', 'num'],
+    ['assets', 'Mérlegfőösszeg, eFt', 'num'],
   ];
   var MAX_LINKS = 12;
 
@@ -125,6 +125,7 @@
     SECTIONS.forEach(function (s) {
       var t = 0, d = 0;
       s.fields.forEach(function (f) {
+        if (!f.uses) return; // questions kept only for the grant writer don't count
         t++;
         var ok = filled(e[f.id]) || (f.none && e[f.none] === true) || (f.type === 'links' && e.links_none === true);
         if (ok) d++;

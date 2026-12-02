@@ -1,0 +1,39 @@
+name: CI
+
+# Every push and pull request: unit tests, migration tests (PGlite, in memory)
+# and edge-function tests (Deno). Nothing here touches production.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Unit tests
+        run: node --test scripts/*.test.mjs scripts/monitor/*.test.mjs
+      - name: Migration tests (PGlite)
+        run: |
+          npm install --no-save --no-package-lock --prefix /tmp/pg @electric-sql/pglite@0.2
+          PGLITE_PATH=/tmp/pg/node_modules/@electric-sql/pglite/dist/index.js node scripts/test-migrations.mjs
+      - name: Site build
+        run: sh scripts/build-cf.sh
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Edge-function tests (Deno)
+        working-directory: supabase/functions
+        run: deno test -A --no-check */test.ts _shared/*.test.ts _shared/*_test.ts

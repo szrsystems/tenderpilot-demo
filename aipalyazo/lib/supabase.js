@@ -107,8 +107,8 @@ if (_signedOutFlag) {
     }
 
     // Helper: get the full user-with-tier row.
-    async function getUserProfile() {
-        const { data: { user } } = await client.auth.getUser();
+    async function getUserProfile(known) {
+        const user = known || (await client.auth.getUser()).data.user;
         if (!user) return null;
         const { data } = await client
             .from('user_with_tier')
@@ -142,8 +142,8 @@ if (_signedOutFlag) {
     // Helper: check if the authenticated user's profile is flagged as deleted
     // OR their email appears in the persistent deleted_emails ban list (which
     // survives cascade deletes when a Google OAuth user re-creates an account).
-    async function checkDeletedAccount() {
-        const { data: { user } } = await client.auth.getUser();
+    async function checkDeletedAccount(known) {
+        const user = known || (await client.auth.getUser()).data.user;
         if (!user) return { deleted: false };
         // Primary check: the persistent deleted_emails table. This catches
         // OAuth re-signups that create fresh profiles with the old email.

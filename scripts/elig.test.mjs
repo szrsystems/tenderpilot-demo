@@ -30,12 +30,12 @@ test('SME size from headcount + annual report, group level, public ownership', (
   const fin = [{ avg_stat_headcount: '8', net_revenue: '600000', total_assets: '300000' }]; // 600 M Ft = 1.5 M €
   assert.equal(M.derive(withE({ fin }), TODAY)._tier, 'micro');
   // a 60% subsidiary with 30 people pushes it into "small"
-  const links = [{ name: 'Leány Kft', rel: 'leany', pct: '60', headcount: '30', revenue: '900', assets: '400' }];
+  const links = [{ name: 'Leány Kft', rel: 'leany', pct: '60', headcount: '30', revenue: '900000', assets: '400000' }];
   const d = M.derive(withE({ fin, links }), TODAY);
   assert.equal(d._tier, 'small'); assert.equal(d.group_member, 'igen');
   assert.deepEqual(M.match(g({ sizeClasses: ['mikrovállalkozás'] }), withE({ fin, links }), TODAY).checks.filter((c) => c.key === 'size').map((c) => c.status), ['fail']);
   // a 30% partner counts proportionally: 8 + 0.3 × 5 people → still micro
-  assert.equal(M.derive(withE({ fin, links: [{ rel: 'tulajdonos', pct: '30', headcount: '5', revenue: '100' }] }), TODAY)._tier, 'micro');
+  assert.equal(M.derive(withE({ fin, links: [{ rel: 'tulajdonos', pct: '30', headcount: '5', revenue: '100000' }] }), TODAY)._tier, 'micro');
   // link without figures → size stays unconfirmed (no guessing)
   assert.equal(M.derive(withE({ fin, links: [{ rel: 'tulajdonos', pct: '80' }] }), TODAY)._tier, undefined);
   // 25%+ state / municipal ownership → not an SME

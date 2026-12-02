@@ -91,7 +91,20 @@
   }
 
   // ---------------------------------------------------------------- auth
-  function waitGp() { return new Promise(function (res) { if (window.gp) return res(); window.addEventListener('gp-ready', function () { res(); }, { once: true }); setTimeout(res, 4000); }); }
+  // With a stored session we wait for the client as long as it takes (slow networks);
+  // a guest gives up after 4 s. 'gp-failed' ends the wait either way.
+  function waitGp() { return new Promise(function (res) { if (window.gp || window.gpUnavailable) return res(); window.addEventListener('gp-ready', function () { res(); }, { once: true }); window.addEventListener('gp-failed', function () { res(); }, { once: true }); if (!S.user) setTimeout(res, 4000); }); }
+  // Read the stored session synchronously so a signed-in user sees their frame at once,
+  // not "Vendég" while the network catches up. The server check in resolveUser() confirms it.
+  function peekSession() {
+    try {
+      var raw = localStorage.getItem('grantpilot-auth'); if (!raw) return null;
+      var s = JSON.parse(raw); s = s && (s.currentSession || s);
+      var u = s && s.user; if (!u || !u.id || !s.refresh_token) return null;
+      var md = u.user_metadata || {};
+      return { id: u.id, email: u.email || '', name: md.full_name || md.name || '', provisional: true };
+    } catch (e) { return null; }
+  }
   function profileFromServer(p) {
     return {
       company: p.company || '', industry: p.industry || '', industries: Array.isArray(p.industries) && p.industries.length ? p.industries : (p.industry ? [p.industry] : []),
@@ -104,12 +117,20 @@
   }
   async function resolveUser() {
     await waitGp();
-    if (!window.gp || !window.gp.client) return;
+    if (!window.gp || !window.gp.client) { if (S.user && S.user.provisional) S.user = null; return; }
     try {
-      var u = (await window.gp.client.auth.getUser()).data.user;
-      if (!u) return;
-      var prof = await window.gp.getUserProfile();
-      var del = window.gp.checkDeletedAccount ? await window.gp.checkDeletedAccount().catch(function () { return { deleted: false }; }) : { deleted: false };
+      var c = window.gp.client;
+      // Local session first (no network), then the token check and the profile reads in parallel.
+      var sess = (await c.auth.getSession()).data.session;
+      if (!sess || !sess.user) { S.user = null; return; }
+      var both = await Promise.all([
+        c.auth.getUser().then(function (r) { return r.data.user; }, function () { return sess.user; }),
+        window.gp.getUserProfile(sess.user).catch(function () { return null; }),
+        window.gp.checkDeletedAccount ? window.gp.checkDeletedAccount(sess.user).catch(function () { return { deleted: false }; }) : { deleted: false },
+        c.from('bookmarks').select('grant_id').eq('user_id', sess.user.id).then(function (r) { return r; }, function () { return null; })
+      ]);
+      var u = both[0], prof = both[1], del = both[2], bm = both[3];
+      if (!u) { S.user = null; return; }
       if (del.deleted || (prof && (prof.display_name === '__DELETED__' || String(prof.email || '').indexOf('deleted-') === 0))) {
         try { await window.gp.client.auth.signOut({ scope: 'local' }); } catch (e) {}
         location.replace('login.html?signed_out=1');
@@ -132,9 +153,9 @@
         await pushProfile(S.profile);
       }
       pushAttribution();
-      await syncBookmarks();
+      await syncBookmarks(bm);
       resetMatches();
-    } catch (e) { console.warn('[aip] auth resolve failed', e); }
+    } catch (e) { console.warn('[aip] auth resolve failed', e); if (S.user && S.user.provisional) S.user.provisional = false; }
   }
   async function pushProfile(p) {
     if (!S.user) return;
@@ -152,10 +173,10 @@
     if (!S.user || !window.gp) return; var c = window.gp.client;
     var a = window.AIPAttr && AIPAttr.get(); if (a) { try { await c.from('profiles').update({ acq_source: a.source, acq_campaign: a.campaign, acq_medium: a.medium, acq_at: a.at }).eq('id', S.user.id); } catch (eA) {} } // first touch only; the database keeps the first value
   }
-  async function syncBookmarks() {
+  async function syncBookmarks(pre) {
     if (!S.user) return;
     try {
-      var r = await window.gp.client.from('bookmarks').select('grant_id').eq('user_id', S.user.id);
+      var r = pre || await window.gp.client.from('bookmarks').select('grant_id').eq('user_id', S.user.id);
       if (r.error || !Array.isArray(r.data)) return;
       var remote = new Set(r.data.map(function (x) { return String(x.grant_id); }));
       var localOnly = Array.from(S.bookmarks).filter(function (id) { return !remote.has(id); });
@@ -170,7 +191,7 @@
     lsSet('grantpilot:bookmarks', Array.from(S.bookmarks));
     $$('[data-bm="' + CSS.escape(id) + '"]').forEach(function (b) { b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.setAttribute('aria-label', on ? 'Mentve — eltávolítás' : 'Mentés'); });
     updateCounts();
-    if (S.user) {
+    if (S.user && window.gp && window.gp.client) {
       var c = window.gp.client;
       (on ? c.from('bookmarks').upsert({ user_id: S.user.id, grant_id: id }, { onConflict: 'user_id,grant_id', ignoreDuplicates: true }) : c.from('bookmarks').delete().eq('user_id', S.user.id).eq('grant_id', id))
         .then(function (r) { if (r && r.error) console.warn('[aip] bookmark save failed', r.error); });
@@ -199,6 +220,7 @@
     } else {
       who.textContent = hasProfile() && S.profile.company && S.profile.company !== 'gyors-ellenorzes' ? S.profile.company : 'Vendég';
       sub.textContent = 'Regisztráció nélkül böngészik';
+      if (su && su.tagName === 'BUTTON') su.outerHTML = '<a class="btn btn-primary btn-sm" href="signup.html" id="rail-signup">Ingyenes regisztráció</a>';
     }
     updateCounts();
   }
@@ -254,7 +276,7 @@
         '<div class="gc-main"><button type="button" class="gc-title" data-open="' + esc(g.id) + '">' + esc(g.title) + '</button>' +
         '<div class="gc-sub">' + esc([g.code, g.issuer].filter(Boolean).join(' · ')) + '</div>' +
         '<div class="badges">' + C.badges(g, { today: TODAY, isNew: isNewCall(g), consortium: m && m.group === 'consortium' }) + '</div></div>' +
-        '<div class="gc-side"><div><div class="gc-amt-label">' + esc(C.amountLabel(g)) + '</div><div class="gc-amt">' + esc(g.amount || '—') + '</div>' + C.rateLine(g) + '</div>' + fit + '</div>' +
+        '<div class="gc-side"><div>' + C.amountBlock(g) + C.rateLine(g) + '</div>' + fit + '</div>' +
       '</div>' +
       C.bars(g, { today: TODAY }) +
       (personal && !opts.noMarks ? '<div class="marks">' + marksHtml(m, 7) + '</div>' : '') +
@@ -479,6 +501,7 @@
   };
   var STATUS_HU = { new: 'Beérkezett', sent: 'Továbbítva a partnernek', contacted: 'Felvették Önnel a kapcsolatot', applied: 'Beadták a pályázatot', won: 'Nyert', lost: 'Nem nyert', paid: 'Lezárva', spam: 'Elutasítva' };
   AFTER.kereseim = async function () {
+    if (S.authReady) await S.authReady;
     var local = lsGet('grantpilot:leads', []);
     var rows = [];
     if (S.user) {
@@ -520,7 +543,8 @@
     return h;
   };
   AFTER.beallitasok = async function () {
-    if (!S.user) return;
+    if (S.authReady) await S.authReady;
+    if (!S.user || !window.gp) return;
     var c = window.gp.client;
     try {
       await c.from('notif_prefs').upsert({ user_id: S.user.id }, { onConflict: 'user_id', ignoreDuplicates: true });
@@ -569,7 +593,7 @@
     h += '<div class="actions"><button class="btn btn-ghost btn-sm" type="button" data-bm="' + esc(g.id) + '" aria-pressed="' + saved + '">' + (saved ? 'Mentve' : 'Mentés') + '</button>' +
       (isDate(g.deadline) ? '<button class="btn btn-ghost btn-sm" type="button" data-ics="' + esc(g.id) + '">Naptárba</button>' : '') +
       (url ? '<a class="btn btn-ghost btn-sm" href="' + esc(url) + '" target="_blank" rel="noopener">Hivatalos oldal ↗</a>' : '') +
-      (pub ? '<a class="btn btn-quiet btn-sm" href="' + esc(pub) + '" target="_blank" rel="noopener">Megosztható oldal</a>' : '') + '</div>';
+      (pub ? '<a class="btn btn-ghost btn-sm" href="' + esc(pub) + '" target="_blank" rel="noopener">Nyilvános adatlap (link megosztáshoz) ↗</a>' : '') + '</div>';
     // facts
     var rows = [['Kiíró', g.issuer], ['Felhívás kódja', g.code], ['Összeg', g.amount], ['Támogatási arány', g.rate], ['Teljes keret', g.keret > 0 ? ft(g.keret) + (typeof g.remaining === 'number' ? ' · még szabad: ' + ft(Math.max(0, g.remaining)) : '') : ''], ['Beadási határidő', huDate(g.deadline)], ['Beadás kezdete', isDate(g.windowOpen) ? huDate(g.windowOpen) : ''], ['Cégméret', (g.sizeClasses || []).join(', ')], ['Régió', (g.regions || []).length ? g.regions.join(', ') : g.scope === 'eu' ? 'EU-s program' : 'Országos']];
     h += '<h3>Alapadatok</h3><table class="facts">' + rows.filter(function (r) { return r[1]; }).map(function (r) { return '<tr><th scope="row">' + r[0] + '</th><td>' + esc(r[1]) + '</td></tr>'; }).join('') + '</table>';
@@ -802,12 +826,16 @@
       var qs = new URLSearchParams(location.search), gid = qs.get('grant');
       if (gid) history.replaceState(null, '', location.pathname + '#/palyazat/' + encodeURIComponent(gid));
     } catch (e) {}
+    S.user = peekSession();
     render();
+    if (S.user) updateShell();
+    // Grants and the account load side by side, not one after the other.
+    var who = S.authReady = resolveUser();
     await loadData();
     S.ready = true;
     updateShell();
     route();
-    await resolveUser();
+    await who;
     updateShell();
     if (!$('#drawer').hidden) { var id = parseHash().id; render(); if (id) openDetail(id); } else render();
   })();

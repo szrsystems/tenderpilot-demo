@@ -42,9 +42,9 @@
     if (f.type === 'fin') {
       var ths = '<thead><tr><th></th><th>Utolsó lezárt év</th><th>Előző év</th></tr></thead>';
       var rows = EL.FIN_ROWS.map(function (r) {
-        return '<tr><th scope="row">' + esc(r[1]) + (r[2] !== 'fő' ? '' : ' <small>' + esc(r[2]) + '</small>') + '</th>' + [0, 1].map(function (i) { return '<td><input type="text" inputmode="' + (r[0] === 'year' ? 'numeric' : 'decimal') + '" data-fin="' + i + '" data-c="' + r[0] + '" value="' + esc((E.fin[i] || {})[r[0]] || '') + '" aria-label="' + esc(r[1] + ' — ' + (i ? 'előző év' : 'utolsó lezárt év')) + '"' + (r[0] === 'year' ? ' placeholder="' + (new Date().getFullYear() - 1 - i) + '"' : '') + '></td>'; }).join('') + '</tr>';
+        return '<tr><th scope="row">' + esc(r[1]) + (r[2] === 'fő' ? ' <small>' + esc(r[2]) + '</small>' : r[3] === 'writer' ? ' <small>a pályázatírónak</small>' : '') + '</th>' + [0, 1].map(function (i) { return '<td><input type="text" inputmode="' + (r[0] === 'year' ? 'numeric' : 'decimal') + '" data-fin="' + i + '" data-c="' + r[0] + '" value="' + esc((E.fin[i] || {})[r[0]] || '') + '" aria-label="' + esc(r[1] + ' — ' + (i ? 'előző év' : 'utolsó lezárt év')) + '"' + (r[0] === 'year' ? ' placeholder="' + (new Date().getFullYear() - 1 - i) + '"' : '') + '></td>'; }).join('') + '</tr>';
       }).join('');
-      return '<div style="grid-column:1/-1;overflow-x:auto"><table class="fin">' + ths + '<tbody>' + rows + '</tbody></table><p class="hint">Az összegek ezer forintban (eFt), ahogy a beszámolóban szerepelnek. Negatív értéket mínuszjellel írjon (pl. −1200).</p><div class="calc" id="calc-fin" hidden></div></div>';
+      return '<div style="grid-column:1/-1;overflow-x:auto"><table class="fin">' + ths + '<tbody>' + rows + '</tbody></table><p class="hint"><b>Minden összeg ezer forintban (eFt)</b>, ahogy a beszámolóban szerepel: 820 millió Ft = 820000. Negatív értéket mínuszjellel írjon (pl. −1200).</p><div class="calc" id="calc-fin" hidden></div></div>';
     }
     if (f.type === 'links') {
       return '<div style="grid-column:1/-1"><div id="links"></div><p><button class="btn btn-ghost btn-sm" type="button" id="link-add">+ Vállalkozás hozzáadása</button></p>' +
@@ -63,9 +63,16 @@
       }).join('') + '</div><button class="link-del" type="button" data-del="' + i + '">Törlés</button></div>';
     }).join('');
   }
+  // Questions the filter does not use: kept for the grant writer, folded away and not counted.
+  function writerBlock(s) {
+    var rest = s.fields.filter(function (f) { return !f.uses; });
+    if (!rest.length) return '';
+    var n = rest.filter(function (f) { var v = E[f.id]; return v != null && v !== '' && !(Array.isArray(v) && !v.length); }).length;
+    return '<details class="writer"' + (n ? ' open' : '') + '><summary>Kiegészítő adatok a pályázatírónak <span>(' + rest.length + ' kérdés, nem kötelező, a szűrést nem befolyásolja)</span></summary><div class="grid2">' + rest.map(fieldHtml).join('') + '</div></details>';
+  }
   function render() {
     $('al-form').innerHTML = EL.SECTIONS.map(function (s) {
-      return '<section class="sec" id="s-' + s.id + '"><div class="sec-head"><h2>' + esc(s.title) + '</h2><span class="sec-count" data-count="' + s.id + '"></span></div><p class="sec-lede">' + esc(s.lede) + '</p><div class="grid2">' + s.fields.map(fieldHtml).join('') + '</div></section>';
+      return '<section class="sec" id="s-' + s.id + '"><div class="sec-head"><h2>' + esc(s.title) + '</h2><span class="sec-count" data-count="' + s.id + '"></span></div><p class="sec-lede">' + esc(s.lede) + '</p><div class="grid2">' + s.fields.filter(function (f) { return f.uses; }).map(fieldHtml).join('') + '</div>' + writerBlock(s) + '</section>';
     }).join('');
     $('links').innerHTML = linksHtml();
     $('side-nav').innerHTML = EL.SECTIONS.map(function (s) { return '<li data-nav="' + s.id + '"><a href="#s-' + s.id + '">' + esc(s.title) + '</a><span></span></li>'; }).join('');
@@ -118,12 +125,45 @@
     });
     clearTimeout(timer); timer = setTimeout(computeAndMatch, 150);
   }
+  function num(v) { if (v == null || v === '') return null; var n = Number(String(v).replace(/[\s\u00a0]/g, '').replace(/[−–]/g, '-').replace(',', '.')); return isFinite(n) ? n : null; }
+  function huf(ft) {
+    var a = Math.abs(ft), sg = ft < 0 ? '−' : '', f = function (x) { return (Math.round(x * 10) / 10).toLocaleString('hu-HU'); };
+    return sg + (a >= 1e9 ? f(a / 1e9) + ' milliárd Ft' : a >= 1e6 ? f(a / 1e6) + ' millió Ft' : a >= 1e3 ? f(a / 1e3) + ' ezer Ft' : f(a) + ' Ft');
+  }
+  // Unit echo under the project / linked-company amounts.
+  function echoUnits() {
+    document.querySelectorAll('[data-echo]').forEach(function (x) { x.remove(); });
+    [['project_total_cost', 1e6], ['requested_aid_amount', 1e6], ['own_contribution', 1e6]].forEach(function (d) {
+      var n = num(E[d[0]]), el = $('e_' + d[0]); if (n === null || !el) return;
+      var p = document.createElement('p'); p.className = 'hint'; p.setAttribute('data-echo', '');
+      p.innerHTML = '= ' + esc(huf(n * d[1])) + (n >= 50000 ? ' — <b>biztosan millió forintban adta meg?</b>' : '');
+      el.closest('.field').appendChild(p);
+    });
+    (E.links || []).forEach(function (l, i) {
+      ['revenue', 'assets'].forEach(function (c) {
+        var n = num(l[c]), el = document.querySelector('[data-link="' + i + '"][data-c="' + c + '"]'); if (n === null || !el) return;
+        var p = document.createElement('p'); p.className = 'hint'; p.setAttribute('data-echo', ''); p.style.margin = '2px 0 0';
+        p.innerHTML = '= ' + esc(huf(n * 1000)) + (n >= 5e7 ? ' — <b>ezer forintban kell</b>' : '');
+        el.parentNode.appendChild(p);
+      });
+    });
+  }
   function computeAndMatch() {
+    echoUnits();
     if (!M) return;
     var base = Object.assign({}, profile, { company: profile.company || 'x' });
     var d = M.derive(Object.assign({}, base, { elig: EL.clean(E) }), TODAY);
     var TL = { micro: 'mikrovállalkozás', small: 'kisvállalkozás', mid: 'középvállalkozás', large: 'nagyvállalkozás (nem KKV)' };
-    var cf = $('calc-fin'), parts = [];
+    var cf = $('calc-fin'), parts = [], f0 = (E.fin && E.fin[0]) || {};
+    var rev = num(f0.net_revenue), bs = num(f0.total_assets), hc = num(f0.avg_stat_headcount);
+    if (hc === null) hc = num(E.current_headcount);
+    // Echo what we understood, so a value typed in forints instead of thousands is obvious.
+    var echo = [];
+    if (rev !== null) echo.push('árbevétel <b>' + huf(rev * 1000) + '</b>');
+    if (bs !== null) echo.push('mérlegfőösszeg <b>' + huf(bs * 1000) + '</b>');
+    if (echo.length) parts.push('Ahogy értjük: ' + echo.join(', ') + '.');
+    var big = Math.max(rev || 0, bs || 0);
+    if (big >= 5e7 && (hc === null || hc < 250)) parts.push('<b>Ellenőrizze a mértékegységet:</b> ez ' + huf(big * 1000) + ' lenne. Ha forintban írta be, ossza el 1000-rel (az összegek ezer forintban kellenek).');
     if (d._tier) parts.push('Cégméret az EU-s KKV-definíció szerint: <b>' + TL[d._tier] + '</b> (' + esc(d._tierBasis) + ').');
     if (typeof d._years === 'number') parts.push('Lezárt, teljes üzleti évek: <b>' + d._years + '</b>.');
     if (d._difficultyCalc) parts.push('<b>Figyelem:</b> a saját tőke a jegyzett tőke felénél kisebb — ez „nehéz helyzetű vállalkozást” jelent, amely a legtöbb támogatásból kizár.');

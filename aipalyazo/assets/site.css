@@ -486,3 +486,7 @@ select { max-width: 100%; }
 .site-foot .brand b { color: #7fd6a6; }
 .site-foot :focus-visible { outline-color: #ffffff; }
 .filters button { border-radius: 3px; }
+/* card fixes (2026-12): the date never wraps; a long label gives way first */
+.gbar-top > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gbar-top b.nw { white-space: nowrap; }
+.gc-side > div:empty { display: none; }
