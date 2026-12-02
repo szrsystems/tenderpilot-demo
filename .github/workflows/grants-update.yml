@@ -6,8 +6,17 @@ name: Daily grants monitor
 # palyazati-ertesito.hu from main on every push.
 on:
   schedule:
+    # GitHub sometimes drops scheduled runs at peak load (none ran on
+    # 1–2 Dec 2026), so there is a second, afternoon slot as a backup. A run
+    # that finds nothing new commits nothing, so two runs a day are harmless.
     - cron: '17 4 * * *'
+    - cron: '43 13 * * *'
   workflow_dispatch: {} # also runnable manually from the Actions tab
+
+# never two data runs at once (the second waits, then commits on top)
+concurrency:
+  group: grants-update
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -78,7 +87,7 @@ jobs:
           else
             CHANGES=$(node -e "try{const m=require('./aipalyazo/grants-meta.json');const c=m.changes||[];console.log(c.length?c.slice(0,5).map(x=>x.type+': '+(x.title||x.id).slice(0,60)).join('; '):'refresh')}catch(e){console.log('n/a')}")
             git commit -m "data: daily live grant feed ($(date -u +%Y-%m-%d)) — $CHANGES"
-            git push
+            git pull --rebase --quiet origin main && git push
           fi
 
       # Tell Bing/Yandex (IndexNow) which pages changed today; a manual run
