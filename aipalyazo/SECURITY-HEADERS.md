@@ -29,7 +29,7 @@ CSP meta in the affected HTML files and `scripts/build-pages.mjs`.
 
 ## Cloudflare (do this at domain launch)
 
-Dashboard → Rules → Transform Rules → Modify Response Header, for `aipalyazo.hu/*`:
+Dashboard → Rules → Transform Rules → Modify Response Header, for `palyazati-ertesito.hu/*`:
 
 | Header | Value |
 |---|---|
@@ -50,6 +50,6 @@ the same way the portal already does.
 
 ## Verify
 
-- `curl -sI https://aipalyazo.hu/aipalyazo/ | grep -iE 'x-frame|x-content|referrer|permissions|strict-transport|content-security'`
+- `curl -sI https://palyazati-ertesito.hu/ | grep -iE 'x-frame|x-content|referrer|permissions|strict-transport|content-security'`
 - DevTools → Console: CSP blocks show up as errors.
 - https://securityheaders.com, https://observatory.mozilla.org
