@@ -53,9 +53,9 @@ jobs:
       - uses: supabase/setup-cli@v1
         if: steps.tok.outputs.ok == 'true'
         with:
-          version: latest
+          version: 2.106.0  # pinned: CLI updates have changed deploy prompts before
       - name: Deploy
         if: steps.tok.outputs.ok == 'true'
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
-        run: supabase functions deploy --project-ref kacnvchwfwvpkkyhyupb
+        run: supabase functions deploy --project-ref kacnvchwfwvpkkyhyupb --yes
