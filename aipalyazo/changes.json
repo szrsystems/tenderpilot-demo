@@ -214,6 +214,13 @@
    "title": "Perform EU"
   }
  ],
+ "eu-CREA-CULT-2027-EUPPA": [
+  {
+   "date": "2026-12-03",
+   "type": "new",
+   "title": "European Union Prize for Performing Arts"
+  }
+ ],
  "eu-CREA-CULT-2027-LIT": [
   {
    "date": "2026-10-08",
@@ -228,11 +235,25 @@
    "title": "Audience Development and Film Education"
   }
  ],
+ "eu-CREA-MEDIA-2027-CINNET": [
+  {
+   "date": "2026-12-03",
+   "type": "new",
+   "title": "Networks of European Cinemas"
+  }
+ ],
  "eu-CREA-MEDIA-2027-CODEV": [
   {
    "date": "2026-10-08",
    "type": "new",
    "title": "European co-development"
+  }
+ ],
+ "eu-CREA-MEDIA-2027-DEVMINISLATE": [
+  {
+   "date": "2026-12-03",
+   "type": "new",
+   "title": "European mini-slate development"
   }
  ],
  "eu-CREA-MEDIA-2027-DEVSLATE": [
@@ -264,6 +285,13 @@
    "title": "European video games and immersive content"
   }
  ],
+ "eu-CREA-MEDIA-2027-FEST": [
+  {
+   "date": "2026-12-03",
+   "type": "new",
+   "title": "European Festivals"
+  }
+ ],
  "eu-CREA-MEDIA-2027-FILMDIST": [
   {
    "date": "2026-10-08",
@@ -290,6 +318,13 @@
    "date": "2026-10-08",
    "type": "new",
    "title": "Innovative tools and business models"
+  }
+ ],
+ "eu-CREA-MEDIA-2027-TRAINING": [
+  {
+   "date": "2026-12-03",
+   "type": "new",
+   "title": "Skills and Talent Development"
   }
  ],
  "eu-CREA-MEDIA-2027-TVONLINE-1": [
@@ -4739,6 +4774,14 @@
    "title": "Co-funded European partnership for Resilient Cultural Heritage — kaszkád (FSTP) nyílt felhívás"
   }
  ],
+ "eu-cs-48213468": [
+  {
+   "date": "2026-12-03",
+   "type": "deadline",
+   "from": "2026-12-02",
+   "to": "2027-06-02"
+  }
+ ],
  "eu-cs-48256791": [
   {
    "date": "2026-10-23",
@@ -4782,6 +4825,11 @@
    "type": "szabad-keret",
    "from": 215469119,
    "to": 165469119
+  },
+  {
+   "date": "2026-12-03",
+   "type": "removed",
+   "title": "KKV-k számára nyújtandó K+F+I szolgáltatások"
   }
  ],
  "pg-EFOP_PLUSZ-4.1.2-25": [
@@ -4833,6 +4881,12 @@
    "type": "szabad-keret",
    "from": 7465492583,
    "to": 7299600086
+  },
+  {
+   "date": "2026-12-03",
+   "type": "szabad-keret",
+   "from": 7299600086,
+   "to": 7164441945
   }
  ],
  "pg-KEHOP_PLUSZ-4.2.3-25": [
@@ -5000,6 +5054,10 @@
   },
   {
    "date": "2026-11-25",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-03",
    "type": "page"
   }
  ],
@@ -5336,6 +5394,10 @@
   },
   {
    "date": "2026-12-02",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-03",
    "type": "page"
   }
  ],
@@ -6755,6 +6817,10 @@
   {
    "date": "2026-12-02",
    "type": "page"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "page"
   }
  ],
  "v-mfb-agrar-forgoeszkoz-hitelprogram-2025": [
@@ -6943,6 +7009,13 @@
   {
    "date": "2026-11-26",
    "type": "page"
+  }
+ ],
+ "v-nostradamus-oc1": [
+  {
+   "date": "2026-12-03",
+   "type": "removed",
+   "title": "Digitális megoldások a fenntartható mezőgazdaságért"
   }
  ],
  "v-perform-europe-2026-2028": [

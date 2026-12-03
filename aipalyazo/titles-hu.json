@@ -906,5 +906,25 @@
  "eu-HORIZON-NEB-2027-01-REGEN-04": {
   "en": "Enabling environments for a sustainable and circular construction sector",
   "hu": "Fenntartható és körforgásos építőipari környezet"
+ },
+ "eu-CREA-CULT-2027-EUPPA": {
+  "en": "European Union Prize for Performing Arts",
+  "hu": "Európai Előadóművészeti Díj"
+ },
+ "eu-CREA-MEDIA-2027-FEST": {
+  "en": "European Festivals",
+  "hu": "Európai Fesztiválok"
+ },
+ "eu-CREA-MEDIA-2027-TRAINING": {
+  "en": "Skills and Talent Development",
+  "hu": "Készség- és tehetségfejlesztés"
+ },
+ "eu-CREA-MEDIA-2027-CINNET": {
+  "en": "Networks of European Cinemas",
+  "hu": "Európai mozik hálózata"
+ },
+ "eu-CREA-MEDIA-2027-DEVMINISLATE": {
+  "en": "European mini-slate development",
+  "hu": "Európai minisorozat-fejlesztés"
  }
 }

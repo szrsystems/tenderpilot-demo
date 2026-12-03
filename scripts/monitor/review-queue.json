@@ -1,94 +1,67 @@
 {
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-03",
  "items": [
   {
-   "kind": "deadline-changed",
-   "id": "v-horizon-eic-2026-accelerator-01",
-   "title": "EIC Accelerator 2026 – Open & Challenges (EIC Accelerator: mélytech startupok/KKV-k skálázása)",
-   "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
-   "outcome": "auto-fixed",
-   "detail": "oldal szerint: „04/11/2027”"
-  },
-  {
-   "kind": "recheck",
-   "id": "v-horizon-neb-2026-01-regen-01",
-   "title": "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings (Megfizethető hőkomfort-megoldások épületekben – NEB)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-regen-01",
-   "outcome": "closed",
-   "detail": "EU portál: nincs jövőbeli határidő"
-  },
-  {
-   "kind": "recheck",
-   "id": "v-horizon-cl5-2026-11-d3-05",
-   "title": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from sustainable regional value chains (IA) (Szilárd bioüzemanyag-ellátás és nagy hatásfokú kapcsolt energiatermelés demonstrációja)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-05",
-   "outcome": "closed",
-   "detail": "EU portál: nincs jövőbeli határidő"
-  },
-  {
-   "kind": "recheck",
-   "id": "v-horizon-cl5-2026-11-d3-14",
-   "title": "Improved system design for innovative PV applications (IA) (Innovatív napelemes alkalmazások rendszertervezése)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-14",
-   "outcome": "closed",
-   "detail": "EU portál: nincs jövőbeli határidő"
-  },
-  {
-   "kind": "recheck",
-   "id": "v-horizon-cl5-2026-11-d3-23",
-   "title": "Data sharing to support the training and development of AI foundation models in the energy sector (IA) (Adatmegosztás energetikai MI-alapmodellek fejlesztéséhez)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-23",
-   "outcome": "closed",
-   "detail": "EU portál: nincs jövőbeli határidő"
-  },
-  {
-   "kind": "recheck",
-   "id": "v-tff-5-1-5-2026-kth-start-kiegeszito",
-   "title": "Kiegészítő támogatás a KTH START beruházási vagy forgóeszköz kölcsönhöz („2=3 akció”)",
-   "url": "https://kth.hu/hirdetmenyek/2-3-akcio-a-kth-start-kolcsonokhoz",
-   "outcome": "changed-unverified",
-   "detail": "status not on page; no deadline and not rolling; amount quote not on page; status closed"
-  },
-  {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "professzionalis weboldal csak 69500 ft 10 munkanap alatt teljes felszereltseggel igeny szerint tobbnyelvu es webaruhazas kialakitassal 1",
-   "url": "https://pafi.hu/p/professzionalis-weboldal-csak-69500-ft-10-munkanap-alatt-teljes-felszereltseggel-igeny-szerint-tobbnyelvu-es-webaruhazas-kialakitassal-1",
+   "title": "termeszet vagyunk elte imago oko kulturalis labor muveszeti rezidenciaprogram",
+   "url": "https://pafi.hu/p/termeszet-vagyunk-elte-imago-oko-kulturalis-labor-muveszeti-rezidenciaprogram",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "nekem nyolc pokos rajzpalyazat ovodasoknak es altalanos iskolasoknak",
-   "url": "https://pafi.hu/p/nekem-nyolc-pokos-rajzpalyazat-ovodasoknak-es-altalanos-iskolasoknak",
+   "title": "european film sales agent crea media 2027 filmsales",
+   "url": "https://pafi.hu/p/european-film-sales-agent-crea-media-2027-filmsales",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "zminaresilience second call for co creation funding of international cooperation projects",
-   "url": "https://pafi.hu/p/zminaresilience-second-call-for-co-creation-funding-of-international-cooperation-projects",
+   "title": "anticipating the long term future of neighbourhoods in line with the new european bauhaus horizon neb 2027 01 business 03",
+   "url": "https://pafi.hu/p/anticipating-the-long-term-future-of-neighbourhoods-in-line-with-the-new-european-bauhaus-horizon-neb-2027-01-business-03",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "37 mediawave film es zenei fesztival",
-   "url": "https://pafi.hu/p/37-mediawave-film-es-zenei-fesztival",
+   "title": "enhancing physical protection of critical infrastructures horizon cl3 2027 01 infra 01",
+   "url": "https://pafi.hu/p/enhancing-physical-protection-of-critical-infrastructures-horizon-cl3-2027-01-infra-01",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "artemis projekt lettorszagi kepzes fiatal zeneszeknek",
-   "url": "https://pafi.hu/p/artemis-projekt-lettorszagi-kepzes-fiatal-zeneszeknek",
+   "title": "open topic on advanced protective gear optimized for cbrn e chemical biological radiological nuclear explosives environments and new generation of smart protective equipment for disaster responders horizon cl3 2027 01 drs 01",
+   "url": "https://pafi.hu/p/open-topic-on-advanced-protective-gear-optimized-for-cbrn-e-chemical-biological-radiological-nuclear-explosives-environments-and-new-generation-of-smart-protective-equipment-for-disaster-responders-horizon-cl3-2027-01-drs-01",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   },
   {
    "kind": "benchmark-new",
    "source": "pafi",
-   "title": "ertekteremto kozossegekert elismeres dij",
-   "url": "https://pafi.hu/p/ertekteremto-kozossegekert-elismeres-dij",
+   "title": "a vizualis muveszetek kollegiuma kepzomuveszet szakterulet nyilt palyazati felhivasa 1",
+   "url": "https://pafi.hu/p/a-vizualis-muveszetek-kollegiuma-kepzomuveszet-szakterulet-nyilt-palyazati-felhivasa-1",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "a vizualis muveszetek kollegiuma filmmuveszet szakterulet nyilt palyazati felhivasa",
+   "url": "https://pafi.hu/p/a-vizualis-muveszetek-kollegiuma-filmmuveszet-szakterulet-nyilt-palyazati-felhivasa",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "az eloado muveszetek kollegiuma tancmuveszet szakterulet nyilt palyazati felhivasa tancmuveszeti sajtotermekek tamogatasa",
+   "url": "https://pafi.hu/p/az-eloado-muveszetek-kollegiuma-tancmuveszet-szakterulet-nyilt-palyazati-felhivasa-tancmuveszeti-sajtotermekek-tamogatasa",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "az anyanyelvi kultura kollegiuma nyilt palyazati felhivasa",
+   "url": "https://pafi.hu/p/az-anyanyelvi-kultura-kollegiuma-nyilt-palyazati-felhivasa",
    "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
   }
  ]
