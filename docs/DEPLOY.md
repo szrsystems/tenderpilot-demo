@@ -32,19 +32,13 @@ from the repo root, so `supabase/config.toml` is picked up. Never pass
 ## Database migrations
 
 New migration = new file in `supabase/migrations/`, tested by
-`scripts/test-migrations.mjs` (CI runs it). Apply it in the Supabase SQL Editor,
-then record it:
+`scripts/test-migrations.mjs` (CI runs it). Apply it with `supabase db push --linked`
+(after `supabase link --project-ref kacnvchwfwvpkkyhyupb`), or in the SQL Editor followed by
+`supabase migration repair --status applied <version> --linked`.
 
-    supabase migration repair --status applied <version> --project-ref kacnvchwfwvpkkyhyupb
-
-Migration history: until 2026-12 the live database recorded only 2 of the
-repo's migrations (older ones were run in the SQL Editor). `supabase db push`
-must not be used until the history is repaired once (all repo versions marked
-as applied, the two dashboard-only entries marked reverted):
-
-    supabase migration repair --status reverted 20261123115410 20261125155403 --project-ref kacnvchwfwvpkkyhyupb
-    supabase migration repair --status applied $(ls supabase/migrations | sed 's/_.*//' | tr '\n' ' ') --project-ref kacnvchwfwvpkkyhyupb
-    supabase migration list --project-ref kacnvchwfwvpkkyhyupb   # local and remote columns must match
+Migration history was repaired on 2026-12-03 (all repo versions marked applied after
+checking their changes in the live database). `supabase db push --linked` is safe to use:
+run `supabase db push --dry-run --linked` first and apply only what it lists.
 
 ## Scheduled jobs (GitHub Actions, default branch `main`)
 
