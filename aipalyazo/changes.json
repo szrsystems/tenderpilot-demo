@@ -5551,6 +5551,10 @@
   {
    "date": "2026-11-18",
    "type": "page"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "page"
   }
  ],
  "v-eurohpc-aif-playground-fastlane": [
@@ -5568,6 +5572,10 @@
   },
   {
    "date": "2026-11-18",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-04",
    "type": "page"
   }
  ],
@@ -5587,6 +5595,10 @@
   },
   {
    "date": "2026-10-24",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-04",
    "type": "page"
   }
  ],
@@ -6433,6 +6445,10 @@
    "date": "2026-11-18",
    "type": "removed",
    "title": "Quantum-Testing Infrastructure (Kvantumtechnológiai tesztinfrastruktúra – KKV-k és startupok validálása)"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "page"
   }
  ],
  "v-horizon-miss-2027-03-ocean-04": [
@@ -6594,6 +6610,10 @@
   {
    "date": "2026-11-27",
    "type": "page"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "page"
   }
  ],
  "v-kap-rd01a-rd01c-rd01d-rd01e-rd02-rd04a-rd04b-rd12-1-25": [
@@ -6661,6 +6681,10 @@
   },
   {
    "date": "2026-12-02",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-04",
    "type": "page"
   }
  ],
@@ -6820,6 +6844,10 @@
   },
   {
    "date": "2026-12-03",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-04",
    "type": "page"
   }
  ],
@@ -7091,6 +7119,10 @@
   },
   {
    "date": "2026-12-02",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-04",
    "type": "page"
   }
  ],

@@ -1,62 +1,5 @@
 [
  {
-  "id": "pg-GINOP_PLUSZ-2.5.2-26",
-  "code": "GINOP_PLUSZ-2.5.2-26",
-  "title": "Technológiaspecifikus Kockázati Tőkeprogram",
-  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
-  "cat": "Kutatás-fejlesztés",
-  "type": "equity",
-  "amount": "200 M – 2 Mrd Ft tőkebefektetés",
-  "keret": 55119302720,
-  "deadline": "2029-12-31",
-  "days": 0,
-  "score": 0,
-  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=GINOP_PLUSZ&code=GINOP_PLUSZ-2.5.2-26",
-  "source": "palyazat.gov.hu",
-  "status": "Aktív",
-  "requested": 0,
-  "remaining": 55119302720,
-  "regions": [
-   "Pest",
-   "Közép-Dunántúl",
-   "Nyugat-Dunántúl",
-   "Dél-Dunántúl",
-   "Észak-Magyarország",
-   "Észak-Alföld",
-   "Dél-Alföld"
-  ],
-  "sizeClasses": [
-   "középvállalkozás",
-   "Mikrovállalkozás",
-   "kisvállalkozás",
-   "vállalkozás"
-  ],
-  "modified": "2026-12-03T03:55:37.787Z",
-  "live": true,
-  "scope": "hazai",
-  "note": "Kockázati tőke deep-tech, hardveres innovációs KKV-knak; alapkezelőn keresztül.",
-  "verifiedAt": "2026-09-24",
-  "confidence": "medium",
-  "requires": {
-   "deeptech": true,
-   "rnd_project": true
-  },
-  "requiresEvidence": {
-   "deeptech": "deep-tech, hardveres innovációs KKV-knak",
-   "rnd_project": "deep-tech, hardveres innovációs KKV-knak"
-  },
-  "sources": [
-   "https://www.bkmkik.hu/en/palyazatok/aktualis-palyazatok/8056-technologiaspecifikus-kockazati-tokeprogram",
-   "https://www.portfolio.hu/unios-forrasok/20210526/onallo-regio-lett-pest-megye-es-ezert-felrobban-az-elerheto-eu-tamogatasok-osszege-484996"
-  ],
-  "factors": {
-   "size": 92,
-   "industry": 85,
-   "location": 78,
-   "preference": 85
-  }
- },
- {
   "id": "pg-GINOP_PLUSZ-2.5.1-25",
   "code": "GINOP_PLUSZ-2.5.1-25",
   "title": "Korai fázisú kutatás-fejlesztési kockázati tőkeprogram",
@@ -79,7 +22,7 @@
    "Mikrovállalkozás",
    "kisvállalkozás"
   ],
-  "modified": "2026-12-03T03:55:37.376Z",
+  "modified": "2026-12-04T05:19:44.113Z",
   "live": true,
   "scope": "hazai",
   "note": "Kockázati tőke a Hiventures-en keresztül korai fázisú, innovatív vállalkozásoknak; nem vissza nem térítendő támogatás.",
@@ -133,7 +76,7 @@
    "Mikrovállalkozás",
    "kisvállalkozás"
   ],
-  "modified": "2026-12-03T03:55:37.054Z",
+  "modified": "2026-12-04T05:19:42.430Z",
   "live": true,
   "scope": "hazai",
   "note": "Kockázati tőke digitális (IKT) startupoknak kiválasztott alapkezelőkön keresztül; Budapest és Pest nem.",
@@ -148,6 +91,63 @@
   "sources": [
    "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=DIMOP_PLUSZ&code=DIMOP_PLUSZ-5.1.4-26",
    "https://www.palyazas.hu/palyazatok/dimop-plusz-5-1-4-26"
+  ],
+  "factors": {
+   "size": 92,
+   "industry": 85,
+   "location": 78,
+   "preference": 85
+  }
+ },
+ {
+  "id": "pg-GINOP_PLUSZ-2.5.2-26",
+  "code": "GINOP_PLUSZ-2.5.2-26",
+  "title": "Technológiaspecifikus Kockázati Tőkeprogram",
+  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
+  "cat": "Kutatás-fejlesztés",
+  "type": "equity",
+  "amount": "200 M – 2 Mrd Ft tőkebefektetés",
+  "keret": 55119302720,
+  "deadline": "2029-12-31",
+  "days": 0,
+  "score": 0,
+  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=GINOP_PLUSZ&code=GINOP_PLUSZ-2.5.2-26",
+  "source": "palyazat.gov.hu",
+  "status": "Aktív",
+  "requested": 0,
+  "remaining": 55119302720,
+  "regions": [
+   "Pest",
+   "Közép-Dunántúl",
+   "Nyugat-Dunántúl",
+   "Dél-Dunántúl",
+   "Észak-Magyarország",
+   "Észak-Alföld",
+   "Dél-Alföld"
+  ],
+  "sizeClasses": [
+   "középvállalkozás",
+   "Mikrovállalkozás",
+   "kisvállalkozás",
+   "vállalkozás"
+  ],
+  "modified": "2026-12-04T05:19:43.501Z",
+  "live": true,
+  "scope": "hazai",
+  "note": "Kockázati tőke deep-tech, hardveres innovációs KKV-knak; alapkezelőn keresztül.",
+  "verifiedAt": "2026-09-24",
+  "confidence": "medium",
+  "requires": {
+   "deeptech": true,
+   "rnd_project": true
+  },
+  "requiresEvidence": {
+   "deeptech": "deep-tech, hardveres innovációs KKV-knak",
+   "rnd_project": "deep-tech, hardveres innovációs KKV-knak"
+  },
+  "sources": [
+   "https://www.bkmkik.hu/en/palyazatok/aktualis-palyazatok/8056-technologiaspecifikus-kockazati-tokeprogram",
+   "https://www.portfolio.hu/unios-forrasok/20210526/onallo-regio-lett-pest-megye-es-ezert-felrobban-az-elerheto-eu-tamogatasok-osszege-484996"
   ],
   "factors": {
    "size": 92,
@@ -182,7 +182,7 @@
    "vállalkozás"
   ],
   "rate": "75% támogatási intenzitás",
-  "modified": "2026-12-03T03:55:34.611Z",
+  "modified": "2026-12-04T05:19:41.362Z",
   "live": true,
   "scope": "hazai",
   "needsReview": true,
@@ -221,7 +221,7 @@
    "kisvállalkozás"
   ],
   "rate": "0% kamat, max. 50% vissza nem térítendő",
-  "modified": "2026-12-03T03:55:36.455Z",
+  "modified": "2026-12-04T05:19:42.108Z",
   "live": true,
   "scope": "hazai",
   "counties": [
@@ -283,7 +283,7 @@
    "vállalkozás"
   ],
   "rate": "60% támogatási intenzitás",
-  "modified": "2026-12-03T03:55:37.819Z",
+  "modified": "2026-12-04T05:19:43.208Z",
   "live": true,
   "scope": "hazai",
   "note": "Akvakultúra-vállalkozások beruházásai.",
@@ -333,7 +333,7 @@
    "vállalkozás"
   ],
   "rate": "50% támogatási intenzitás",
-  "modified": "2026-12-03T03:55:36.127Z",
+  "modified": "2026-12-04T05:19:43.547Z",
   "live": true,
   "scope": "hazai",
   "note": "Működő halfeldolgozó üzemmel rendelkező mikro-, kis- és középvállalkozások.",
@@ -357,116 +357,6 @@
    "preference": 85
   },
   "budgetExhausted": true
- },
- {
-  "id": "pg-GINOP_PLUSZ-1.4.5-25",
-  "code": "GINOP_PLUSZ-1.4.5-25",
-  "title": "Ganz Ábrahám Európai Uniós Vállalati Hitelprogram - Nemzeti Bajnokok",
-  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
-  "cat": "KKV fejlesztés",
-  "type": "loan+grant",
-  "amount": "150 M – 1 Mrd Ft (max. 45% vissza nem térítendő)",
-  "keret": 155610000000,
-  "deadline": "2026-12-31",
-  "days": 0,
-  "score": 0,
-  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=GINOP_PLUSZ&code=GINOP_PLUSZ-1.4.5-25",
-  "source": "palyazat.gov.hu",
-  "status": "Aktív",
-  "requested": 0,
-  "remaining": 155610000000,
-  "regions": [
-   "Pest",
-   "Közép-Dunántúl",
-   "Nyugat-Dunántúl",
-   "Dél-Dunántúl",
-   "Észak-Magyarország",
-   "Észak-Alföld",
-   "Dél-Alföld"
-  ],
-  "sizeClasses": [
-   "középvállalkozás",
-   "egyéb vállalkozás",
-   "Mikrovállalkozás",
-   "kisvállalkozás",
-   "mikrovállalkozás természetes személy",
-   "vállalkozás"
-  ],
-  "rate": "0% fix kamat",
-  "modified": "2026-12-03T03:55:37.689Z",
-  "live": true,
-  "scope": "hazai",
-  "note": "MGFÜ-regisztráció, min. 5 fő, 3 lezárt év és 100 M Ft árbevétel szükséges.",
-  "verifiedAt": "2026-09-24",
-  "confidence": "high",
-  "requires": {
-   "employer": true,
-   "min_revenue_huf": 100000000,
-   "bank_loan": true
-  },
-  "requiresEvidence": {
-   "employer": "MGFÜ-regisztráció, min. 5 fő, 3 lezárt év és 100 M Ft árbevétel szükséges.",
-   "min_revenue_huf": "MGFÜ-regisztráció, min. 5 fő, 3 lezárt év és 100 M Ft árbevétel szükséges.",
-   "bank_loan": "Egyműveletes kombinált hitelprogram: a kérelmet az MFB Pontokon (bankfiókokban) kell benyújtani."
-  },
-  "sources": [
-   "https://pulzuspalyazatiras.hu/osszes-palyazat/326-nemzeti-bajnok-hitelprogram",
-   "https://mgfu.hu/hu/article/1314",
-   "https://www.mfb.hu/vallalkozasok/mukodo/kombinalt_termekek/ginop-plusz--145-25-nemzeti-bajnokok-t251-masolat-t251-p252"
-  ],
-  "factors": {
-   "size": 92,
-   "industry": 85,
-   "location": 78,
-   "preference": 85
-  }
- },
- {
-  "id": "pg-DIMOP_PLUSZ-1.2.3/B-24",
-  "code": "DIMOP_PLUSZ-1.2.3/B-24",
-  "title": "Kis- és középvállalkozások digitalizációjának támogatása hitelprogram keretében",
-  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
-  "cat": "Digitális átalakulás",
-  "type": "loan",
-  "amount": "20–200 M Ft",
-  "keret": 6950000000,
-  "deadline": "2027-06-30",
-  "days": 0,
-  "score": 0,
-  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=DIMOP_PLUSZ&code=DIMOP_PLUSZ-1.2.3%2FB-24",
-  "source": "palyazat.gov.hu",
-  "status": "Aktív",
-  "requested": 0,
-  "remaining": 6950000000,
-  "regions": [],
-  "sizeClasses": [
-   "középvállalkozás",
-   "kisvállalkozás"
-  ],
-  "rate": "0% fix kamat",
-  "modified": "2026-12-03T03:55:41.690Z",
-  "live": true,
-  "scope": "hazai",
-  "note": "Kis- és középvállalkozásoknak (mikro nem); min. 2 lezárt üzleti év, kettős könyvvitel.",
-  "verifiedAt": "2026-09-24",
-  "confidence": "high",
-  "requires": {
-   "bank_loan": true
-  },
-  "requiresEvidence": {
-   "bank_loan": "A hitelprogram az MFB Pontokon (kereskedelmi bankfiókokban) igényelhető."
-  },
-  "sources": [
-   "https://mfb.hu/vallalkozasok/mukodo/hitel/dimop-plusz--123b-24-kis--es-kozepvallalkozasok-digitalizaciojanak-tamogatasa-hitelprogram-t227-p227",
-   "https://palyaz.hu/kkv-k-digitalizaciojanak-tamogatasa-hitelprogram-dimop-b/",
-   "https://palyazatfigyelo.com/mikro--kis-es-kozepvallalkozasok-digitalizaciojanak-tamogatasa-hitelprogram-kereteben--dimop-plusz-1-2-3-b-24"
-  ],
-  "factors": {
-   "size": 82,
-   "industry": 85,
-   "location": 95,
-   "preference": 85
-  }
  },
  {
   "id": "pg-GINOP_PLUSZ-1.4.4-24",
@@ -496,7 +386,7 @@
    "vállalkozás"
   ],
   "rate": "0% fix kamat",
-  "modified": "2026-12-03T03:55:41.126Z",
+  "modified": "2026-12-04T05:19:48.481Z",
   "live": true,
   "scope": "hazai",
   "note": "A beruházás helyszíne csak Budapest lehet; induló vállalkozásnak max. 25 M Ft.",
@@ -544,7 +434,7 @@
    "mikrovállalkozás természetes személy"
   ],
   "rate": "0% fix kamat",
-  "modified": "2026-12-03T03:55:41.566Z",
+  "modified": "2026-12-04T05:19:48.578Z",
   "live": true,
   "scope": "hazai",
   "note": "Mikro-, kis- és középvállalkozások digitalizációja; MFB Pontokon igényelhető.",
@@ -604,7 +494,7 @@
    "vállalkozás"
   ],
   "rate": "0% fix kamat",
-  "modified": "2026-12-03T03:55:40.283Z",
+  "modified": "2026-12-04T05:19:48.248Z",
   "live": true,
   "scope": "hazai",
   "note": "Csak az „A” beruházási konstrukció nyitott; a „B” forgóeszköz-konstrukciót 2026-01-15-én felfüggesztették.",
@@ -625,6 +515,116 @@
    "size": 92,
    "industry": 85,
    "location": 78,
+   "preference": 85
+  }
+ },
+ {
+  "id": "pg-GINOP_PLUSZ-1.4.5-25",
+  "code": "GINOP_PLUSZ-1.4.5-25",
+  "title": "Ganz Ábrahám Európai Uniós Vállalati Hitelprogram - Nemzeti Bajnokok",
+  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
+  "cat": "KKV fejlesztés",
+  "type": "loan+grant",
+  "amount": "150 M – 1 Mrd Ft (max. 45% vissza nem térítendő)",
+  "keret": 155610000000,
+  "deadline": "2026-12-31",
+  "days": 0,
+  "score": 0,
+  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=GINOP_PLUSZ&code=GINOP_PLUSZ-1.4.5-25",
+  "source": "palyazat.gov.hu",
+  "status": "Aktív",
+  "requested": 0,
+  "remaining": 155610000000,
+  "regions": [
+   "Pest",
+   "Közép-Dunántúl",
+   "Nyugat-Dunántúl",
+   "Dél-Dunántúl",
+   "Észak-Magyarország",
+   "Észak-Alföld",
+   "Dél-Alföld"
+  ],
+  "sizeClasses": [
+   "középvállalkozás",
+   "egyéb vállalkozás",
+   "Mikrovállalkozás",
+   "kisvállalkozás",
+   "mikrovállalkozás természetes személy",
+   "vállalkozás"
+  ],
+  "rate": "0% fix kamat",
+  "modified": "2026-12-04T05:19:43.069Z",
+  "live": true,
+  "scope": "hazai",
+  "note": "MGFÜ-regisztráció, min. 5 fő, 3 lezárt év és 100 M Ft árbevétel szükséges.",
+  "verifiedAt": "2026-09-24",
+  "confidence": "high",
+  "requires": {
+   "employer": true,
+   "min_revenue_huf": 100000000,
+   "bank_loan": true
+  },
+  "requiresEvidence": {
+   "employer": "MGFÜ-regisztráció, min. 5 fő, 3 lezárt év és 100 M Ft árbevétel szükséges.",
+   "min_revenue_huf": "MGFÜ-regisztráció, min. 5 fő, 3 lezárt év és 100 M Ft árbevétel szükséges.",
+   "bank_loan": "Egyműveletes kombinált hitelprogram: a kérelmet az MFB Pontokon (bankfiókokban) kell benyújtani."
+  },
+  "sources": [
+   "https://pulzuspalyazatiras.hu/osszes-palyazat/326-nemzeti-bajnok-hitelprogram",
+   "https://mgfu.hu/hu/article/1314",
+   "https://www.mfb.hu/vallalkozasok/mukodo/kombinalt_termekek/ginop-plusz--145-25-nemzeti-bajnokok-t251-masolat-t251-p252"
+  ],
+  "factors": {
+   "size": 92,
+   "industry": 85,
+   "location": 78,
+   "preference": 85
+  }
+ },
+ {
+  "id": "pg-DIMOP_PLUSZ-1.2.3/B-24",
+  "code": "DIMOP_PLUSZ-1.2.3/B-24",
+  "title": "Kis- és középvállalkozások digitalizációjának támogatása hitelprogram keretében",
+  "issuer": "Széchenyi Terv Plusz / palyazat.gov.hu",
+  "cat": "Digitális átalakulás",
+  "type": "loan",
+  "amount": "20–200 M Ft",
+  "keret": 6950000000,
+  "deadline": "2027-06-30",
+  "days": 0,
+  "score": 0,
+  "url": "https://www.palyazat.gov.hu/palyazatok/redirect?program=szechenyi-terv-plusz&op=DIMOP_PLUSZ&code=DIMOP_PLUSZ-1.2.3%2FB-24",
+  "source": "palyazat.gov.hu",
+  "status": "Aktív",
+  "requested": 0,
+  "remaining": 6950000000,
+  "regions": [],
+  "sizeClasses": [
+   "középvállalkozás",
+   "kisvállalkozás"
+  ],
+  "rate": "0% fix kamat",
+  "modified": "2026-12-04T05:19:47.150Z",
+  "live": true,
+  "scope": "hazai",
+  "note": "Kis- és középvállalkozásoknak (mikro nem); min. 2 lezárt üzleti év, kettős könyvvitel.",
+  "verifiedAt": "2026-09-24",
+  "confidence": "high",
+  "requires": {
+   "bank_loan": true
+  },
+  "requiresEvidence": {
+   "bank_loan": "A hitelprogram az MFB Pontokon (kereskedelmi bankfiókokban) igényelhető."
+  },
+  "sources": [
+   "https://mfb.hu/vallalkozasok/mukodo/hitel/dimop-plusz--123b-24-kis--es-kozepvallalkozasok-digitalizaciojanak-tamogatasa-hitelprogram-t227-p227",
+   "https://palyaz.hu/kkv-k-digitalizaciojanak-tamogatasa-hitelprogram-dimop-b/",
+   "https://palyazatfigyelo.com/mikro--kis-es-kozepvallalkozasok-digitalizaciojanak-tamogatasa-hitelprogram-kereteben--dimop-plusz-1-2-3-b-24"
+  ],
+  "factors": {
+   "size": 82,
+   "industry": 85,
+   "location": 95,
    "preference": 85
   }
  },
@@ -652,7 +652,7 @@
    "kisvállalkozás"
   ],
   "rate": "85% támogatási intenzitás",
-  "modified": "2026-12-03T03:55:37.167Z",
+  "modified": "2026-12-04T05:19:42.784Z",
   "live": true,
   "scope": "hazai",
   "note": "Csak minősített klasztermenedzsment szervezetek pályázhatnak (GINOP Plusz-1.1.5-24 minősítéssel).",
@@ -709,7 +709,7 @@
    "kisvállalkozás"
   ],
   "rate": "0% fix kamat",
-  "modified": "2026-12-03T03:55:36.158Z",
+  "modified": "2026-12-04T05:19:43.958Z",
   "live": true,
   "scope": "hazai",
   "note": "Legalább 30% primerenergia-megtakarítás szükséges; MFB Pontokon igényelhető.",
@@ -758,7 +758,7 @@
    "kisvállalkozás"
   ],
   "rate": "70% támogatási intenzitás",
-  "modified": "2026-12-03T03:55:40.311Z",
+  "modified": "2026-12-04T05:19:48.271Z",
   "live": true,
   "scope": "hazai",
   "needsReview": true,
@@ -795,7 +795,7 @@
    "kisvállalkozás"
   ],
   "rate": "100% támogatási intenzitás",
-  "modified": "2026-12-03T03:55:36.419Z",
+  "modified": "2026-12-04T05:19:43.930Z",
   "live": true,
   "scope": "hazai",
   "note": "Halgazdálkodási joggal rendelkezők pályázhatnak (szűk kör).",
@@ -983,7 +983,7 @@
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik.",
    "min_closed_years": "rendelkezik egy – 150 millió Ft felett két* – teljes lezárt éves működési múlttal"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1031,7 +1031,7 @@
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik.",
    "min_closed_years": "rendelkezik egy – 150 millió Ft feletti hitelösszeg igénylése esetén két – teljes lezárt éves működési múlttal."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1081,7 +1081,7 @@
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik.",
    "min_closed_years": "rendelkezik egy – 150 millió Ft felett két* – teljes lezárt éves működési múlttal"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1129,7 +1129,7 @@
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik.",
    "min_closed_years": "rendelkezik legalább egy teljes lezárt éves működési múlttal"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1173,7 +1173,7 @@
   "requiresEvidence": {
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1220,7 +1220,7 @@
    "bank_loan": "Széchenyi Kártya Program: a lízinget a KAVOSZ ügyintézőnél, a partner lízingtársaságon keresztül lehet igényelni.",
    "min_closed_years": "rendelkezik legalább egy teljes lezárt éves működési múlttal"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1265,7 +1265,7 @@
   "requiresEvidence": {
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1306,15 +1306,13 @@
   "scope": "hazai",
   "requires": {
    "tourism_ntak": true,
-   "min_closed_years": 2,
-   "positive_equity": true
+   "min_closed_years": 2
   },
   "requiresEvidence": {
    "tourism_ntak": "NTAK-regisztrált turisztikai vállalkozások és egyéni vállalkozók beruházásai max. 5 éves futamidővel, fedezet nélkül.",
-   "min_closed_years": "2025 tavaszán indított vállalkozás igényelhet KTH START Kölcsönt? Nem, kétéven belül alapított vállalkozás nem igényelhet KTH START Kölcsönt.",
-   "positive_equity": "Csak nyereségesen működő vállalkozások jogosultak hitel igénylésére?"
+   "min_closed_years": "kétéven belül alapított vállalkozás nem igényelhet KTH START Kölcsönt."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1355,15 +1353,13 @@
   "scope": "hazai",
   "requires": {
    "tourism_ntak": true,
-   "min_closed_years": 2,
-   "positive_equity": true
+   "min_closed_years": 2
   },
   "requiresEvidence": {
    "tourism_ntak": "NTAK-regisztrált turisztikai vállalkozások és egyéni vállalkozók forgóeszköz-finanszírozása max. 3 éves futamidővel, fedezet nélkül.",
-   "min_closed_years": "2025 tavaszán indított vállalkozás igényelhet KTH START Kölcsönt? Nem, kétéven belül alapított vállalkozás nem igényelhet KTH START Kölcsönt.",
-   "positive_equity": "Csak nyereségesen működő vállalkozások jogosultak hitel igénylésére?"
+   "min_closed_years": "kétéven belül alapított vállalkozás nem igényelhet KTH START Kölcsönt."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1404,7 +1400,7 @@
   "verifiedAt": "2026-09-24",
   "confidence": "high",
   "scope": "hazai",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1589,7 +1585,7 @@
    "farmer": "Elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat; 3. szakasz 2026.11.05–12.16.",
    "applicant_only": "Elismert termelői csoport vagy elismert termelői integrációs szervezet pályázhat."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1631,7 +1627,7 @@
   "verifiedAt": "2026-09-24",
   "confidence": "high",
   "scope": "hazai",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1682,10 +1678,10 @@
    "bank_loan": "Széchenyi Kártya Program: az igénylés a KAVOSZ ügyintézőnél, a partnerbank hiteleként történik.",
    "min_closed_years": "rendelkezik legalább egy (25 millió forint felett két) lezárt teljes naptári évre vonatkozó működési múlttal, ill."
   },
-  "lastChecked": "2026-12-03",
   "live": false,
   "days": 0,
   "score": 0,
+  "stale": true,
   "factors": {
    "size": 92,
    "industry": 85,
@@ -1727,7 +1723,7 @@
    "deeptech": "EIC Accelerator: mélytech startupok/KKV-k skálázása",
    "rnd_project": "EIC Accelerator: innovációs projekt (TRL 5/6 → 9) és skálázás támogatása."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1771,7 +1767,7 @@
    "consortium": "Kis konzorcium (spin-off, startup, KKV)",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1815,7 +1811,7 @@
    "consortium": "Konzorciumos IA",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1859,7 +1855,7 @@
    "consortium": "Konzorcium pályázik, de a keret nagy része kaszkádban megy KKV-k vagy KKV-vezette kis csapatok felé.",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1903,7 +1899,7 @@
    "consortium": "Nagy konzorciumos IA",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1947,7 +1943,7 @@
    "consortium": "Konzorcium szükséges",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -1991,7 +1987,7 @@
    "consortium": "Multi-actor konzorcium",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2035,7 +2031,7 @@
    "consortium": "Konzorcium",
    "rnd_project": "Horizon Europe: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2127,7 +2123,7 @@
   "altUrls": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
   ],
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2170,7 +2166,7 @@
   "requiresEvidence": {
    "consortium": "SME Support Action konzorciumoknak (KKV-knál 75% intenzitás)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2210,7 +2206,7 @@
   "altUrls": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400841"
   ],
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2247,7 +2243,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2284,10 +2280,10 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
-  "stale": true,
   "factors": {
    "size": 75,
    "industry": 85,
@@ -2328,7 +2324,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2372,7 +2368,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2416,7 +2412,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2460,7 +2456,7 @@
    "consortium": "Kis nemzetközi konzorcium (max. 6 résztvevő",
    "rnd_project": "Horizon Europe – Cluster 4: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2504,7 +2500,7 @@
    "consortium": "Kis nemzetközi konzorcium (max. 6 résztvevő",
    "rnd_project": "Horizon Europe – Cluster 4: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2548,7 +2544,7 @@
    "consortium": "nemzetközi konzorcium (min. 3 ország), feldolgozóipari vállalatok vezetésével",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2592,7 +2588,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2636,7 +2632,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2680,7 +2676,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 4: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2724,7 +2720,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 4 (Space): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2768,7 +2764,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 4 (Space): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2812,7 +2808,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2856,7 +2852,7 @@
    "consortium": "Nagy ipari konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2900,7 +2896,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2944,7 +2940,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -2988,7 +2984,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3032,7 +3028,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3076,7 +3072,7 @@
    "consortium": "Nagy ipari konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3120,7 +3116,7 @@
    "consortium": "Nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3164,7 +3160,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3208,7 +3204,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3252,7 +3248,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3296,7 +3292,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3340,7 +3336,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3384,7 +3380,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 5: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3428,7 +3424,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3472,7 +3468,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3516,7 +3512,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3560,7 +3556,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3604,7 +3600,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3648,7 +3644,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3692,7 +3688,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3736,7 +3732,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3780,7 +3776,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 6: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3825,7 +3821,7 @@
    "consortium": "nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 1 (Health): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3870,7 +3866,7 @@
    "consortium": "Nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 1 (Health): kutatási-innovációs projekt (RIA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3915,7 +3911,7 @@
    "consortium": "Nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 1 (Health): kutatási-innovációs projekt (RIA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -3960,7 +3956,7 @@
    "consortium": "Nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Cluster 1 (Health): kutatási-innovációs projekt (RIA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4004,7 +4000,7 @@
    "consortium": "Nemzetközi konzorcium",
    "rnd_project": "Horizon Europe – Cluster 3: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4048,7 +4044,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 3: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4092,7 +4088,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 3: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4136,7 +4132,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Cluster 3: kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4180,7 +4176,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Missions (Cities): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4224,7 +4220,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Missions (Cities): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4268,7 +4264,7 @@
    "consortium": "nemzetközi konzorcium (min. 3 ország)",
    "rnd_project": "Horizon Europe – Missions (Soil): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4312,7 +4308,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Missions (Climate/Cities): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4356,7 +4352,7 @@
    "consortium": "Nemzetközi konzorcium szükséges (min. 3 ország, legalább 1 EU-tagállamból)",
    "rnd_project": "Horizon Europe – Missions (Ocean & Waters): kutatási-innovációs projekt (IA)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4398,7 +4394,7 @@
   "requiresEvidence": {
    "deeptech": "EIC Pre-accelerator: mélytech (deep-tech) startupok/KKV-k felkészítése az EIC Acceleratorra felzárkózó országokban."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4442,7 +4438,7 @@
    "consortium": "vállalkozások partnerként részt vehetnek.",
    "rnd_project": "Horizon Europe – Widening: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4484,7 +4480,7 @@
   "requiresEvidence": {
    "consortium": "EU/EGT-ben bejegyzett jogi személyek (konzorcium)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4526,7 +4522,7 @@
   "requiresEvidence": {
    "consortium": "EU/EGT-ben bejegyzett jogi személyek (konzorcium)"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4564,7 +4560,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4601,7 +4597,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4645,7 +4641,7 @@
    "consortium": "Legalább 2 független szervezet 2 különböző EU/HE-társult országból",
    "rnd_project": "EIT Urban Mobility: nemzetközi K+F+I projekt"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4683,7 +4679,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4719,7 +4715,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -4756,7 +4752,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "requires": {
    "de_minimis": true
   },
@@ -4844,7 +4840,7 @@
   "confidence": "high",
   "scope": "eu",
   "singleApplicant": true,
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5145,7 +5141,7 @@
    "rnd_project": "Az EUREKA programban való magyar részvétel támogatása: jóváhagyott nemzetközi K+F projekt magyar partnerének.",
    "min_closed_years": "a kiírás szerinti vállalkozások, nonprofit gazdasági társaságok és egyéb gazdasági szervezetek, amelyek rendelkeznek legalább 1 lezárt teljes üzleti évvel és k…"
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5193,7 +5189,7 @@
    "consortium": "Olyan magyar szervezetek (a nem kutató vállalatokat is beleértve) pályázhatnak, amelyek egy európai partnerség közös nemzetközi felhívásán támogatásra javasolt…",
    "rnd_project": "Horizont Európa európai partnerségek közös nemzetközi (K+F+I) felhívásaiban támogatásra javasolt konzorcium tagjai."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5240,7 +5236,7 @@
   "requiresEvidence": {
    "farmer": "A Kedvezményezetti Nyilvántartási Rendszerben (KNYR) regisztrált mezőgazdasági termelők fagykárt szenvedett ültetvényei cseréjére."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5287,7 +5283,7 @@
   "requiresEvidence": {
    "forestry": "Jóváhagyott erdőtervvel rendelkező, az Evt. szerint nyilvántartott, KNYR-ben regisztrált erdőgazdálkodók."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5435,10 +5431,10 @@
    "tourism_ntak": "Turisztikai vállalkozások, egyéni vállalkozók, adószámos magánszemélyek, akik a Nemzeti Turisztikai Adatszolgáltató Központban (NTAK) regisztrációval rendelkez…",
    "applicant_only": "feltétel, hogy a KTH 1–2 M Ft közötti Start Kölcsönt ítéljen meg"
   },
-  "lastChecked": "2026-12-03",
   "live": false,
   "days": 0,
   "score": 0,
+  "stale": true,
   "factors": {
    "size": 92,
    "industry": 85,
@@ -5476,7 +5472,7 @@
   "verifiedAt": "2026-10-09",
   "confidence": "medium",
   "scope": "hazai",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5517,7 +5513,7 @@
   "verifiedAt": "2026-10-09",
   "confidence": "medium",
   "scope": "hazai",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -5570,7 +5566,7 @@
    "legal_forms": "Kedvezményezett: mezőgazdasági őstermelő, mezőgazdasági egyéni vállalkozó, szociális szövetkezet (felhívás, 2026-08).",
    "applicant_only": "Üzemméret: 5 000–10 000 euró STÉ (felhívás, 2026-08)."
   },
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-04",
   "live": false,
   "days": 0,
   "score": 0,
@@ -10073,42 +10069,6 @@
   "titleOriginal": "Design Ecosystem and Enabling Quantum Design Tools Innovation"
  },
  {
-  "id": "eu-HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
-  "code": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
-  "title": "Kvantumchipek: Alapműveleti technológiák",
-  "issuer": "Európai Bizottság — Horizon Europe",
-  "cat": "Digitális átalakulás",
-  "type": "grant",
-  "amount": "€1M–€10M",
-  "deadline": "2027-03-31",
-  "rolling": false,
-  "windowOpen": null,
-  "regions": [],
-  "sizeClasses": [],
-  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
-  "source": "ec.europa.eu",
-  "scope": "eu",
-  "singleApplicant": false,
-  "auto": true,
-  "live": true,
-  "days": 0,
-  "score": 0,
-  "factors": {
-   "size": 75,
-   "industry": 85,
-   "location": 95,
-   "preference": 58
-  },
-  "requires": {
-   "consortium": true
-  },
-  "requiresEvidence": {
-   "consortium": "jellemzően nemzetközi konzorcium szükséges."
-  },
-  "titleOriginal": "Quantum Chips: Enabling Technologies"
- },
- {
   "id": "eu-HORIZON-CL5-2027-02-D3-09",
   "code": "HORIZON-CL5-2027-02-D3-09",
   "title": "Innovatív technológiák a hullám- és árapály-energia rendszerek fejlesztésére",
@@ -10179,6 +10139,42 @@
    "consortium": "jellemzően nemzetközi konzorcium szükséges."
   },
   "titleOriginal": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa"
+ },
+ {
+  "id": "eu-HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+  "code": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+  "title": "Kvantumchipek: Alapműveleti technológiák",
+  "issuer": "Európai Bizottság — Horizon Europe",
+  "cat": "Digitális átalakulás",
+  "type": "grant",
+  "amount": "€1M–€10M",
+  "deadline": "2027-03-31",
+  "rolling": false,
+  "windowOpen": null,
+  "regions": [],
+  "sizeClasses": [],
+  "note": "Angol nyelvű EU felhívás; jellemzően nemzetközi konzorcium szükséges.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+  "source": "ec.europa.eu",
+  "scope": "eu",
+  "singleApplicant": false,
+  "auto": true,
+  "live": true,
+  "days": 0,
+  "score": 0,
+  "factors": {
+   "size": 75,
+   "industry": 85,
+   "location": 95,
+   "preference": 58
+  },
+  "requires": {
+   "consortium": true
+  },
+  "requiresEvidence": {
+   "consortium": "jellemzően nemzetközi konzorcium szükséges."
+  },
+  "titleOriginal": "Quantum Chips: Enabling Technologies"
  },
  {
   "id": "eu-HORIZON-JU-EUROHPC-2026-AIFSW-15",

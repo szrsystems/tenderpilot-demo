@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T03:56:59.286Z",
+ "updatedAt": "2026-12-04T05:21:34.357Z",
  "sourcesOk": true,
  "apiFailed": false,
  "euApiFailed": false,
@@ -7,12 +7,12 @@
   "palyazatApi": {
    "ok": true,
    "items": 16,
-   "lastOk": "2026-12-03T03:56:59.286Z"
+   "lastOk": "2026-12-04T05:21:34.357Z"
   },
   "euApi": {
    "ok": true,
    "items": 269,
-   "lastOk": "2026-12-03T03:56:59.286Z"
+   "lastOk": "2026-12-04T05:21:34.357Z"
   }
  },
  "counts": {
@@ -41,8 +41,8 @@
   "v-ginop-plusz-4-1-1-23",
   "v-ginop-plusz-3-1-1-23",
   "v-vallalkozova-valast-elosegito-tamogatas",
+  "v-agrar-szk-max",
   "v-eurostars-3-call-12",
-  "v-euipo-sme-fund-2026",
   "v-eureka-xecs-call6",
   "v-eif-investeu-unicredit-hu",
   "v-eif-sustainability-kh-hu",
@@ -52,6 +52,7 @@
   "v-eib-raiffeisen-lizing",
   "v-mfb-pvrk-forgoeszkoz-hitelprogram",
   "v-top-plusz-3-1-1-21",
+  "v-tff-5-1-5-2026-kth-start-kiegeszito",
   "a-kap-rd40-2-26",
   "a-kap-rd41-4-26",
   "a-canada-call-for-projects-number-8"
@@ -118,6 +119,10 @@
    "why": "lejárt"
   },
   {
+   "id": "v-eitfood-poc-cofin-2026",
+   "why": "lejárt"
+  },
+  {
    "id": "v-eit-ai-entrepreneurs-lab-2026",
    "why": "lejárt"
   },
@@ -175,6 +180,10 @@
   },
   {
    "id": "v-horizon-ju-eurohpc-2026-nqkd-12",
+   "why": "lejárt"
+  },
+  {
+   "id": "v-2025-1-2-5-eu-kp",
    "why": "lejárt"
   },
   {
@@ -298,14 +307,6 @@
    "why": "monitor: closed: EU portál: nincs jövőbeli határidő"
   },
   {
-   "id": "v-eitfood-poc-cofin-2026",
-   "why": "monitor: closed: az oldal szerint: „Closed”"
-  },
-  {
-   "id": "v-2025-1-2-5-eu-kp",
-   "why": "monitor: closed: az oldal szerint: „Megszületett a döntés „Az Európai Unió Horizont Európa programjában, valamint egyéb közös EU-s programokban való magyar ”"
-  },
-  {
    "id": "v-marc-impact-hu-2026",
    "why": "monitor: closed: az oldal szerint: „2026. szeptember 28.\nJelentkezési határidő (23:59)”"
   }
@@ -320,28 +321,36 @@
    "why": "Pénzügyi eszköz keret alapkezelőnek."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
-   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
-  },
-  {
-   "code": "IKOP_PLUSZ-2.2.0-23",
-   "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
+   "code": "DIMOP_PLUSZ-1.2.3/A1-24",
+   "why": "Alapkezelői technikai felhívás."
   },
   {
    "code": "DIMOP_PLUSZ-1.2.3/B2-24",
    "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret), vállalkozás nem pályázhat."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/A1-24",
-   "why": "Alapkezelői technikai felhívás."
-  },
-  {
    "code": "IKOP_PLUSZ-2.1.0-23",
    "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
   },
   {
+   "code": "DIMOP_PLUSZ-1.2.3/A2-24",
+   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
+  },
+  {
+   "code": "IKOP_PLUSZ-2.2.0-23",
+   "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
+  },
+  {
+   "code": "IKOP_PLUSZ-1.2.0-23",
+   "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
+  },
+  {
    "code": "IKOP_PLUSZ-1.1.0-23",
    "why": "Közösségi közlekedés, kijelölt kedvezményezett (BKK)."
+  },
+  {
+   "code": "GINOP_PLUSZ-2.5.4-25",
+   "why": "Alapkezelői költségtérítés."
   },
   {
    "code": "DIMOP_PLUSZ-1.2.3/AB-1-24",
@@ -352,24 +361,8 @@
    "why": "Alapkezelői kezelési költségtérítés."
   },
   {
-   "code": "GINOP_PLUSZ-2.5.4-25",
-   "why": "Alapkezelői költségtérítés."
-  },
-  {
-   "code": "IKOP_PLUSZ-1.2.0-23",
-   "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
-  },
-  {
-   "code": "DIMOP_PLUSZ-1.2.3/A2-24",
-   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
-  },
-  {
-   "code": "GINOP_PLUSZ-1.4.7-24",
-   "why": "Alapkezelői/közvetítői költségtérítés."
-  },
-  {
-   "code": "GINOP_PLUSZ-1.4.6-24",
-   "why": "Hitelkeret alapkezelőnek (Budapest)."
+   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
+   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
   },
   {
    "code": "KEHOP_PLUSZ-3.1.12-25",
@@ -380,6 +373,14 @@
    "why": "Kármentesítés, nagy közszféra-projektek; keret lekötve."
   },
   {
+   "code": "GINOP_PLUSZ-1.4.6-24",
+   "why": "Hitelkeret alapkezelőnek (Budapest)."
+  },
+  {
+   "code": "GINOP_PLUSZ-1.4.7-24",
+   "why": "Alapkezelői/közvetítői költségtérítés."
+  },
+  {
    "code": "GINOP_PLUSZ-1.1.5-24",
    "why": "Klaszter minősítés — nem ad pénzt."
   },
@@ -388,55 +389,5 @@
    "why": "Egyedi döntésű NKFI kérelem, nem nyílt felhívás."
   }
  ],
- "changes": [
-  {
-   "id": "pg-GINOP_PLUSZ-2.1.3-24",
-   "type": "szabad-keret",
-   "from": 7299600086,
-   "to": 7164441945,
-   "title": "KKV-k innovációs képességének támogatása"
-  },
-  {
-   "id": "eu-cs-48213468",
-   "type": "deadline",
-   "from": "2026-12-02",
-   "to": "2027-06-02",
-   "title": "European partnership: Forests and Forestry for a Sustainable Future — kaszkád (FSTP) nyílt felhívás"
-  },
-  {
-   "id": "eu-CREA-CULT-2027-EUPPA",
-   "type": "new",
-   "title": "European Union Prize for Performing Arts"
-  },
-  {
-   "id": "eu-CREA-MEDIA-2027-FEST",
-   "type": "new",
-   "title": "European Festivals"
-  },
-  {
-   "id": "eu-CREA-MEDIA-2027-TRAINING",
-   "type": "new",
-   "title": "Skills and Talent Development"
-  },
-  {
-   "id": "eu-CREA-MEDIA-2027-CINNET",
-   "type": "new",
-   "title": "Networks of European Cinemas"
-  },
-  {
-   "id": "eu-CREA-MEDIA-2027-DEVMINISLATE",
-   "type": "new",
-   "title": "European mini-slate development"
-  },
-  {
-   "id": "pg-2025-1.1.1-BAY_VOUCHER",
-   "type": "removed",
-   "title": "KKV-k számára nyújtandó K+F+I szolgáltatások"
-  },
-  {
-   "id": "v-nostradamus-oc1",
-   "type": "removed",
-   "title": "Digitális megoldások a fenntartható mezőgazdaságért"
-  }
- ]
+ "changes": []
 }
