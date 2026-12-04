@@ -1,4 +1,238 @@
 {
  "updatedAt": "2026-12-04",
- "items": []
+ "items": [
+  {
+   "kind": "recheck",
+   "id": "v-euipo-sme-fund-2026",
+   "title": "SME Fund 2026 – Ideas Powered for Business (KKV Alap 2026 – szellemitulajdon-védelmi utalványok)",
+   "url": "https://www.euipo.europa.eu/en/sme-corner/sme-fund/2026",
+   "outcome": "closed",
+   "detail": "az oldal szerint: „The 2026 SME Fund has now closed.”"
+  },
+  {
+   "kind": "recheck",
+   "id": "v-interreg-huhr-b-light-2-call1",
+   "title": "Interreg Magyarország–Horvátország B Light 2 – 1. felhívás KKV-k határon átnyúló együttműködésére",
+   "url": "https://investinbaranya.hu/en/b-light/",
+   "outcome": "changed-unverified",
+   "detail": "deadline 2028-12-31 not in its quote"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "eu4health palyazat a neurodegenerativ betegsegek multimodalis mesterseges intelligenciaval tamogatott megelozesi es korai felismeresi okoszisztemajanak megtervezesere eu4h 2027 sante 01 pj 10",
+   "url": "https://pafi.hu/p/eu4health-palyazat-a-neurodegenerativ-betegsegek-multimodalis-mesterseges-intelligenciaval-tamogatott-megelozesi-es-korai-felismeresi-okoszisztemajanak-megtervezesere-eu4h-2027-sante-01-pj-10",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "impact of in kind benefits on income distribution and on vulnerable populations horizon cl2 2027 01 transfo 02",
+   "url": "https://pafi.hu/p/impact-of-in-kind-benefits-on-income-distribution-and-on-vulnerable-populations-horizon-cl2-2027-01-transfo-02",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "societal impact of cultural heritage horizon cl2 2027 01 heritage 07",
+   "url": "https://pafi.hu/p/societal-impact-of-cultural-heritage-horizon-cl2-2027-01-heritage-07",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "culture heritage and creative industries for health and well being horizon cl2 2027 01 heritage 04",
+   "url": "https://pafi.hu/p/culture-heritage-and-creative-industries-for-health-and-well-being-horizon-cl2-2027-01-heritage-04",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "the effective use of artificial intelligence in learning environments in pre primary and primary education horizon cl2 2027 01 transfo 05",
+   "url": "https://pafi.hu/p/the-effective-use-of-artificial-intelligence-in-learning-environments-in-pre-primary-and-primary-education-horizon-cl2-2027-01-transfo-05",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "closing the learning gap uncovering causes and effective policy interventions for declining youth skills in mathematics reading and science horizon cl2 2027 01 transfo 06",
+   "url": "https://pafi.hu/p/closing-the-learning-gap-uncovering-causes-and-effective-policy-interventions-for-declining-youth-skills-in-mathematics-reading-and-science-horizon-cl2-2027-01-transfo-06",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "erasmus virtual exchanges in sub saharan africa erasmus edu 2027 virt exch ssa",
+   "url": "https://pafi.hu/p/erasmus-virtual-exchanges-in-sub-saharan-africa-erasmus-edu-2027-virt-exch-ssa",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "a hangfoglalo konnyuzene tamogato program kollegium nyilt nemzetkozi szakmai egyuttmukodeseinek tamogatasa palyazati felhivasa",
+   "url": "https://pafi.hu/p/a-hangfoglalo-konnyuzene-tamogato-program-kollegium-nyilt-nemzetkozi-szakmai-egyuttmukodeseinek-tamogatasa-palyazati-felhivasa",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "az eloado muveszetek kollegiuma zenemuveszet szakterulet nyilt palyazati felhivasa 2",
+   "url": "https://pafi.hu/p/az-eloado-muveszetek-kollegiuma-zenemuveszet-szakterulet-nyilt-palyazati-felhivasa-2",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "felhivas az europai mi szolgaltatok reszveteli szandekanak kifejezesere",
+   "url": "https://pafi.hu/p/felhivas-az-europai-mi-szolgaltatok-reszveteli-szandekanak-kifejezesere",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "rocket up 2027 take your startup to a new european market",
+   "url": "https://pafi.hu/p/rocket-up-2027-take-your-startup-to-a-new-european-market",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "neked terem 2",
+   "url": "https://pafi.hu/p/neked-terem-2",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "hero dij 2026",
+   "url": "https://pafi.hu/p/hero-dij-2026",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "az ev honlapja 1",
+   "url": "https://pafi.hu/p/az-ev-honlapja-1",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "35 magyar innovacios nagydij",
+   "url": "https://pafi.hu/p/35-magyar-innovacios-nagydij",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "sozialmarie prize for social innovation 2027",
+   "url": "https://pafi.hu/p/sozialmarie-prize-for-social-innovation-2027",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "az ev videos hirdetese verseny iab hungary",
+   "url": "https://pafi.hu/p/az-ev-videos-hirdetese-verseny-iab-hungary",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "crea cult 2027 lit european literary translation projects",
+   "url": "https://pafi.hu/p/crea-cult-2027-lit-european-literary-translation-projects",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "nemzeti filmintezet inkubator programjaban keszult filmalkotasok filmgyartasi tamogatasa 1",
+   "url": "https://pafi.hu/p/nemzeti-filmintezet-inkubator-programjaban-keszult-filmalkotasok-filmgyartasi-tamogatasa-1",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "innovation projects eit culture creativity",
+   "url": "https://pafi.hu/p/innovation-projects-eit-culture-creativity",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "european film sales agent crea media 2027 filmsales palyazati felhivas",
+   "url": "https://pafi.hu/p/european-film-sales-agent-crea-media-2027-filmsales-palyazati-felhivas",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "european film distribution crea media 2027 filmdist",
+   "url": "https://pafi.hu/p/european-film-distribution-crea-media-2027-filmdist",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "european co development crea media 2027 codev",
+   "url": "https://pafi.hu/p/european-co-development-crea-media-2027-codev",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "tv and online content crea media 2027 tvonline",
+   "url": "https://pafi.hu/p/tv-and-online-content-crea-media-2027-tvonline",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "films on the move crea media 2027 filmove",
+   "url": "https://pafi.hu/p/films-on-the-move-crea-media-2027-filmove",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "innovative tools and business models crea media 2027 innovbusmod",
+   "url": "https://pafi.hu/p/innovative-tools-and-business-models-crea-media-2027-innovbusmod",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "video games and immersive content development crea media 2027 devvgim",
+   "url": "https://pafi.hu/p/video-games-and-immersive-content-development-crea-media-2027-devvgim",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "eic pre accelerator korai fazisu deep tech startupok es innovativ kkv k felkeszitese az eic accelerator es a maganbefektetesek eleresere",
+   "url": "https://pafi.hu/p/eic-pre-accelerator-korai-fazisu-deep-tech-startupok-es-innovativ-kkv-k-felkeszitese-az-eic-accelerator-es-a-maganbefektetesek-eleresere",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "eit climate kic palyazatok",
+   "url": "https://pafi.hu/p/eit-climate-kic-palyazatok",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "eit food palyazatok",
+   "url": "https://pafi.hu/p/eit-food-palyazatok",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  },
+  {
+   "kind": "benchmark-new",
+   "source": "pafi",
+   "title": "technologiaspecifikus kockazati tokeprogram ginop plusz 252 26",
+   "url": "https://pafi.hu/p/technologiaspecifikus-kockazati-tokeprogram-ginop-plusz-252-26",
+   "detail": "új tétel a(z) pafi.hu — vállalkozások oldalon"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T08:33:47.942Z",
+ "updatedAt": "2026-12-04T21:48:57.315Z",
  "sourcesOk": true,
  "apiFailed": false,
  "euApiFailed": false,
@@ -7,12 +7,12 @@
   "palyazatApi": {
    "ok": true,
    "items": 16,
-   "lastOk": "2026-12-04T08:33:47.942Z"
+   "lastOk": "2026-12-04T21:48:57.315Z"
   },
   "euApi": {
    "ok": true,
    "items": 269,
-   "lastOk": "2026-12-04T08:33:47.942Z"
+   "lastOk": "2026-12-04T21:48:57.315Z"
   }
  },
  "counts": {
@@ -121,10 +121,6 @@
    "why": "lejárt"
   },
   {
-   "id": "v-eitfood-poc-cofin-2026",
-   "why": "lejárt"
-  },
-  {
    "id": "v-eit-ai-entrepreneurs-lab-2026",
    "why": "lejárt"
   },
@@ -190,10 +186,6 @@
   },
   {
    "id": "v-eitum-umx-2026",
-   "why": "lejárt"
-  },
-  {
-   "id": "v-marc-impact-hu-2026",
    "why": "lejárt"
   },
   {
@@ -311,6 +303,14 @@
   {
    "id": "v-digital-2026-ai-piloting-10-screening",
    "why": "monitor: closed: EU portál: nincs jövőbeli határidő"
+  },
+  {
+   "id": "v-eitfood-poc-cofin-2026",
+   "why": "monitor: closed: az oldal szerint: „Closed”"
+  },
+  {
+   "id": "v-marc-impact-hu-2026",
+   "why": "monitor: closed: az oldal szerint: „Jelentkezési határidő (23:59)”"
   }
  ],
  "excluded": [
@@ -323,10 +323,6 @@
    "why": "Pénzügyi eszköz keret alapkezelőnek."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/AB-1-24",
-   "why": "Alapkezelői/bank költségtérítés."
-  },
-  {
    "code": "DIMOP_PLUSZ-1.2.3/B1-24",
    "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
   },
@@ -335,32 +331,36 @@
    "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/B2-24",
-   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret), vállalkozás nem pályázhat."
-  },
-  {
    "code": "IKOP_PLUSZ-1.2.0-23",
    "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
-  },
-  {
-   "code": "IKOP_PLUSZ-2.1.0-23",
-   "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
-  },
-  {
-   "code": "DIMOP_PLUSZ-1.2.3/A2-24",
-   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
   },
   {
    "code": "IKOP_PLUSZ-1.1.0-23",
    "why": "Közösségi közlekedés, kijelölt kedvezményezett (BKK)."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/A1-24",
-   "why": "Alapkezelői technikai felhívás."
+   "code": "DIMOP_PLUSZ-1.2.3/A2-24",
+   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
+  },
+  {
+   "code": "DIMOP_PLUSZ-1.2.3/AB-1-24",
+   "why": "Alapkezelői/bank költségtérítés."
   },
   {
    "code": "DIMOP_PLUSZ-5.1.4-2-26",
    "why": "Alapkezelői kezelési költségtérítés."
+  },
+  {
+   "code": "DIMOP_PLUSZ-1.2.3/A1-24",
+   "why": "Alapkezelői technikai felhívás."
+  },
+  {
+   "code": "DIMOP_PLUSZ-1.2.3/B2-24",
+   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret), vállalkozás nem pályázhat."
+  },
+  {
+   "code": "IKOP_PLUSZ-2.1.0-23",
+   "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
   },
   {
    "code": "GINOP_PLUSZ-2.5.4-25",
@@ -371,16 +371,16 @@
    "why": "Alapkezelői/közvetítői költségtérítés."
   },
   {
-   "code": "KEHOP_PLUSZ-3.1.11-25",
-   "why": "Kármentesítés, nagy közszféra-projektek; keret lekötve."
-  },
-  {
    "code": "KEHOP_PLUSZ-3.1.12-25",
    "why": "Közszféra kármentesítési felhívás."
   },
   {
    "code": "GINOP_PLUSZ-1.4.6-24",
    "why": "Hitelkeret alapkezelőnek (Budapest)."
+  },
+  {
+   "code": "KEHOP_PLUSZ-3.1.11-25",
+   "why": "Kármentesítés, nagy közszféra-projektek; keret lekötve."
   },
   {
    "code": "GINOP_PLUSZ-1.1.5-24",

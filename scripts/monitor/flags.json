@@ -23,7 +23,9 @@
   "v-horizon-cl3-2026-01-bm-01": "closed: EU portál: nincs jövőbeli határidő",
   "v-digital-2026-ai-data-10-compliance": "closed: EU portál: nincs jövőbeli határidő",
   "v-digital-2026-skills-10-edtech": "closed: EU portál: nincs jövőbeli határidő",
-  "v-digital-2026-ai-piloting-10-screening": "closed: EU portál: nincs jövőbeli határidő"
+  "v-digital-2026-ai-piloting-10-screening": "closed: EU portál: nincs jövőbeli határidő",
+  "v-eitfood-poc-cofin-2026": "closed: az oldal szerint: „Closed”",
+  "v-marc-impact-hu-2026": "closed: az oldal szerint: „Jelentkezési határidő (23:59)”"
  },
  "overrides": {
   "v-szechenyi-kartya-folyoszamlahitel-max": {
@@ -191,9 +193,6 @@
    "deadline": "2027-01-03",
    "note": "oldal szerint: „Next deadline January 3, 2027”",
    "setAt": "2026-11-26"
-  },
-  "v-nostradamus-oc1": {
-   "lastChecked": "2026-12-04"
   },
   "v-erasmus-2026-ka210-adu": {
    "lastChecked": "2026-12-04"
@@ -383,9 +382,6 @@
   "v-eitrm-kava14-upscaling": {
    "lastChecked": "2026-12-04"
   },
-  "v-eitfood-poc-cofin-2026": {
-   "lastChecked": "2026-12-04"
-  },
   "v-eit-ai-entrepreneurs-lab-2026": {
    "lastChecked": "2026-12-04"
   },
@@ -413,7 +409,7 @@
      "de_minimis": true
     },
     "requiresEvidence": {
-     "de_minimis": "According to EU Regulation 2023/2831 (de-minimis) of the European Commission, the company must present evidence — in the form of a formal declaration by the le…"
+     "de_minimis": "under EU de-minimis state aid."
     }
    },
    "lastChecked": "2026-12-04"
@@ -466,9 +462,6 @@
   "v-eitum-umx-2026": {
    "lastChecked": "2026-12-04"
   },
-  "v-marc-impact-hu-2026": {
-   "lastChecked": "2026-12-04"
-  },
   "v-eic-wip-2027": {
    "lastChecked": "2026-12-04"
   },
@@ -485,9 +478,6 @@
    "lastChecked": "2026-12-04"
   },
   "v-exim-zold-beruhazasi-hitel": {
-   "lastChecked": "2026-12-04"
-  },
-  "v-interreg-huhr-b-light-2-call1": {
    "lastChecked": "2026-12-04"
   },
   "v-kap-rd09a-2-26": {
