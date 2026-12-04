@@ -23,8 +23,7 @@
   "v-horizon-cl3-2026-01-bm-01": "closed: EU portál: nincs jövőbeli határidő",
   "v-digital-2026-ai-data-10-compliance": "closed: EU portál: nincs jövőbeli határidő",
   "v-digital-2026-skills-10-edtech": "closed: EU portál: nincs jövőbeli határidő",
-  "v-digital-2026-ai-piloting-10-screening": "closed: EU portál: nincs jövőbeli határidő",
-  "v-marc-impact-hu-2026": "closed: az oldal szerint: „2026. szeptember 28.\nJelentkezési határidő (23:59)”"
+  "v-digital-2026-ai-piloting-10-screening": "closed: EU portál: nincs jövőbeli határidő"
  },
  "overrides": {
   "v-szechenyi-kartya-folyoszamlahitel-max": {
@@ -110,9 +109,6 @@
    },
    "lastChecked": "2026-12-04"
   },
-  "v-2025-1-1-1-iparjog": {
-   "lastChecked": "2026-12-04"
-  },
   "v-kap-rd40-rd12-1-26": {
    "lastChecked": "2026-12-04"
   },
@@ -142,7 +138,8 @@
     "requiresEvidence": {
      "min_closed_years": "rendelkezik legalább egy (25 millió forint felett két) lezárt teljes naptári évre vonatkozó működési múlttal, ill."
     }
-   }
+   },
+   "lastChecked": "2026-12-04"
   },
   "v-horizon-eic-2026-accelerator-01": {
    "lastChecked": "2026-12-04",
@@ -196,9 +193,6 @@
    "setAt": "2026-11-26"
   },
   "v-nostradamus-oc1": {
-   "lastChecked": "2026-12-04"
-  },
-  "v-euipo-sme-fund-2026": {
    "lastChecked": "2026-12-04"
   },
   "v-erasmus-2026-ka210-adu": {
@@ -401,10 +395,16 @@
   "v-esa-ba-ssidbt-contest": {
    "lastChecked": "2026-12-04"
   },
+  "v-eurohpc-aif-large-scale": {
+   "lastChecked": "2026-12-04"
+  },
   "v-eurohpc-aif-playground-fastlane": {
    "lastChecked": "2026-12-04"
   },
   "v-eurohpc-quantum-pilot": {
+   "lastChecked": "2026-12-04"
+  },
+  "v-eurohpc-benchmark-2026": {
    "lastChecked": "2026-12-04"
   },
   "v-tef-health-oc2": {
@@ -430,6 +430,12 @@
   "v-water4all-jtc-2026": {
    "lastChecked": "2026-12-04"
   },
+  "v-ivf-visegrad-grants-2026-10": {
+   "lastChecked": "2026-12-04"
+  },
+  "v-horizon-ju-eurohpc-2026-qti-13": {
+   "lastChecked": "2026-12-04"
+  },
   "v-horizon-ju-eurohpc-2026-nqkd-12": {
    "lastChecked": "2026-12-04"
   },
@@ -444,14 +450,7 @@
     "requiresEvidence": {
      "min_closed_years": "a kiírás szerinti vállalkozások, nonprofit gazdasági társaságok és egyéb gazdasági szervezetek, amelyek rendelkeznek legalább 1 lezárt teljes üzleti évvel és k…"
     }
-   },
-   "lastChecked": "2026-12-04"
-  },
-  "v-2024-1-2-1-he-partnerseg": {
-   "lastChecked": "2026-12-04"
-  },
-  "v-2025-1-2-5-eu-kp": {
-   "lastChecked": "2026-12-04"
+   }
   },
   "v-kap-rd01a-rd12-2-25": {
    "lastChecked": "2026-12-04"
@@ -467,10 +466,16 @@
   "v-eitum-umx-2026": {
    "lastChecked": "2026-12-04"
   },
+  "v-marc-impact-hu-2026": {
+   "lastChecked": "2026-12-04"
+  },
   "v-eic-wip-2027": {
    "lastChecked": "2026-12-04"
   },
   "v-perform-europe-2026-2028": {
+   "lastChecked": "2026-12-04"
+  },
+  "v-tff-5-1-5-2026-kth-start-kiegeszito": {
    "lastChecked": "2026-12-04"
   },
   "v-eitcc-innovation-projects-2026": {
