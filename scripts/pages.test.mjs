@@ -256,3 +256,13 @@ test('pretty URLs: absolute site links use the form Cloudflare Pages serves (no 
   assert.ok(!/palyazati-ertesito\.hu\/aipalyazo/.test(home), 'no /aipalyazo/ in absolute URLs');
   assert.ok(home.includes('"alternateName":["AIpályázó","aipalyazo.hu"]'), 'old brand declared as alternate name');
 });
+
+test('sibling calls get different titles and descriptions', () => {
+  const a = { title: 'Ganz Ábrahám Európai Uniós Vállalati Hitelprogram - KKV Technológia Budapest', deadline: '2026-12-31', amount: '1 M – 750 M Ft', type: 'loan' };
+  const b = { ...a, title: 'Ganz Ábrahám Európai Uniós Vállalati Hitelprogram - KKV Technológia Plusz' };
+  assert.notEqual(pageTitle(a), pageTitle(b));
+  assert.ok(pageTitle(a).includes('KKV Technológia Budapest'), pageTitle(a));
+  assert.ok(pageTitle(a).length <= 75, pageTitle(a));
+  assert.notEqual(metaDescription(a), metaDescription(b));
+  assert.ok(metaDescription(a).length <= 160);
+});

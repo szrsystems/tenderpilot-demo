@@ -260,7 +260,11 @@ function summaryHtml(s) {
 const HU_MONTHS = ['január', 'február', 'március', 'április', 'május', 'június', 'július', 'augusztus', 'szeptember', 'október', 'november', 'december'];
 const longDate = (d) => isDate(d) ? `${d.slice(0, 4)}. ${HU_MONTHS[+d.slice(5, 7) - 1]} ${+d.slice(8, 10)}.` : '';
 export function metaDescription(g) {
-  const t = `${Cards.brief(g)}${g.issuer ? ` Kiíró: ${g.issuer}.` : ''} Nézze meg ingyen, jogosult-e a cége.`;
+  // Lead with the call's own name: sibling calls (e.g. the Budapest and the countryside
+  // version of a loan) otherwise share the same summary and Google shows only one of them.
+  const brief = Cards.brief(g);
+  const name = g.title && !brief.includes(g.title) ? `${shortName(g.title, 70)}: ` : '';
+  const t = `${name}${brief}${g.issuer ? ` Kiíró: ${g.issuer}.` : ''} Nézze meg ingyen, jogosult-e a cége.`;
   return clip(t, 160);
 }
 // cut at a word boundary
@@ -275,7 +279,17 @@ export function pageTitle(g) {
   const dl = isDate(g.deadline) ? ` – határidő ${huDate(g.deadline)}` : '';
   if ((g.title + ' – pályázat' + dl + tail).length <= 70) return `${g.title} – pályázat${dl}${tail}`;
   if ((g.title + dl + tail).length <= 75) return `${g.title}${dl}${tail}`;
-  return clip(g.title, 60) + tail;
+  // Long title with a variant after the last dash ("… Hitelprogram - KKV Technológia Budapest"):
+  // shorten the front, keep the variant, so sibling calls get different titles.
+  return shortName(g.title, 60) + tail;
+}
+// Shorten a long name but keep a variant after the last dash ("… Hitelprogram - KKV Technológia
+// Budapest"), so sibling calls stay distinguishable.
+function shortName(t, n) {
+  if (t.length <= n) return t;
+  const m = t.match(/^(.*\S)\s+[-–]\s+([^-–]{3,32})$/);
+  if (m && n - m[2].length - 3 >= 20) return `${clip(m[1], n - m[2].length - 3)} – ${m[2]}`;
+  return clip(t, n);
 }
 
 // Questions people (and AI assistants) ask about a call, answered only from the data we hold.
@@ -455,7 +469,8 @@ export function renderHub(hub, slugs, { updatedAt } = {}) {
     isPartOf: { '@type': 'WebSite', name: 'Pályázati Értesítő', url: `${BASE}/index.html` },
     mainEntity: { '@type': 'ItemList', numberOfItems: items.length, itemListElement: items.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `${BASE}/palyazat/${slugs.get(g.id)}.html`, name: g.title })) },
   };
-  const description = clip(`${stats} ${hub.intro}`, 160);
+  // lead with the topic, not the date: otherwise the regional pages share one description
+  const description = clip(`${hub.h1}${hub.h1.includes(':') ? ' –' : ':'} ${items.length} nyitott felhívás${nextDl ? `, a legközelebbi határidő ${longDate(nextDl).replace(/\.$/, '')}` : ''}. ${hub.intro}`, 160);
   const year = String(updatedAt || new Date().toISOString()).slice(0, 4);
   const title = hub.h1.length <= 50 ? `${hub.h1} – ${items.length} nyitott | Pályázati Értesítő` : (/(nak|nek)$/.test(hub.name) ? `Pályázatok ${/^[A-ZÁÉÍÓÖŐÚÜŰ]{2}/.test(hub.name) ? hub.name : hub.name.charAt(0).toLowerCase() + hub.name.slice(1)} ${year}` : `${hub.name} pályázatok ${year}`) + ` – ${items.length} nyitott | Pályázati Értesítő`;
   return shell({ title, description, canonical, noindex: false, body, jsonld, depth: 2 });
