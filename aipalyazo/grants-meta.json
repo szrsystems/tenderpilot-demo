@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:27:44.720Z",
+ "updatedAt": "2026-12-05T21:39:13.665Z",
  "sourcesOk": true,
  "apiFailed": false,
  "euApiFailed": false,
@@ -7,12 +7,12 @@
   "palyazatApi": {
    "ok": true,
    "items": 16,
-   "lastOk": "2026-12-05T13:27:44.720Z"
+   "lastOk": "2026-12-05T21:39:13.665Z"
   },
   "euApi": {
    "ok": true,
    "items": 269,
-   "lastOk": "2026-12-05T13:27:44.720Z"
+   "lastOk": "2026-12-05T21:39:13.665Z"
   }
  },
  "counts": {
@@ -41,7 +41,6 @@
   "v-ginop-plusz-4-1-1-23",
   "v-ginop-plusz-3-1-1-23",
   "v-vallalkozova-valast-elosegito-tamogatas",
-  "v-agrar-szk-max",
   "v-eurostars-3-call-12",
   "v-eureka-xecs-call6",
   "v-eif-investeu-unicredit-hu",
@@ -123,6 +122,10 @@
    "why": "lejárt"
   },
   {
+   "id": "v-eitfood-poc-cofin-2026",
+   "why": "lejárt"
+  },
+  {
    "id": "v-eit-ai-entrepreneurs-lab-2026",
    "why": "lejárt"
   },
@@ -188,6 +191,10 @@
   },
   {
    "id": "v-eitum-umx-2026",
+   "why": "lejárt"
+  },
+  {
+   "id": "v-marc-impact-hu-2026",
    "why": "lejárt"
   },
   {
@@ -305,14 +312,6 @@
   {
    "id": "v-digital-2026-ai-piloting-10-screening",
    "why": "monitor: closed: EU portál: nincs jövőbeli határidő"
-  },
-  {
-   "id": "v-eitfood-poc-cofin-2026",
-   "why": "monitor: closed: az oldal szerint: „Closed”"
-  },
-  {
-   "id": "v-marc-impact-hu-2026",
-   "why": "monitor: closed: az oldal szerint: „2026. szeptember 28.\nJelentkezési határidő (23:59)”"
   }
  ],
  "excluded": [
@@ -325,56 +324,56 @@
    "why": "Pénzügyi eszköz keret alapkezelőnek."
   },
   {
-   "code": "GINOP_PLUSZ-2.5.4-25",
-   "why": "Alapkezelői költségtérítés."
+   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
+   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/AB-1-24",
-   "why": "Alapkezelői/bank költségtérítés."
+   "code": "GINOP_PLUSZ-2.5.4-25",
+   "why": "Alapkezelői költségtérítés."
   },
   {
    "code": "DIMOP_PLUSZ-5.1.4-2-26",
    "why": "Alapkezelői kezelési költségtérítés."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/A2-24",
-   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
-  },
-  {
    "code": "IKOP_PLUSZ-1.1.0-23",
    "why": "Közösségi közlekedés, kijelölt kedvezményezett (BKK)."
-  },
-  {
-   "code": "DIMOP_PLUSZ-1.2.3/A1-24",
-   "why": "Alapkezelői technikai felhívás."
   },
   {
    "code": "DIMOP_PLUSZ-1.2.3/B2-24",
    "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret), vállalkozás nem pályázhat."
   },
   {
-   "code": "IKOP_PLUSZ-2.1.0-23",
-   "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
+   "code": "DIMOP_PLUSZ-1.2.3/A1-24",
+   "why": "Alapkezelői technikai felhívás."
   },
   {
    "code": "IKOP_PLUSZ-1.2.0-23",
    "why": "Közlekedési beruházás kijelölt állami kedvezményezettnek."
   },
   {
-   "code": "DIMOP_PLUSZ-1.2.3/B1-24",
-   "why": "Alapkezelői technikai felhívás (fejlettebb régió keret)."
+   "code": "IKOP_PLUSZ-2.1.0-23",
+   "why": "Vasúti beruházás kijelölt állami kedvezményezettnek (MÁV)."
+  },
+  {
+   "code": "DIMOP_PLUSZ-1.2.3/A2-24",
+   "why": "Alapkezelői technikai felhívás (pénzügyi eszköz keret)."
   },
   {
    "code": "IKOP_PLUSZ-2.2.0-23",
    "why": "Vasúti/közlekedési beruházás kijelölt állami kedvezményezettnek."
   },
   {
-   "code": "KEHOP_PLUSZ-3.1.12-25",
-   "why": "Közszféra kármentesítési felhívás."
+   "code": "DIMOP_PLUSZ-1.2.3/AB-1-24",
+   "why": "Alapkezelői/bank költségtérítés."
   },
   {
    "code": "GINOP_PLUSZ-1.4.6-24",
    "why": "Hitelkeret alapkezelőnek (Budapest)."
+  },
+  {
+   "code": "KEHOP_PLUSZ-3.1.12-25",
+   "why": "Közszféra kármentesítési felhívás."
   },
   {
    "code": "KEHOP_PLUSZ-3.1.11-25",
@@ -393,18 +392,5 @@
    "why": "Egyedi döntésű NKFI kérelem, nem nyílt felhívás."
   }
  ],
- "changes": [
-  {
-   "id": "pg-GINOP_PLUSZ-2.1.3-24",
-   "type": "szabad-keret",
-   "from": 7164441945,
-   "to": 7058272338,
-   "title": "KKV-k innovációs képességének támogatása"
-  },
-  {
-   "id": "v-euipo-sme-fund-2026",
-   "type": "removed",
-   "title": "KKV Alap 2026 – szellemitulajdon-védelmi utalványok"
-  }
- ]
+ "changes": []
 }

@@ -23,9 +23,7 @@
   "v-horizon-cl3-2026-01-bm-01": "closed: EU portál: nincs jövőbeli határidő",
   "v-digital-2026-ai-data-10-compliance": "closed: EU portál: nincs jövőbeli határidő",
   "v-digital-2026-skills-10-edtech": "closed: EU portál: nincs jövőbeli határidő",
-  "v-digital-2026-ai-piloting-10-screening": "closed: EU portál: nincs jövőbeli határidő",
-  "v-eitfood-poc-cofin-2026": "closed: az oldal szerint: „Closed”",
-  "v-marc-impact-hu-2026": "closed: az oldal szerint: „2026. szeptember 28.\nJelentkezési határidő (23:59)”"
+  "v-digital-2026-ai-piloting-10-screening": "closed: EU portál: nincs jövőbeli határidő"
  },
  "overrides": {
   "v-szechenyi-kartya-folyoszamlahitel-max": {
@@ -143,7 +141,8 @@
     "requiresEvidence": {
      "min_closed_years": "rendelkezik legalább egy (25 millió forint felett két) lezárt teljes naptári évre vonatkozó működési múlttal, ill."
     }
-   }
+   },
+   "lastChecked": "2026-12-05"
   },
   "v-horizon-eic-2026-accelerator-01": {
    "lastChecked": "2026-12-05",
@@ -387,6 +386,9 @@
   "v-eitrm-kava14-upscaling": {
    "lastChecked": "2026-12-05"
   },
+  "v-eitfood-poc-cofin-2026": {
+   "lastChecked": "2026-12-05"
+  },
   "v-eit-ai-entrepreneurs-lab-2026": {
    "lastChecked": "2026-12-05"
   },
@@ -472,6 +474,9 @@
    "setAt": "2026-11-03"
   },
   "v-eitum-umx-2026": {
+   "lastChecked": "2026-12-05"
+  },
+  "v-marc-impact-hu-2026": {
    "lastChecked": "2026-12-05"
   },
   "v-eic-wip-2027": {
