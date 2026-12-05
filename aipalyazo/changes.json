@@ -4891,6 +4891,12 @@
    "type": "szabad-keret",
    "from": 7299600086,
    "to": 7164441945
+  },
+  {
+   "date": "2026-12-05",
+   "type": "szabad-keret",
+   "from": 7164441945,
+   "to": 7058272338
   }
  ],
  "pg-KEHOP_PLUSZ-4.2.3-25": [
@@ -5407,6 +5413,10 @@
   {
    "date": "2026-12-04",
    "type": "page"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "page"
   }
  ],
  "v-eitrm-kava14-ris": [
@@ -5519,6 +5529,11 @@
   {
    "date": "2026-12-04",
    "type": "page"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "removed",
+   "title": "KKV Alap 2026 – szellemitulajdon-védelmi utalványok"
   }
  ],
  "v-eureka-celticnext-aut2026": [
@@ -6864,6 +6879,10 @@
   },
   {
    "date": "2026-12-04",
+   "type": "page"
+  },
+  {
+   "date": "2026-12-05",
    "type": "page"
   }
  ],
